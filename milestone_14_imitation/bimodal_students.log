@@ -1,0 +1,8 @@
+PHASE prepare
+prepare: 960 train rows, 160 val rows, val groups {'general_1': 21, 'general_2': 9, 'symmetric': 10}; test rows not extracted.
+PHASE train
+train: parameters {'diffusion': 208229, 'regression': 206119}; seconds {'diffusion': 7.892879375023767, 'regression': 6.443620291072875}; 880 val outputs for 40 phi.
+PHASE evaluate
+evaluate: 899 rows, 0 evaluation errors; no planner solves.
+PHASE report
+report: general_1 diffusion E 0.051988; general_1 regression E 0.063988; general_1 nn_lambda E 0.052995; general_1 ETO E 0.050000; general_2 diffusion E 0.052409; general_2 regression E 0.244130; general_2 nn_lambda E 0.053855; general_2 ETO E 0.050000; general_2 teacher_mean E 0.257492; symmetric diffusion E 0.051645; symmetric regression E 0.301989; symmetric nn_lambda E 0.052198; symmetric ETO E 0.050000; symmetric teacher_mean E 0.242094

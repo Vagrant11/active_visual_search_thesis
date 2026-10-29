@@ -1,0 +1,20 @@
+{
+  "parameters": {
+    "diffusion": 208229,
+    "regression": 206119
+  },
+  "seconds": {
+    "diffusion": 7.892879375023767,
+    "regression": 6.443620291072875
+  },
+  "updates": 8000,
+  "train_rows": 960,
+  "train_phi": 240,
+  "tf_clip_range": [
+    2.4757943812410392,
+    6.971101639766692
+  ],
+  "weights": "final update, no checkpoint selection",
+  "torch_version": "2.10.0",
+  "threads": 4
+}

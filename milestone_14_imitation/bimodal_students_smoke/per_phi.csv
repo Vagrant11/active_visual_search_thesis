@@ -1,0 +1,4 @@
+phi_id,group,teacher_modes,teacher_mode_count,teacher_1→2,teacher_2→1,teacher_只到 1,teacher_只到 2,teacher_都没到,teacher_tf_mean,diffusion_1→2,diffusion_2→1,diffusion_只到 1,diffusion_只到 2,diffusion_都没到,diffusion_covered,regression_mode,nn_lambda_mode,nn_lambda_phi,nn_lambda_init_id,nn_lambda_candidate_phi,diffusion_E_mean,diffusion_E_min,regression_E,nn_lambda_E
+G_010,general_1,1→2,1,4,0,0,0,0,3.866677276295591,2,0,0,0,0,1,1→2,1→2,G_048,0,1,0.051573195046604126,0.051490149326006485,0.051766971496035305,0.048927686432469523
+G_060,general_2,1→2|2→1,2,3,1,0,0,0,5.237862185618404,2,0,0,0,0,1,1→2,1→2,G_272,1,1,0.049539165593783796,0.049484815304429865,0.1025012538880019,0.05869763835488847
+S_00,symmetric,1→2|2→1,2,3,1,0,0,0,5.408373578430225,1,1,0,0,0,2,都没到,1→2,G_144,1,1,0.04994295007611421,0.04976929109625719,0.38639462154586834,0.050083816970123894

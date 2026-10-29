@@ -22,6 +22,21 @@ GAMMA = 0.05
 # M7 修复版（debug stage 4）在 val 上的 E 均值，第 1 步核对基准。
 M7_STAGE4_E_MEAN = 0.05254314601991861
 
+# 学生配方（第 1 步确定，各数据集共用）：结构与优化设置沿用 M7 pilot.py / debug stage 4；
+# 回归沿用 M9 regression_fixed_constants（宽 283、95 维输出）。
+STEPS = 100
+WIDTH = 256
+REG_WIDTH = 283
+LAYERS = 3
+TIME_DIM = 32
+BATCH = 64
+LR = 1e-3
+UPDATES = 8000
+SAMPLES = 16
+DIFFUSION_RNG = 20261110       # M7 debug SEED 20261010 + 100（stage 4 训练随机流）
+REGRESSION_RNG = SEED + 2      # M9 regression_rng_seed
+VAL_NOISE_SEED = SEED + 17     # 仅用于 val 损失曲线（诊断，不选 checkpoint）
+
 
 def write_json(path, value):
     # JSON 不使用 NaN；缺失数值写成 null。
@@ -79,6 +94,14 @@ def linear_scaling(tf_train):
 def condition_scaling(phi_k_train):
     # 条件 φ_k 按维 z-score，只用 train；std 下限 1e-3（零频项恒为 1）。
     return dict(c_mean=phi_k_train.mean(axis=0), c_std=np.maximum(phi_k_train.std(axis=0), 1e-3))
+
+
+def nearest_lambda(lamk, phi_k, tf, train, query):
+    # Λ 加权 Fourier 距离；同一 φ 的多条解距离相同，取 tf 最短（再按行号）。返回 (行, 距离, 并列候选行)。
+    d = np.sum(lamk * (phi_k[train] - query)**2, axis=1)
+    candidates = train[d == d.min()]
+    row = int(candidates[np.lexsort((candidates, tf[candidates]))[0]])
+    return row, float(d.min()), candidates
 
 
 def reconstruct(xy, tf):

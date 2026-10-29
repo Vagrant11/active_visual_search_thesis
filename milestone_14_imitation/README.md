@@ -1,7 +1,7 @@
 # M14：ETO 老师轨迹的模仿学习
 
 输入 φ 的 Fourier 系数 φ_k（BasisFunc([8,8])，64 维），输出整条开环轨迹：50 个节点的位置 + tf。起点、终点固定，无障碍。
-对比三种学生：最近邻、MSE 回归、条件 diffusion。只用 train/val，不使用 test。CPU 限制为 2 线程（`runtime.py`）。
+对比三种学生：最近邻、MSE 回归、条件 diffusion。只用 train/val，不使用 test。CPU 线程默认 2，`M14_THREADS` 可覆盖（`runtime.py`；双峰训练用 4）。
 本目录之外的文件不改；milestone_13 只读一次，用于复制函数和比对初猜。
 
 ## 文件
@@ -9,11 +9,13 @@
 | 文件 | 作用 |
 |---|---|
 | `runtime.py` | 缓存放在本目录，不写字节码，线程数 2，XLA 单线程 |
-| `common.py` | 路径、IO、线性 [-1,1] 缩放、由位置差分重建速度/控制、原始输出约束检查、时间缩放倍数 |
+| `common.py` | 路径、IO、学生配方常量、线性 [-1,1] 缩放、Λ 最近邻、由位置差分重建速度/控制、原始输出约束检查、时间缩放倍数 |
+| `students.py` | diffusion / 回归的 torch 部分（日程、网络、训练循环、采样器），第 1 步与双峰共用；移出后重训 M6 与原结果逐位相同 |
 | `m13_functions.py` | 从 M13 `common.py` 逐字复制的分类 / Bezier / 密度函数，r 只用 σ |
 | `copy_provenance.py` → `m13_provenance.json` | 复制时 M13 源文件和各函数的 SHA-256（一次性） |
 | `test_modes.py` | 分类单元测试（已知顺序的构造轨迹，首次进入时刻的解析值） |
 | `m6_pipeline.py` | 第 1–2 步：M6 上训练、生成、评测、报告；结果在 `m6/`，运行检查在 `m6_smoke/` |
+| `bimodal_students.py` | 第 5 步：双峰 train 训练、val 分三组评测、老师平均轨迹诊断、示例图；结果在 `bimodal_students/`，运行检查在 `bimodal_students_smoke/` |
 | `generate_bimodal.py` | 第 3 步：双峰 ETO 数据生成；`--phase check` 结果在 `bimodal_check.json`，冒烟 8 次在 `bimodal_smoke/`，全量 1280 次在 `bimodal/`（7 worker，已执行一次） |
 
 ## 命令
@@ -23,6 +25,7 @@
 /opt/miniconda3/envs/erg/bin/python -B milestone_14_imitation/m6_pipeline.py --phase all      # 已执行一次；再次执行会因排他标记拒绝
 /opt/miniconda3/envs/erg/bin/python -B milestone_14_imitation/m6_pipeline.py --phase report   # 只重建报告
 /opt/miniconda3/envs/erg/bin/python -B milestone_14_imitation/generate_bimodal.py --phase check
+/opt/miniconda3/envs/erg/bin/python -B milestone_14_imitation/bimodal_students.py --phase all     # 已执行一次（4 线程）；--phase report 只重建报告
 # 已执行（冒烟与全量各一次）：
 /opt/miniconda3/envs/erg/bin/python -B milestone_14_imitation/generate_bimodal.py --phase run --confirm --workers 7
 ```

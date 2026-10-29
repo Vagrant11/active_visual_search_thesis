@@ -1,4 +1,5 @@
-"""所有缓存限制在 M14；不向旧目录写字节码；CPU 线程限制为 2（ETO 求解正在同机运行）。"""
+"""所有缓存限制在 M14；不向旧目录写字节码；CPU 线程数默认 2（第 1–4 步 ETO 求解在同机运行），
+环境变量 M14_THREADS 可覆盖（双峰训练时机器空闲，用 4）。"""
 # 必须在 numpy / jax / torch 之前导入。
 import os
 from pathlib import Path
@@ -6,7 +7,7 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
-THREADS = 2
+THREADS = int(os.environ.get('M14_THREADS', 2))
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(ROOT))
 os.environ['PYTHONDONTWRITEBYTECODE'] = '1'
