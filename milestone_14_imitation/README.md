@@ -16,6 +16,7 @@
 | `test_modes.py` | 分类单元测试（已知顺序的构造轨迹，首次进入时刻的解析值） |
 | `m6_pipeline.py` | 第 1–2 步：M6 上训练、生成、评测、报告；结果在 `m6/`，运行检查在 `m6_smoke/` |
 | `bimodal_students.py` | 第 5 步：双峰 train 训练、val 分三组评测、老师平均轨迹诊断、示例图；结果在 `bimodal_students/`，运行检查在 `bimodal_students_smoke/` |
+| `bimodal_figures.py` | 只读第 5 步结果画补充图：S_02 单行高清版、S_02 老师 vs diffusion 的控制量对比（dpi 300） |
 | `generate_bimodal.py` | 第 3 步：双峰 ETO 数据生成；`--phase check` 结果在 `bimodal_check.json`，冒烟 8 次在 `bimodal_smoke/`，全量 1280 次在 `bimodal/`（7 worker，已执行一次） |
 
 ## 命令

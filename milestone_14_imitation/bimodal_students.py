@@ -338,68 +338,81 @@ def report(cfg):
     print('report: ' + '; '.join(f"{s['group']} {s['method']} E {s['E_mean']:.6f}" for s in summary), flush=True)
 
 
+# 模态分类色（固定顺序，已用 dataviz 校验器检查）+ 线型作为第二编码；图中文字用英文。
+MODE_STYLE = {'1→2': ('#2a78d6', '-'), '2→1': ('#eb6834', (0, (5, 2))), '只到 1': ('#1baf7a', ':'),
+              '只到 2': ('#eda100', '-.'), '都没到': ('#e87ba4', (0, (1, 1)))}
+MODE_ENGLISH = {'1→2': '1→2', '2→1': '2→1', '只到 1': 'only 1', '只到 2': 'only 2', '都没到': 'neither'}
+INK = '#1a1a19'
+
+
+def draw_scene(ax, phi, centers):
+    # φ 热力图、r=σ 圆与峰编号、起终点、单位正方形。
+    from matplotlib.patches import Circle
+    from m13_functions import SIGMA, START, END
+    ax.imshow(phi, origin='lower', extent=(0, 1, 0, 1), cmap='Greys', vmin=0, vmax=phi.max() * 2.2, interpolation='bilinear')
+    for k, c in enumerate(centers):
+        ax.add_patch(Circle(c, SIGMA, fill=False, ls='--', lw=0.8, ec='#3d3d3a'))
+        ax.text(c[0], c[1], str(k + 1), ha='center', va='center', fontsize=10, color='#3d3d3a', fontweight='bold')
+    ax.plot(*START, 'o', ms=7, mfc=INK, mec='white', mew=1.2, zorder=5)
+    ax.plot(*END, 's', ms=7, mfc=INK, mec='white', mew=1.2, zorder=5)
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, 1)
+    ax.set_xticks([])
+    ax.set_yticks([])
+    ax.set_aspect('equal')
+
+
 def figure(out, rows, data):
     # 3 个对称 val φ + 2 个有 2 种模态的一般 val φ，各取编号最前的（不看学生结果）。
+    group = {r['phi_id']: r['group'] for r in rows}
+    picks = sorted(p for p in group if group[p] == 'symmetric')[:3] + sorted(p for p in group if group[p] == 'general_2')[:2]
+    if picks:
+        draw_rows(out, rows, data, picks, 'val_examples', 160)
+    return picks
+
+
+def draw_rows(out, rows, data, picks, name, dpi):
+    # 每个 φ 一行四列：老师全部解 / 回归 / 最近邻 / diffusion，按模态上色。存 figures/<name>.png/.pdf。
     import matplotlib
     import matplotlib.pyplot as plt
     from matplotlib.lines import Line2D
-    from matplotlib.patches import Circle
-    from m13_functions import SIGMA, START, END
     values = np.load(out / 'val_values.npy')
     group = {r['phi_id']: r['group'] for r in rows}
-    picks = sorted(p for p in group if group[p] == 'symmetric')[:3] + sorted(p for p in group if group[p] == 'general_2')[:2]
-    if not picks:
-        return picks
-    # 分类色（固定顺序，已用 dataviz 校验器检查）+ 线型作为第二编码。
-    style = {'1→2': ('#2a78d6', '-'), '2→1': ('#eb6834', (0, (5, 2))), '只到 1': ('#1baf7a', ':'),
-             '只到 2': ('#eda100', '-.'), '都没到': ('#e87ba4', (0, (1, 1)))}
-    english = {'1→2': '1→2', '2→1': '2→1', '只到 1': 'only 1', '只到 2': 'only 2', '都没到': 'neither'}
     samples = sum(r['phi_id'] == picks[0] and r['method'] == 'diffusion' for r in rows)
     titles = ('Teacher (all ETO solutions)', 'MSE regression', 'Nearest neighbour (Λ)', f'Diffusion ({samples} samples)')
     matplotlib.rcParams.update({'font.size': 9, 'axes.edgecolor': '#8a8a85', 'axes.linewidth': 0.6})
-    fig, axes = plt.subplots(len(picks), 4, figsize=(12, 3.05 * len(picks) + 0.6), squeeze=False)
+    height = max(3.05 * len(picks) + 0.6, 4.2)    # 单行时留出列标题的空间；多行不受影响
+    fig, axes = plt.subplots(len(picks), 4, figsize=(12, height), squeeze=False)
     for i, p in enumerate(picks):
         source = next(r['source_row'] for r in rows if r['phi_id'] == p)
-        phi = data['phi_grid'][source]
-        centers = data['centers'][source]
         panels = (('ETO',), ('regression',), ('nn_lambda',), ('diffusion',))
         for j, (method,) in enumerate(panels):
             ax = axes[i, j]
-            ax.imshow(phi, origin='lower', extent=(0, 1, 0, 1), cmap='Greys', vmin=0, vmax=phi.max() * 2.2, interpolation='bilinear')
-            for k, c in enumerate(centers):
-                ax.add_patch(Circle(c, SIGMA, fill=False, ls='--', lw=0.8, ec='#3d3d3a'))
-                ax.text(c[0], c[1], str(k + 1), ha='center', va='center', fontsize=10, color='#3d3d3a', fontweight='bold')
+            draw_scene(ax, data['phi_grid'][source], data['centers'][source])
             selected = [(r, values[n]) for n, r in enumerate(rows) if r['phi_id'] == p and r['method'] == method]
             for r, v in selected:
-                color, ls = style.get(r['mode'], ('#3d3d3a', '-'))
+                color, ls = MODE_STYLE.get(r['mode'], ('#3d3d3a', '-'))
                 ax.plot(v[:100:2], v[1:100:2], color=color, ls=ls, lw=1.6 if len(selected) == 1 else 1.1, alpha=0.9 if len(selected) <= 4 else 0.75)
-            ax.plot(*START, 'o', ms=7, mfc='#1a1a19', mec='white', mew=1.2, zorder=5)
-            ax.plot(*END, 's', ms=7, mfc='#1a1a19', mec='white', mew=1.2, zorder=5)
             counts = mode_counts([r for r, _ in selected])
-            label = ', '.join(f'{english[m]} ×{c}' for m, c in counts.items() if c)
+            label = ', '.join(f'{MODE_ENGLISH[m]} ×{c}' for m, c in counts.items() if c)
             if len(selected) == 1:
-                label = f"{english.get(selected[0][0]['mode'], '?')}, E={selected[0][0]['E']:.4f}"
-            ax.text(0.02, 0.02, label, transform=ax.transAxes, fontsize=8, color='#1a1a19', va='bottom',
+                label = f"{MODE_ENGLISH.get(selected[0][0]['mode'], '?')}, E={selected[0][0]['E']:.4f}"
+            ax.text(0.02, 0.02, label, transform=ax.transAxes, fontsize=8, color=INK, va='bottom',
                     bbox=dict(boxstyle='round,pad=0.25', fc='white', ec='none', alpha=0.85))
-            ax.set_xlim(0, 1)
-            ax.set_ylim(0, 1)
-            ax.set_xticks([])
-            ax.set_yticks([])
-            ax.set_aspect('equal')
             if i == 0:
                 ax.set_title(titles[j], fontsize=10)
         axes[i, 0].set_ylabel(f"{p} ({'symmetric' if group[p] == 'symmetric' else 'general, 2 modes'})", fontsize=9)
-    handles = [Line2D([], [], color=c, ls=ls, lw=1.6, label=english[m]) for m, (c, ls) in style.items()]
-    handles += [Line2D([], [], ls='', marker='o', mfc='#1a1a19', mec='white', ms=7, label='start'),
-                Line2D([], [], ls='', marker='s', mfc='#1a1a19', mec='white', ms=7, label='end'),
+    handles = [Line2D([], [], color=c, ls=ls, lw=1.6, label=MODE_ENGLISH[m]) for m, (c, ls) in MODE_STYLE.items()]
+    handles += [Line2D([], [], ls='', marker='o', mfc=INK, mec='white', ms=7, label='start'),
+                Line2D([], [], ls='', marker='s', mfc=INK, mec='white', ms=7, label='end'),
                 Line2D([], [], ls='--', color='#3d3d3a', lw=0.8, label='r = σ = 0.13')]
     fig.legend(handles=handles, loc='lower center', ncol=len(handles), frameon=False, fontsize=9)
-    fig.tight_layout(rect=(0, 0.035, 1, 1))
+    # 图例约占 0.5 英寸；5 行时与原来的 0.035 相同。
+    fig.tight_layout(rect=(0, max(0.035, 0.5 / height), 1, 1))
     (out / 'figures').mkdir(exist_ok=True)
-    fig.savefig(out / 'figures/val_examples.png', dpi=160)
-    fig.savefig(out / 'figures/val_examples.pdf')
+    fig.savefig(out / f'figures/{name}.png', dpi=dpi)
+    fig.savefig(out / f'figures/{name}.pdf')
     plt.close(fig)
-    return picks
 
 
 def write_report(out, result, summary, per_phi, diagnosis, picks, cfg):
