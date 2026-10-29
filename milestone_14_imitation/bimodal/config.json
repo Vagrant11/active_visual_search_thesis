@@ -1,0 +1,59 @@
+{
+  "n_phi": 300,
+  "n_symmetric": 20,
+  "seeds": {
+    "general": 2026102941,
+    "symmetric": 2026102942,
+    "split": 2026102943
+  },
+  "center_range": [
+    0.2,
+    0.8
+  ],
+  "min_peak_distance": 0.52,
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "sigma": 0.13,
+  "background": 0.03,
+  "grid_size": 40,
+  "density": "normalize(sum_j 0.5*exp(-d_j^2/(2 sigma^2)) + 0.03) (M13 density, copied)",
+  "split": {
+    "general": "permutation(seed split): 80/10/10",
+    "symmetric": "S_00-S_09 val, S_10-S_19 test"
+  },
+  "peak_numbering": {
+    "general": "sampling order",
+    "symmetric": "peak 1 above y=x"
+  },
+  "planner": "unchanged milestone_3.planner.plan",
+  "N": 50,
+  "gamma": 0.05,
+  "tf_init": 10.0,
+  "maxiter": 600,
+  "ftol": 1e-09,
+  "u_max_per_component": 1,
+  "speed_max": 1,
+  "start": [
+    0.1,
+    0.1,
+    0,
+    0
+  ],
+  "end": [
+    0.9,
+    0.9,
+    0,
+    0
+  ],
+  "basis": [
+    8,
+    8
+  ],
+  "initialization": "M13 cubic Bezier ids [0, 1, 4, 5] (seed 2026102904), shared; v/u init zero",
+  "modes": "M13 classify (copied), r = sigma = 0.13",
+  "threads": "XLA/BLAS single thread per worker",
+  "attempts_per_pair": 1,
+  "retries": 0
+}

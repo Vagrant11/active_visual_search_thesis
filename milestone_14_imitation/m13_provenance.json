@@ -1,0 +1,27 @@
+{
+  "source": "milestone_13_teacher_modes/common.py",
+  "source_file_sha256": "db259f514f4328ad542ae6649c6218e57e277e9bd4942be4e1c985cf90700f56",
+  "source_mtime_ns": 1793248378019207530,
+  "recorded_unix_time": 1793250330.088174,
+  "functions": {
+    "initial_guesses": "f66b884a73568906e5d2b9ac802da8f94df4c1a92e8f8ec9a542af5229789d53",
+    "grid": "ba90b0da7c673d06e955216b7d84bf762d50b857751012e49370cc1fabe2722e",
+    "density": "c5aab09ae8661b11d570a02973a14ec2e78a3317739eb35f79ee36dbc4fa8d0a",
+    "resample": "85fd78191cb84317c39598951bc12925e21142739db97d764e0ee6c0c23d3a29",
+    "first_entry": "6b8508ce9faa090b8a4a4e5db0ed5350d257b8299f61fcc991254fdeadbc2832",
+    "mode_from_times": "50eb8c2080851fad9763f994b41cc7e453c31128f5bab0bec1042a8da580ff78",
+    "classify": "d57c50b697a21cff307436df03635a09c676a360a227f0f373c51e097a66be15"
+  },
+  "verbatim_identical": {
+    "initial_guesses": true,
+    "grid": true,
+    "density": true,
+    "resample": true,
+    "first_entry": true,
+    "mode_from_times": true,
+    "classify": true
+  },
+  "constants_changed": {
+    "RADII": "M13 (0.5, 1.0, 1.5) -> M14 (1.0,)"
+  }
+}

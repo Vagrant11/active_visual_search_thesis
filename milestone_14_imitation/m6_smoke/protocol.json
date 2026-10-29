@@ -1,0 +1,63 @@
+{
+  "data": "milestone_6_dataset_pilot/full/dataset.npz",
+  "data_sha256": "2cc47bc31a6f5f9927ecd8398dd523e83d92536b8a7578ce2d3f5c8114d04c3e",
+  "split": "M6 original (seed 20261007): 160/20/20 phi; test rows not extracted",
+  "train_rows": 480,
+  "train_phi": 160,
+  "val_rows": 60,
+  "val_phi": 20,
+  "condition": "phi_k, BasisFunc([8,8]) 64 coefficients; train-only per-dimension z-score, std floor 1e-3",
+  "target": "50x2 positions + tf (101); constant dims [0,1,2,3,98,99] excluded from diffusion noise/loss and regression outputs",
+  "target_scaling": "global linear [-1,1] for BOTH models: positions physical [0,1], tf train [min,max]",
+  "diffusion": {
+    "recipe": "M7 debug stage 4",
+    "width": 256,
+    "hidden_layers": 3,
+    "time_embedding": 32,
+    "steps": 100,
+    "schedule": "cosine s=0.008, beta max 0.999",
+    "prediction": "clean x0",
+    "sampler": "stochastic DDPM ancestral, posterior variance, x0 clipped to [-1,1] each step, constants written back",
+    "samples_per_phi": 2,
+    "sample_seed": "20261009+10000+phi_seed*16+sample_id",
+    "training_rng": 20261110
+  },
+  "regression": {
+    "recipe": "M9 regression_fixed_constants with linear [-1,1] targets",
+    "width": 283,
+    "hidden_layers": 3,
+    "outputs": 95,
+    "training_rng": 20261011,
+    "init": "seed 20261009 after constructing diffusion (M9 stream)"
+  },
+  "training": {
+    "updates": 200,
+    "batch": 64,
+    "sampling": "with replacement",
+    "optimizer": "Adam",
+    "lr": 0.001,
+    "weights": "final update for both; val loss recorded only as curve",
+    "threads": 2
+  },
+  "nearest": {
+    "main": "Lambda-weighted sum_k lamk (phi_k - phi_k')^2 over train rows; tie -> shortest tf (then lowest row)",
+    "raw": "unweighted sum (phi_k - phi_k')^2, first train row on ties (M7 rule)"
+  },
+  "lamk": "planner ErgodicMetric(BasisFunc([8,8])).lamk = (1+|k_int|^2)^(-3/2); basis.k_list already includes pi",
+  "evaluation": {
+    "E": "milestone_3/planner.py:87 get_ck + ErgodicMetric, dt=tf/50",
+    "E_main": "<= 0.05+1e-6 (tolerance)",
+    "E_also": [
+      "<=0.05 strict",
+      "<=0.055",
+      "<=0.06"
+    ],
+    "constraints": "raw outputs; v0..v48 = diff(p)/dt, v49=0; u0..u48 = diff(v)/dt; |u|<=1+1e-6 per component; ||v||^2<=1+1e-6; [0,1]^2 with 1e-6 (strict also); endpoint component error <=1e-5",
+    "scale_factor": "max(1, max||v||, sqrt(max|u|)); raw value also kept",
+    "tf_ratio": "student tf / mean tf of the phi's ETO solutions",
+    "modes": "M13 classify copied verbatim, r = sigma = 0.13, single peak: 到达/未到达"
+  },
+  "check": "diffusion val E mean vs M7 stage 4 0.05254314601991861; >10% deviation -> stop and investigate",
+  "smoke": true,
+  "test_used": false
+}

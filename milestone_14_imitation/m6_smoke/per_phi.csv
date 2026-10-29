@@ -1,0 +1,4 @@
+phi_seed,teacher_modes,teacher_mode_count,teacher_tf_mean,diffusion_reached,diffusion_missed,diffusion_classes_covered,regression_mode,nn_lambda_mode,nn_raw_mode,nn_lambda_phi,nn_raw_phi,nn_same_phi,nn_lambda_candidate_phi,nn_lambda_candidate_rows,nn_lambda_init_id,nn_raw_init_id,diffusion_E_mean,diffusion_E_min,regression_E,nn_lambda_E,nn_raw_E
+5,到达,1,4.641084905383504,2,0,1,到达,到达,到达,50,124,False,1,3,2,0,0.060600265633110696,0.05865474259032137,0.06747114308863592,0.05271222828787744,0.05235465116064893
+19,到达,1,4.894960976334236,2,0,1,到达,到达,到达,78,78,True,1,3,2,0,0.0504966448892267,0.05049599062127812,0.05806931634779773,0.05037856779626476,0.05037823630348044
+20,到达,1,4.5086420332316814,2,0,1,到达,到达,到达,35,35,True,1,3,2,0,0.07206373551472212,0.07161065531626551,0.06770250986658985,0.05802801001273023,0.058130907932797925

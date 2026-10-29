@@ -1,0 +1,22 @@
+{
+  "parameters": {
+    "diffusion": 208229,
+    "regression": 206119
+  },
+  "seconds": {
+    "diffusion": 17.88367583299987,
+    "regression": 14.729506708914414
+  },
+  "updates": 8000,
+  "train_rows": 480,
+  "weights": "final update, no checkpoint selection",
+  "checks": {
+    "condition_scaling_equals_M7": true,
+    "target_scaling_equals_M7_stage4": true,
+    "schedule_equals_M7": true,
+    "diffusion_weights_max_abs_diff_vs_M7_stage4": 0.0,
+    "diffusion_weights_bitwise_equal_M7_stage4": true
+  },
+  "torch_version": "2.10.0",
+  "threads": 2
+}

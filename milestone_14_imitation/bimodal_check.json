@@ -1,0 +1,47 @@
+{
+  "n_phi": 300,
+  "n_symmetric": 20,
+  "attempts": 1280,
+  "split": {
+    "general": {
+      "train": 240,
+      "val": 30,
+      "test": 30
+    },
+    "symmetric": {
+      "train": 0,
+      "val": 10,
+      "test": 10
+    }
+  },
+  "centers_in_range": true,
+  "min_peak_distance": 0.5209314551336166,
+  "distance_threshold": 0.52,
+  "mean_draws_general": 10.293333333333333,
+  "symmetric_grid_max_transpose_difference": 0.0,
+  "symmetric_peak1_above_diagonal": true,
+  "general_prefix_stable": true,
+  "m13_guesses": {
+    "path": "milestone_13_teacher_modes/inputs/initial_guesses.npz",
+    "sha256": "e4cc9ee88dca8c777f280798f098fb6744b78972014f315cef188a2cb88508a3",
+    "control_points_equal": true,
+    "initial_positions_equal": true,
+    "initial_velocities_zero": true,
+    "initial_controls_zero": true,
+    "initial_tf": 10.0,
+    "selected": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "selected_interior_halves": [
+      "upper_left",
+      "upper_left",
+      "lower_right",
+      "lower_right"
+    ]
+  },
+  "solver_called": false,
+  "passed": true
+}
