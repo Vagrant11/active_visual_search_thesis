@@ -1,0 +1,15 @@
+# Learning environment (PyTorch). Used only for training/sampling the
+# trajectory students in milestones 7, 9, 12 and 14; those pipelines call
+# the `erg` environment for planning and evaluation.
+#   conda env create -f environment-ai.yml
+name: ai
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch==2.10.0
+      - numpy==1.26.4
+      - scipy==1.15.3
+      - matplotlib==3.10.8

@@ -1,62 +1,161 @@
-# Active Visual Search Thesis
+# Active Visual Search with Time-Optimal Ergodic Planning
 
-This repository contains Leo Fang's thesis experiments for active visual search
-with ergodic planning.
+Leo Fang's honours thesis experiments. A camera-carrying robot must find a
+static target in a 2D workspace with occluders. A spatial prior φ over target
+locations is given to the **time-optimal ergodic (ETO) planner** of Dong,
+Berger and Abraham. The planner returns the shortest-duration trajectory whose
+ergodic metric against φ stays below a bound γ. Each trajectory is then replayed
+through a visibility simulator (sensing range, field of view, line-of-sight
+occlusion, fixed-rate camera pan) to measure detection probability and
+first-detection time.
 
-The public time-optimal ergodic search implementation by Dong, Berger, and
-Abraham is kept as a git submodule under:
+The work has two threads:
 
-```text
-external/time_optimal_ergodic_search/
-```
+1. **Prior error → search performance (M1–M5).** How do structurally different
+   errors in φ, matched in Jensen–Shannon divergence, change first-detection
+   time under the ETO planner?
+2. **Amortising the planner (M6–M14).** ETO takes several seconds per solve.
+   Can a model learn φ → trajectory from ETO "teacher" solutions? The milestones
+   compare nearest-neighbour lookup, MSE regression and conditional diffusion
+   with each other, with ETO, and with classical search baselines.
 
-This keeps the thesis code separate from the upstream reference implementation.
+![ETO teacher vs. three students on a symmetric bimodal prior](milestone_14_imitation/bimodal_students/figures/S_02_row.png)
+
+*M14, symmetric bimodal prior. ETO finds both visit orders (1→2 and 2→1). MSE
+regression averages them into a path that visits neither peak. Diffusion
+reproduces both modes.*
+
+## Current status (December 2026)
+
+Learned-model results below are on validation splits. Apart from M7's one-time
+pilot test evaluation, test splits have not been opened.
+
+- **Controlled prior errors (M4).** The frozen formal suite contains 552 plans
+  across 12 scenes and 2 γ values, of which 546 are valid. At γ = 0.1, a uniform
+  prior loses 28.9 pp of detection probability against the oracle. Spatial
+  shift, blur, false-hotspot and false-negative priors at JS = 0.05 nats lose
+  about 2–5 pp. The protocol was frozen in advance and makes no ranking between
+  error families.
+- **Datasets (M6, M8, M10).** 3,400 single-shot ETO solves are recorded with
+  no retries and no cherry-picking, and failures stay in the denominators:
+  600/600 valid without obstacles, 996/1000 in an obstacle scene, and 1794/1800
+  on 1–3 component Gaussian-mixture priors.
+- **Learned generators (M7, M9, M12).** Diffusion samples a trajectory in about
+  5 ms, against about 8 s for an ETO solve. On M12, its ergodic metric is
+  statistically indistinguishable from nearest-neighbour lookup (the bootstrap
+  95% CI of the difference spans 0). However, raw diffusion samples violate the
+  acceleration bound in 100% of cases, whereas nearest-neighbour trajectories
+  are always physically feasible.
+- **Classical baselines (M11).** At a common time budget, ETO reaches
+  P<sub>det</sub> = 0.79. The best classical policy, greedy-on-posterior, reaches
+  0.75, and a fast lawnmower sweep reaches 0.56.
+- **Multimodal teachers (M13, M14).** On bimodal priors, ETO converges to
+  different visit orders depending on initialisation. MSE regression collapses
+  these modes: its ergodic metric is 0.24–0.30 against the 0.05 target, which
+  matches the node-wise average of the teacher solutions. Diffusion keeps both
+  visit orders with mean ergodic metric ≈ 0.052. It still needs about 1.5–1.8×
+  time scaling to satisfy the control bounds.
+
+### Next steps
+
+- Make generated trajectories executable: enforce dynamics and control limits
+  during sampling, or use diffusion samples as warm starts for ETO, rather than
+  rescaling time afterwards.
+- Run the single, pre-registered evaluation on the held-out test splits.
+- Bring learned generators back to the first thread: test how they behave when
+  the conditioning prior φ is itself wrong (M4 error families), and move from
+  synthetic priors to priors produced by a visual model.
 
 ## Milestones
 
-```text
-milestone_1/
-    Reproduces the qualitative gamma-vs-optimized-time behavior using the
-    authors' public time-optimal ergodic planner.
+| # | Directory | What it does |
+|---|---|---|
+| 1 | [`milestone_1`](milestone_1/README.md) | Reproduces the γ-vs-optimal-time behaviour of the reference ETO planner |
+| 2 | [`milestone_2`](milestone_2/README.md) | 2D visibility simulator and first-detection time, with unit tests |
+| 3 | [`milestone_3`](milestone_3/README.md) | Planner → target-blind camera execution → paired oracle vs. biased-prior evaluation |
+| 4 | [`milestone_4`](milestone_4/README.md) | Four prior-error families calibrated to equal JS divergence; frozen Protocol v2 formal suite and mechanism diagnostics |
+| 5 | [`milestone_5_init_sensitivity`](milestone_5_init_sensitivity/README.md) | Sensitivity of ETO solutions to the initial guess, behind an exact-reproduction gate |
+| 6 | [`milestone_6_dataset_pilot`](milestone_6_dataset_pilot/README.md) | φ-conditioned ETO trajectory dataset: 200 priors, no obstacles |
+| 7 | [`milestone_7_diffusion_pilot`](milestone_7_diffusion_pilot/README.md) | First conditional diffusion / regression / nearest-neighbour students, plus debug ablations that fixed the diffusion recipe |
+| 8 | `milestone_8_dataset_obstacle` ([report](milestone_8_dataset_obstacle/full/REPORT.md)) | ETO dataset in an obstacle scene, 5 initial guesses per prior |
+| 9 | [`milestone_9_diffusion_obstacle`](milestone_9_diffusion_obstacle/README.md) | Students in the obstacle scene, with guidance and strict collision accounting |
+| 10 | [`milestone_10_dataset_rich`](milestone_10_dataset_rich/README.md) | Gaussian-mixture priors (K = 1–3, random widths and weights) |
+| 11 | [`milestone_11_classical_baselines`](milestone_11_classical_baselines/README.md) | Lawnmower and greedy posterior search against ETO and learned students at a common budget |
+| 12 | [`milestone_12_diffusion_rich`](milestone_12_diffusion_rich/README.md) | Students on rich priors, with bootstrap comparisons grouped by number of mixture components |
+| 13 | [`milestone_13_teacher_modes`](milestone_13_teacher_modes/README.md) | Which peak ETO visits first on bimodal priors, and how that depends on initialisation |
+| 14 | [`milestone_14_imitation`](milestone_14_imitation/README.md) | Imitation learning from multimodal ETO teachers: nearest neighbour vs. MSE regression vs. diffusion |
 
-milestone_2/
-    Defines a simple 2D visibility simulator and computes first detection time
-    for a target along a known camera trajectory.
+Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
+next to its code. From M7 onwards, milestone READMEs and reports are written in
+Chinese; this page summarises them.
 
-milestone_3/
-    Connects the reference time-optimal ergodic formulation to target-blind
-    camera execution and paired oracle-versus-biased-prior evaluation.
+## Experimental conventions
 
-milestone_4/
-    Generates four controlled prior-error families matched by JS divergence
-    under the frozen Milestone 3 protocol, with a separate small pilot.
-```
+- **Frozen protocols.** Seeds, splits, solver settings and metrics are fixed
+  before running (`PROTOCOL*.md/json`, `config.json`, `manifest.json`).
+- **One shot, failures kept.** Each ETO solve runs once, with no retries and no
+  best-of-N selection. Invalid plans are reported as failures; they are never
+  turned into timeouts or zeros.
+- **Reuse, don't rewrite.** New milestones import the planner, visibility
+  harness and metrics from earlier milestones unchanged. They also record a
+  before/after integrity inventory of earlier files (`protected_before.json`,
+  `integrity.json`, `verification.json`).
+- **Held-out test sets.** Test splits are fixed when each dataset is created
+  and not used for model or checkpoint selection.
 
 ## Setup
 
-After cloning this repository, initialize the upstream baseline code:
-
 ```bash
+git clone --recursive https://github.com/Vagrant11/active_visual_search_thesis.git
+cd active_visual_search_thesis
+# if you cloned without --recursive:
 git submodule update --init --recursive
+
+conda env create -f environment.yml      # "erg": JAX planner + evaluation (all milestones)
+conda env create -f environment-ai.yml   # "ai":  PyTorch students (M7, M9, M12, M14)
 ```
 
-Milestone 1 currently uses the local conda environment that has JAX installed:
+The upstream planner lives in the
+[`external/time_optimal_ergodic_search`](https://github.com/ialab-yale/time_optimal_ergodic_search)
+submodule and is not modified.
+
+## Running
+
+Run commands from the repository root with the `erg` environment active:
 
 ```bash
-env MPLCONFIGDIR=/private/tmp/mplconfig XDG_CACHE_HOME=/private/tmp/xdg-cache \
-  /opt/miniconda3/envs/erg/bin/python milestone_1/run_gamma_sweep.py
+conda activate erg
+
+# Milestone 1: γ sweep with the reference planner
+python milestone_1/run_gamma_sweep.py
+
+# Milestone 2–4 unit tests
+python -m unittest discover milestone_2/tests -v
+python -m unittest discover milestone_3/tests -v
+python -m unittest discover milestone_4/tests -v
+
+# Milestone 3: oracle vs. biased-prior paired experiment (~1 min)
+python -m milestone_3.run_experiment
+
+# Milestone 4: calibrate JS-matched priors (no planning)
+python -m milestone_4.calibrate_priors
 ```
 
-Run the new [Milestone 3 experiment](milestone_3/README.md):
+Most later pipelines can rebuild their reports from saved results without
+re-solving or re-training, for example
+`python -B milestone_12_diffusion_rich/experiment.py --phase report`. Each
+milestone README lists its own commands.
 
-```bash
-env MPLCONFIGDIR=/private/tmp/mplconfig XDG_CACHE_HOME=/private/tmp/xdg-cache \
-  /opt/miniconda3/envs/erg/bin/python -m milestone_3.run_experiment
-```
+**Note on interpreter paths.** The M7–M14 orchestration scripts switch between
+the two environments by absolute interpreter path
+(`/opt/miniconda3/envs/{erg,ai}/bin/python`), and some milestone READMEs show
+those paths. These files are left unedited because later milestones' integrity
+inventories record them. On another machine, either install Miniconda at
+`/opt/miniconda3`, symlink your conda base there, or edit the `ERG`/`AI`
+constants at the top of the script you want to run.
 
-Generate [Milestone 4 calibrated priors](milestone_4/README.md) without planning:
+## Acknowledgements
 
-```bash
-env MPLCONFIGDIR=/private/tmp/mplconfig XDG_CACHE_HOME=/private/tmp/xdg-cache \
-  /opt/miniconda3/envs/erg/bin/python -m milestone_4.calibrate_priors
-```
+The ETO planner is the public implementation accompanying Dong, Berger and
+Abraham's time-optimal ergodic search work
+([ialab-yale/time_optimal_ergodic_search](https://github.com/ialab-yale/time_optimal_ergodic_search)).

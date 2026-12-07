@@ -1,0 +1,18 @@
+# Planner / evaluation environment (JAX). Used by every milestone for ETO
+# solving, visibility replay, detection metrics and reports.
+#   conda env create -f environment.yml
+name: erg
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+      - jax==0.4.30
+      - jaxlib==0.4.30
+      - numpy==2.0.2
+      - scipy==1.13.1
+      - matplotlib==3.9.4
+      - pillow==11.3.0
+      - pyyaml==6.0.3     # upstream build_solver.py
+      - ipython==8.18.1   # upstream build_solver.py
