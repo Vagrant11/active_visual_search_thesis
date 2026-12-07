@@ -1,0 +1,3 @@
+group,phi_id,radius_multiplier,valid_count,mode_count,same_mode_pairs,different_mode_pairs,same_mode_mean_L2,different_mode_mean_L2,count_到达,mean_tf_到达,mean_E_到达,count_未到达,mean_tf_未到达,mean_E_未到达,count_1→2,mean_tf_1→2,mean_E_1→2,count_2→1,mean_tf_2→1,mean_E_2→1,count_只到 1,mean_tf_只到 1,mean_E_只到 1,count_只到 2,mean_tf_只到 2,mean_E_只到 2,count_都没到,mean_tf_都没到,mean_E_都没到
+A,A_00,1.0,8,1,28,0,0.1123755637953449,,8,4.474821634568377,0.05000000000459444,0,,,,,,,,,,,,,,,,,
+B,B_00,1.0,8,2,16,12,0.05698077086630243,0.5948194024861042,,,,,,,6,5.58153502082034,0.05000000000199165,2,5.58448014098262,0.05000000000153396,0,,,0,,,0,,

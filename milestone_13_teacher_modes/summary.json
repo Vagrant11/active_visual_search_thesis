@@ -1,0 +1,139 @@
+{
+  "attempts": 320,
+  "valid": 320,
+  "groups": {
+    "A": {
+      "attempts": 80,
+      "valid": 80,
+      "mode_count_distribution": {
+        "1": 10
+      }
+    },
+    "B": {
+      "attempts": 80,
+      "valid": 80,
+      "mode_count_distribution": {
+        "2": 10
+      }
+    },
+    "C": {
+      "attempts": 160,
+      "valid": 160,
+      "mode_count_distribution": {
+        "1": 10,
+        "2": 10
+      }
+    }
+  },
+  "max_mirror_E_abs_error": 1.3183898417423734e-16,
+  "radius_sensitivity": [
+    {
+      "group": "A",
+      "radius_multiplier": 0.5,
+      "valid_solutions": 80,
+      "changed_solution_labels": 1,
+      "phi_count": 10,
+      "changed_phi_mode_counts": 1,
+      "distribution": {
+        "1": 9,
+        "2": 1
+      }
+    },
+    {
+      "group": "A",
+      "radius_multiplier": 1.0,
+      "valid_solutions": 80,
+      "changed_solution_labels": 0,
+      "phi_count": 10,
+      "changed_phi_mode_counts": 0,
+      "distribution": {
+        "1": 10
+      }
+    },
+    {
+      "group": "A",
+      "radius_multiplier": 1.5,
+      "valid_solutions": 80,
+      "changed_solution_labels": 0,
+      "phi_count": 10,
+      "changed_phi_mode_counts": 0,
+      "distribution": {
+        "1": 10
+      }
+    },
+    {
+      "group": "B",
+      "radius_multiplier": 0.5,
+      "valid_solutions": 80,
+      "changed_solution_labels": 39,
+      "phi_count": 10,
+      "changed_phi_mode_counts": 6,
+      "distribution": {
+        "2": 4,
+        "3": 3,
+        "4": 2,
+        "5": 1
+      }
+    },
+    {
+      "group": "B",
+      "radius_multiplier": 1.0,
+      "valid_solutions": 80,
+      "changed_solution_labels": 0,
+      "phi_count": 10,
+      "changed_phi_mode_counts": 0,
+      "distribution": {
+        "2": 10
+      }
+    },
+    {
+      "group": "B",
+      "radius_multiplier": 1.5,
+      "valid_solutions": 80,
+      "changed_solution_labels": 0,
+      "phi_count": 10,
+      "changed_phi_mode_counts": 0,
+      "distribution": {
+        "2": 10
+      }
+    },
+    {
+      "group": "C",
+      "radius_multiplier": 0.5,
+      "valid_solutions": 160,
+      "changed_solution_labels": 24,
+      "phi_count": 20,
+      "changed_phi_mode_counts": 5,
+      "distribution": {
+        "1": 8,
+        "2": 9,
+        "3": 3
+      }
+    },
+    {
+      "group": "C",
+      "radius_multiplier": 1.0,
+      "valid_solutions": 160,
+      "changed_solution_labels": 0,
+      "phi_count": 20,
+      "changed_phi_mode_counts": 0,
+      "distribution": {
+        "1": 10,
+        "2": 10
+      }
+    },
+    {
+      "group": "C",
+      "radius_multiplier": 1.5,
+      "valid_solutions": 160,
+      "changed_solution_labels": 1,
+      "phi_count": 20,
+      "changed_phi_mode_counts": 1,
+      "distribution": {
+        "1": 11,
+        "2": 9
+      }
+    }
+  ],
+  "failure_counts": {}
+}

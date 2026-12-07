@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "smoke": true,
+  "expected_attempts": 16,
+  "recorded_attempts": 16,
+  "valid_attempts": 16,
+  "valid_per_phi": {
+    "A_00": 8,
+    "B_00": 8
+  },
+  "mirror_checks": 8,
+  "max_mirror_E_error": 1.3877787807814457e-17,
+  "symmetry_atol": 1e-12,
+  "symmetry_rtol": 1e-10,
+  "protected_unchanged": true,
+  "errors": [],
+  "exports": {
+    "passed": true,
+    "runs": 16,
+    "per_phi": 2,
+    "per_phi_by_radius": 6,
+    "per_mode": 21,
+    "trajectory_pairs": 168
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "seeds": {
+    "A": 2026102901,
+    "B": 2026102902,
+    "C": 2026102903,
+    "initial": 2026102904
+  },
+  "group_sizes": {
+    "A": 10,
+    "B": 10,
+    "C": 20
+  },
+  "N": 50,
+  "K": 8,
+  "sigma": 0.13,
+  "min_peak_distance": 0.52,
+  "background": 0.03,
+  "grid_size": 40,
+  "density": "normalize(sum_j weight_j * exp(-distance_j^2/(2*sigma^2)) + 0.03)",
+  "gamma": 0.05,
+  "tf_init": 10.0,
+  "u_max_per_component": 1,
+  "speed_max": 1,
+  "start": [
+    0.1,
+    0.1,
+    0,
+    0
+  ],
+  "end": [
+    0.9,
+    0.9,
+    0,
+    0
+  ],
+  "basis": [
+    8,
+    8
+  ],
+  "solver": "unchanged milestone_3.planner.plan / scipy-SLSQP",
+  "maxiter": 600,
+  "ftol": 1e-09,
+  "initialization": "8 shared cubic Bezier curves; initial velocities and controls all zero",
+  "initial_curve_sampling": "linspace(0,1,N), endpoints included as in M6 position guesses",
+  "initial_halves": [
+    "upper_left",
+    "upper_left",
+    "upper_left",
+    "upper_left",
+    "lower_right",
+    "lower_right",
+    "lower_right",
+    "lower_right"
+  ],
+  "node_time": "k*tf/N; terminal hold from (N-1)*tf/N to tf",
+  "fine_dt": 0.001,
+  "entry": "piecewise-linear segment-circle first intersection on fine grid",
+  "radius_multipliers": [
+    0.5,
+    1.0,
+    1.5
+  ],
+  "distance_samples": 2001,
+  "distance": "sqrt(integral_0^1 ||p_i(s*tf_i)-p_j(s*tf_j)||^2 ds), trapezoidal",
+  "symmetry_atol": 1e-12,
+  "symmetry_rtol": 1e-10,
+  "smoke_phi_ids": [
+    "A_00",
+    "B_00"
+  ],
+  "smoke_attempts_reused": true,
+  "attempts_per_pair": 1,
+  "parallel": false,
+  "obstacles": [],
+  "training": false
+}
