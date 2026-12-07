@@ -3,3 +3,8 @@ __pycache__/
 .DS_Store
 .ipynb_checkpoints/
 .pytest_cache/
+
+# Per-run caches and process bookkeeping written by the experiment runners
+.cache/
+*.lock
+*.pid
