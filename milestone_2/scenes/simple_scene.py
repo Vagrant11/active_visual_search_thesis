@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from math import atan2
+from math import pi
 
 import numpy as np
 
@@ -23,7 +23,8 @@ def build_scene(num_steps: int = 80) -> Scene:
     trajectory = []
     for i, (x, y) in enumerate(zip(xs, ys)):
         t = float(i) / 10.0
-        theta = atan2(target[1] - y, target[0] - x)
+        # Fixed-rate camera pan; never use the hidden target to aim.
+        theta = (pi * t / 2 + pi) % (2 * pi) - pi
         trajectory.append((t, float(x), float(y), float(theta)))
 
     return Scene(

@@ -47,7 +47,7 @@ Current demo output:
 
 ```text
 T_find = 4.6
-first_detection_sample = (4.6, 0.5541772151898734, 0.35402008058244666, 0.7494535789350105)
+first_detection_sample = (4.6, 0.5541772151898734, 0.35402008058244666, 0.9424777960769362)
 ```
 
 This creates the task-level metric used later:
@@ -71,5 +71,9 @@ M2.2 first detection time is covered by tests for both visible and never-visible
 trajectories. The demo figure shows the obstacle, target, trajectory, first
 detection point, and camera FOV at detection.
 
-Milestone 3 will connect this simulator to planned trajectories and controlled
-prior-error experiments.
+The demo camera now pans at a fixed pi/2 radians per second, independently of
+the hidden target. Earlier versions aimed the camera using the target position;
+that was only a visibility illustration and was not a valid search policy.
+
+[Milestone 3](../milestone_3/README.md) connects this simulator to planned
+trajectories and an oracle-versus-biased-prior experiment.
