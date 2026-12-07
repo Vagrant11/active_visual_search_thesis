@@ -1,0 +1,15 @@
+{
+  "valid": false,
+  "feasible": true,
+  "solver_success": false,
+  "solver_message": "Iteration limit reached",
+  "iterations": 600,
+  "finite": true,
+  "max_equality_residual": 8.72191208145523e-13,
+  "max_inequality_violation": 3.233788931078507e-11,
+  "collision_free": true,
+  "ergodicity": 0.05000000003233789,
+  "optimization_seconds": 21.413225208,
+  "planning_seconds_including_compile": 22.378796708,
+  "backend": "scipy-SLSQP / upstream formulation"
+}

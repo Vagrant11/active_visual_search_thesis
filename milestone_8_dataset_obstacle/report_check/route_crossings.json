@@ -1,0 +1,562 @@
+[
+  {
+    "phi_seed": 0,
+    "init_id": 0,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 27,
+        "xy": [
+          0.7786872813217485,
+          0.2213127186782515
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 0,
+    "init_id": 1,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 29,
+        "xy": [
+          0.7780935550705301,
+          0.2219064449294699
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 0,
+    "init_id": 2,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.40884439155099217,
+          0.5911556084490078
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.6711204088897775,
+          0.3288795911102224
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.7944124662158432,
+          0.20558753378415687
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 0,
+    "init_id": 3,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 15,
+        "xy": [
+          0.6560772881482011,
+          0.3439227118517989
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.7808995233950318,
+          0.2191004766049682
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.5903032233143267,
+          0.40969677668567334
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 0,
+    "init_id": 4,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.4088483824138675,
+          0.5911516175861325
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.670711488753774,
+          0.32928851124622605
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.794364399106283,
+          0.20563560089371707
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 0,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5808949480942105,
+          0.41910505190578956
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 1,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5808976697417014,
+          0.41910233025829857
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 2,
+    "valid": true,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4012701515717749,
+          0.5987298484282251
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 3,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5808960850386127,
+          0.41910391496138727
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 4,
+    "valid": true,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.40126851949045933,
+          0.5987314805095406
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 0,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6098308727177153,
+          0.39016912728228476
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.3891800838761464,
+          0.6108199161238536
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.417621867834472,
+          0.5823781321655279
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 1,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5867548826886468,
+          0.4132451173113531
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 2,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.39595342031747577,
+          0.6040465796825243
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6039797970808036,
+          0.3960202029191964
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.5808920022034672,
+          0.41910799779653285
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 3,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6098305059088176,
+          0.39016949409118235
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.3891805099346767,
+          0.6108194900653233
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.41762185251472017,
+          0.5823781474852798
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 4,
+    "valid": true,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.4127140141062044,
+          0.5872859858937957
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 0,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.6106647681993115,
+          0.3893352318006885
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.38905986222729627,
+          0.6109401377727037
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.41577409586878894,
+          0.584225904131211
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 1,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.6082125082418768,
+          0.39178749175812316
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.39149501352638133,
+          0.6085049864736186
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.41574870484470344,
+          0.5842512951552966
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 2,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.4014559176562232,
+          0.5985440823437769
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.5981021636036817,
+          0.4018978363963183
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.5808107056656457,
+          0.41918929433435426
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 3,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5828054908091016,
+          0.4171945091908984
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 4,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 32,
+        "xy": [
+          0.36218382871934945,
+          0.6378161712806505
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.6298804873844536,
+          0.3701195126155465
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.5844360290043568,
+          0.41556397099564324
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 0,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5986054776771544,
+          0.40139452232284556
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 1,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5986067604189687,
+          0.40139323958103135
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 2,
+    "valid": true,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.41916990162988965,
+          0.5808300983701103
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 3,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5986049700500786,
+          0.40139502994992143
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 4,
+    "valid": true,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4191693167346954,
+          0.5808306832653046
+        ],
+        "side": "upper_left"
+      }
+    ]
+  }
+]

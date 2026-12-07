@@ -1,0 +1,6 @@
+phi_seed,valid_count,shortest_tf_init_id,highest_pdet_init_id,route_categories_valid,route_sequences_valid,route_categories_returned,init_0_side,init_0_valid,init_1_side,init_1_valid,init_2_side,init_2_valid,init_3_side,init_3_valid,init_4_side,init_4_valid,tf_vs_detection_probability_tf_n,tf_vs_detection_probability_tf_pearson,tf_vs_detection_probability_tf_spearman,tf_vs_weighted_mean_t_find_tf_n,tf_vs_weighted_mean_t_find_tf_pearson,tf_vs_weighted_mean_t_find_tf_spearman
+0,5,3,0,2,2,2,lower_right,True,lower_right,True,mixed,True,lower_right,True,mixed,True,5,-0.3435979580719188,-0.6,5,0.535905656069281,0.7999999999999999
+1,5,4,0,2,2,2,lower_right,True,lower_right,True,upper_left,True,lower_right,True,upper_left,True,5,0.9999999999695716,0.8660254037844386,5,0.9999973987825748,0.7
+2,5,4,0,3,4,3,mixed,True,lower_right,True,mixed,True,mixed,True,upper_left,True,5,0.8375624336759998,0.6668859288553503,5,0.9083203893894614,0.9999999999999999
+3,5,3,4,2,3,2,mixed,True,mixed,True,mixed,True,lower_right,True,mixed,True,5,0.954423108914304,0.7,5,0.6649541321234198,0.7
+4,5,1,2,2,2,2,lower_right,True,lower_right,True,upper_left,True,lower_right,True,upper_left,True,5,0.9999999999482485,0.8660254037844386,5,0.9999997278828747,0.7

@@ -1,0 +1,14 @@
+{
+  "pid": 16084,
+  "process_group": 16084,
+  "command": [
+    "/usr/bin/nohup",
+    "/usr/bin/caffeinate",
+    "-i",
+    "/opt/miniconda3/envs/erg/bin/python",
+    "-u",
+    "-B",
+    "/Users/leofang/Desktop/active_visual_search_thesis/milestone_8_dataset_obstacle/full_runner.py"
+  ],
+  "log": "/Users/leofang/Desktop/active_visual_search_thesis/milestone_8_dataset_obstacle/full/run.log"
+}

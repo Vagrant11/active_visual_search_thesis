@@ -1,0 +1,15 @@
+{
+  "valid": false,
+  "feasible": false,
+  "solver_success": false,
+  "solver_message": "More than 3*n iterations in LSQ subproblem",
+  "iterations": 325,
+  "finite": true,
+  "max_equality_residual": 0.3352390602127784,
+  "max_inequality_violation": 1974600.5638731592,
+  "collision_free": true,
+  "ergodicity": 0.40504250691410626,
+  "optimization_seconds": 15.663740290999998,
+  "planning_seconds_including_compile": 16.657886917,
+  "backend": "scipy-SLSQP / upstream formulation"
+}
