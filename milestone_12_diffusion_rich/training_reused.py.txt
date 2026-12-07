@@ -1,0 +1,112 @@
+def train_and_generate():
+    # 训练只在PyTorch CPU环境执行；固定种子、线程、训练次数，不自动重跑。
+    import torch
+    from torch import nn
+    with (HERE/'training_started.json').open('x') as f:
+        json.dump(dict(unix_time=time.time()), f)
+    data = load(HERE/'train_val.npz')
+    protocol = json.loads((HERE/'PROTOCOL.json').read_text())
+    config = protocol['original_M7_config']
+    spec = protocol['diffusion_spec']
+    torch.set_num_threads(config['threads'])
+    torch.use_deterministic_algorithms(True)
+    torch.manual_seed(config['seed'])
+    train = np.flatnonzero(data['split'] == 'train')
+    val = np.flatnonzero(data['split'] == 'val')
+    target = data['targets']
+    constant = np.asarray(protocol['constant_dimensions'], dtype=int)
+    active = np.setdiff1d(np.arange(target.shape[1]), constant)
+    # 条件尺度只在796条train上拟合；零频系数的标准差沿用1e-3下限。
+    c_mean = data['phi_k'][train].mean(axis=0)
+    c_std = np.maximum(data['phi_k'][train].std(axis=0), 1e-3)
+    # Diffusion位置[0,1]和train的tf范围都映射为[-1,1]。
+    low = np.r_[np.zeros(100), data['tf'][train].min()]
+    high = np.r_[np.ones(100), data['tf'][train].max()]
+    norm = dict(c_mean=c_mean, c_std=c_std, y_mean=(low+high)/2, y_std=(high-low)/2)
+    # 回归基线沿用M7原本的逐维zscore；不额外裁剪或投影回归输出。
+    reg_norm = dict(c_mean=c_mean, c_std=c_std, y_mean=target[train].mean(axis=0),
+        y_std=np.maximum(target[train].std(axis=0), 1e-3))
+    np.savez_compressed(HERE/'diffusion_scaling.npz', **norm, lower_physical=low, upper_physical=high,
+        constant_dimensions=constant, known_physical=target[train[0], constant])
+    np.savez_compressed(HERE/'regression_scaling.npz', **reg_norm)
+    # 日程、MLP和时间编码都复用M7；不换架构或噪声日程。
+    schedule = load(M7/'formal/schedule.npz')
+    np.savez_compressed(HERE/'schedule.npz', **schedule)
+    scope = dict(np=np, torch=torch, nn=nn, TIME_DIM=config['time_embedding_dim'], LAYERS=config['hidden_layers'])
+    for name in ('mlp', 'time_embedding'):
+        extract(M7/'pilot.py', name, scope, parent='train_models')
+    scope.update(beta=torch.tensor(schedule['beta']), alpha=1-torch.tensor(schedule['beta']),
+        alpha_bar=torch.tensor(schedule['alpha_bar']), posterior_variance=torch.tensor(schedule['posterior_variance']))
+    models = dict(diffusion=scope['mlp'](101+config['time_embedding_dim']+64, config['diffusion_width']),
+                  regression=scope['mlp'](64, config['regression_width']))
+    # 与M9固定常量回归相同：删除常量输出头，复制其余初始权重。
+    old_head = models['regression'][-1]
+    new_head = nn.Linear(old_head.in_features, len(active))
+    with torch.no_grad():
+        new_head.weight.copy_(old_head.weight[active]); new_head.bias.copy_(old_head.bias[active])
+    models['regression'][-1] = new_head
+    c = torch.tensor((data['phi_k']-c_mean)/c_std, dtype=torch.float32)
+    clean = torch.tensor((target-norm['y_mean'])/norm['y_std'], dtype=torch.float32)
+    reg_clean = torch.tensor((target-reg_norm['y_mean'])/reg_norm['y_std'], dtype=torch.float32)
+    train_ids, val_ids = torch.tensor(train), torch.tensor(val)
+    # 验证噪声独立固定，不消耗训练随机数，也不用于diffusion权重选择。
+    vg = torch.Generator().manual_seed(config['seed']+17)
+    val_t = torch.randint(config['steps'], (5, len(val)), generator=vg)
+    val_noise = torch.randn((5, len(val), 101), generator=vg)
+    curves, runtimes = [], {}
+    for name, model in models.items():
+        rng_seed = protocol['diffusion_rng_seed'] if name == 'diffusion' else protocol['regression_rng_seed']
+        rng = torch.Generator().manual_seed(rng_seed)
+        optimizer = torch.optim.Adam(model.parameters(), lr=config['learning_rate'])
+        losses, best, selected_update = [], float('inf'), spec['updates']
+        started = time.perf_counter()
+        for update in range(1, spec['updates']+1):
+            # 全部有效train解等权、有放回抽样；同一φ的多种绕行解全部保留。
+            ids = train_ids[torch.randint(len(train), (config['batch_size'],), generator=rng)]
+            model.train()
+            if name == 'diffusion':
+                t = torch.randint(config['steps'], (len(ids),), generator=rng)
+                noise = torch.randn((len(ids), 101), generator=rng)
+                ab = scope['alpha_bar'][t, None]
+                noisy = ab.sqrt()*clean[ids]+(1-ab).sqrt()*noise
+                # 常量维不加噪、不计损失；其余维度直接预测干净轨迹。
+                noisy[:, constant] = clean[train[0], constant]
+                prediction = model(torch.cat((noisy, scope['time_embedding'](t), c[ids]), dim=1))
+                loss = (prediction[:, active]-clean[ids][:, active]).square().mean()
+            else:
+                loss = (model(c[ids])-reg_clean[ids][:, active]).square().mean()
+            optimizer.zero_grad(set_to_none=True)
+            loss.backward()
+            optimizer.step()
+            losses.append(float(loss.detach()))
+            every = 100 if name == 'diffusion' else 80
+            if update % every == 0:
+                model.eval()
+                with torch.inference_mode():
+                    if name == 'diffusion':
+                        errors = []
+                        for t, noise in zip(val_t, val_noise):
+                            ab = scope['alpha_bar'][t, None]
+                            noisy = ab.sqrt()*clean[val_ids]+(1-ab).sqrt()*noise
+                            noisy[:, constant] = clean[train[0], constant]
+                            prediction = model(torch.cat((noisy, scope['time_embedding'](t), c[val_ids]), dim=1))
+                            errors.append(float((prediction[:, active]-clean[val_ids][:, active]).square().mean()))
+                        val_loss = float(np.mean(errors))
+                    else:
+                        val_loss = float((model(c[val_ids])-reg_clean[val_ids][:, active]).square().mean())
+                        # val仅记录学习曲线，不选择checkpoint。
+                curves.append(dict(model=name, update=update, train_loss=float(np.mean(losses)), val_loss=val_loss))
+                losses = []
+            if update % 1000 == 0:
+                print(f'{name}: {update}/{spec["updates"]}', flush=True)
+        # Diffusion使用第8000次更新，不挑checkpoint；回归使用预先声明的val规则。
+        torch.save(model.state_dict(), HERE/(name+'_last.pt'))
+        torch.save(model.state_dict(), HERE/(name+'.pt'))
+        model.load_state_dict(torch.load(HERE/(name+'.pt'), weights_only=True))
+        model.eval()
+        runtimes[name] = dict(seconds=time.perf_counter()-started, updates=spec['updates'],
+            selected_update=selected_update, parameters=sum(p.numel() for p in model.parameters()))
+    write_csv(HERE/'training_curve.csv', curves)
+    write_json(HERE/'training_runtime.json', dict(methods=runtimes, torch_version=torch.__version__,
+        train_rows=len(train), device='cpu', threads=config['threads'], ema=False))
+

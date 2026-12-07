@@ -1,0 +1,12 @@
+{
+  "diffusion": {
+    "final_weights_exact": true,
+    "finite": true,
+    "output_head": 101
+  },
+  "regression": {
+    "final_weights_exact": true,
+    "finite": true,
+    "output_head": 95
+  }
+}

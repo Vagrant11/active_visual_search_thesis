@@ -1,0 +1,144 @@
+{
+  "train_rows": 1434,
+  "train_phi": 480,
+  "val_rows": 180,
+  "val_phi": 60,
+  "val_phi_by_gaussian_count": {
+    "1": 18,
+    "2": 17,
+    "3": 25
+  },
+  "test_used": false,
+  "no_test_artifact_opened": true,
+  "original_M7_config": {
+    "seed": 20261009,
+    "phase": "formal",
+    "steps": 100,
+    "schedule": "cosine s=0.008, beta max=0.999",
+    "prediction": "epsilon",
+    "sampler": "ancestral DDPM, posterior variance, no clipping/guidance/projection",
+    "epochs": 1000,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "diffusion_width": 256,
+    "regression_width": 283,
+    "hidden_layers": 3,
+    "time_embedding_dim": 32,
+    "parameters": {
+      "diffusion": 208229,
+      "regression": 207823
+    },
+    "torch_version": "2.10.0",
+    "device": "cpu",
+    "threads": 2,
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "python": "3.10.19 (main, Oct 21 2025, 16:37:10) [Clang 20.1.8 ]",
+    "train_rows": 480,
+    "val_rows": 60,
+    "selection": "minimum fixed-noise validation MSE, checked every 10 epochs",
+    "normalization": "train-only per-coordinate affine standardization; std floor 0.001",
+    "samples_per_phi": 8,
+    "nearest_neighbor": "Euclidean distance of RAW Fourier coefficients; earliest training row breaks ties"
+  },
+  "diffusion_spec": {
+    "name": "exclude_constants",
+    "scale": "linear",
+    "prediction": "clean",
+    "fixed": true,
+    "updates": 8000,
+    "ema": false
+  },
+  "diffusion_rng_seed": 20261110,
+  "regression_rng_seed": 20261011,
+  "constant_dimensions": [
+    0,
+    1,
+    2,
+    3,
+    98,
+    99
+  ],
+  "regression_output_dimensions": 95,
+  "regression_scaling": "M9 fixed-constant regression: train-only per-dimension zscore, floor 1e-3; 95 active outputs",
+  "checkpoint_rule": "both final update 8000; no val checkpoint selection, no EMA, no retries",
+  "checkpoint_difference_vs_M9_regression": "M9 selected minimum val MSE; M12 final update per no-selection instruction",
+  "guidance": {
+    "eta": 0.5,
+    "projection": false,
+    "implementation": "original M9 instrument_sampler, one gradient step per reverse step"
+  },
+  "paired_sampling": "seed=20261009+10000+phi_seed*8+sample_id; same seed for guided/unguided; all 8 retained",
+  "nearest": "raw 64-dimensional Fourier Euclidean distance among all valid train rows; first row breaks ties",
+  "distance_comparison": "M10 60 val /480 train phi vs M8-M9 20 val /160 train phi; same raw coefficient basis",
+  "bootstrap": {
+    "seed": 20261012,
+    "replicates": 10000,
+    "unit": "phi",
+    "NN_gap_comparison": "unpaired between datasets",
+    "diffusion_vs_NN": "paired within M10 val"
+  },
+  "primary_gap_metrics": [
+    "ergodic_metric",
+    "detection_probability"
+  ],
+  "interpretation": "95% descriptive bootstrap interval; no universal equivalence/causality claim; engineering feasibility reported separately",
+  "environment": {
+    "obstacles": [
+      {
+        "xmin": 0.43,
+        "ymin": 0.43,
+        "xmax": 0.57,
+        "ymax": 0.57
+      }
+    ],
+    "camera": {
+      "sensing_radius": 0.25,
+      "fov_degrees": 90.0
+    },
+    "budget": 15.0,
+    "observation_dt": 0.05,
+    "scan_rate": 1.5707963267948966,
+    "clearance": 0.015
+  },
+  "collision_disks": [
+    [
+      0.5,
+      0.5,
+      0.11399494936611662
+    ]
+  ],
+  "thresholds": [
+    0.05,
+    0.055,
+    0.06
+  ],
+  "dynamics": "same M9 dt=tf/50; last velocity zero; last control unidentifiable",
+  "plot_phi_seeds_by_K": {
+    "1": [
+      27,
+      69
+    ],
+    "2": [
+      6,
+      24
+    ],
+    "3": [
+      2,
+      4
+    ]
+  },
+  "plot_selection": "first 2 val seeds per K, chosen before training; all samples shown",
+  "source_sha256": {
+    "milestone_9_diffusion_obstacle/pilot.py": "2fa62c270b3a709651423037642ed16de98fda5cab013c6934887a27970cf11e",
+    "milestone_9_diffusion_obstacle/guidance/experiment.py": "769ec2230aa317b4d5f24b842999a0ad69da94ad4cf9aceb069eb47418f5df56",
+    "milestone_9_diffusion_obstacle/regression_fixed_constants/experiment.py": "486ed0910670388db397e953964c09fc5645d18c2fd9c966101d78055358c316",
+    "milestone_7_diffusion_pilot/pilot.py": "7a64a0ae506d46627f029e5bf8e5bf84325ff8ff473da6f96ef59bf5c21e78cf",
+    "milestone_7_diffusion_pilot/debug/ablate.py": "b9480744bc5f960c7b7b9b26b27cb85cca8ec7e35f6e3876354a23fed67908aa",
+    "milestone_7_diffusion_pilot/formal/schedule.npz": "69966923796080f22700f30929ac15c980da873d975417889810581f8201f336",
+    "milestone_10_dataset_rich/config.json": "b405c2c18b2244ef0707ee446f3a2fe358e37eda2c8511d7bb3b379e02336e03",
+    "milestone_3/planner.py": "be4d9d4a8af8654e2b186121998983e809f54bd5699b180c4c819e163ce1b63c",
+    "milestone_4/analyze_pilot.py": "22f02f504536950e2f39ce60ba662baf28ca01a136ea0188c7d286e6bd5bb2d6",
+    "milestone_5_init_sensitivity/common.py": "bc79bb2b02c8a211ee79c0b6a248aec666d56932fedb38d75858d9cb53f2f625"
+  }
+}
