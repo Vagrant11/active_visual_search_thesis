@@ -1,0 +1,115 @@
+{
+  "selected": {
+    "eta": 0.5,
+    "projected": false,
+    "setting": "diff_eta0.5_raw",
+    "selection_key": [
+      0.33125,
+      -0.55,
+      0.055385202366567875,
+      0.5,
+      0
+    ]
+  },
+  "candidates": [
+    {
+      "eta": 0.0,
+      "projected": false,
+      "setting": "diff_eta0_raw",
+      "selection_key": [
+        0.69375,
+        -0.58125,
+        0.05500984765091599,
+        0.0,
+        0
+      ]
+    },
+    {
+      "eta": 0.0,
+      "projected": true,
+      "setting": "diff_eta0_project",
+      "selection_key": [
+        0.69375,
+        -0.58125,
+        0.0551327805578997,
+        0.0,
+        1
+      ]
+    },
+    {
+      "eta": 0.05,
+      "projected": false,
+      "setting": "diff_eta0.05_raw",
+      "selection_key": [
+        0.69375,
+        -0.58125,
+        0.05507884864220719,
+        0.05,
+        0
+      ]
+    },
+    {
+      "eta": 0.05,
+      "projected": true,
+      "setting": "diff_eta0.05_project",
+      "selection_key": [
+        0.69375,
+        -0.58125,
+        0.05517217097399182,
+        0.05,
+        1
+      ]
+    },
+    {
+      "eta": 0.2,
+      "projected": false,
+      "setting": "diff_eta0.2_raw",
+      "selection_key": [
+        0.69375,
+        -0.56875,
+        0.05520554060038487,
+        0.2,
+        0
+      ]
+    },
+    {
+      "eta": 0.2,
+      "projected": true,
+      "setting": "diff_eta0.2_project",
+      "selection_key": [
+        0.69375,
+        -0.56875,
+        0.05522247091347595,
+        0.2,
+        1
+      ]
+    },
+    {
+      "eta": 0.5,
+      "projected": false,
+      "setting": "diff_eta0.5_raw",
+      "selection_key": [
+        0.33125,
+        -0.55,
+        0.055385202366567875,
+        0.5,
+        0
+      ]
+    },
+    {
+      "eta": 0.5,
+      "projected": true,
+      "setting": "diff_eta0.5_project",
+      "selection_key": [
+        0.33125,
+        -0.55,
+        0.055387151955355166,
+        0.5,
+        1
+      ]
+    }
+  ],
+  "selected_on": "val",
+  "test_used": false,
+  "warning": "descriptive val selection; these are not independent generalization results"
+}

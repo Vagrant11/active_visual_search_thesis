@@ -1,0 +1,5 @@
+setting,phi_count,covers_all_ETO_phi,mean_raw_category_count,mean_safe_category_count,mean_node_distance_n,mean_node_distance_mean,mean_node_distance_std,mean_node_distance_median,mean_node_distance_min,mean_node_distance_max,abs_tf_difference_n,abs_tf_difference_mean,abs_tf_difference_std,abs_tf_difference_median,abs_tf_difference_min,abs_tf_difference_max
+diff_eta0.5_raw_smooth_scale,20,5,1.95,1.05,560,0.07987212982057054,0.09119467456249565,0.009939912145194088,0.00015487590527036267,0.2906026081386097,560,1.7205640598549798,2.3588676430319446,0.34401036153758113,5.44615552904304e-05,9.49778998509791
+reg_raw_smooth_scale,20,0,1.0,0.1,0,,,,,,0,,,,,
+reg_project_smooth_scale,20,0,1.0,0.1,0,,,,,,0,,,,,
+reg_gd100_project_smooth_scale,20,0,1.0,0.1,0,,,,,,0,,,,,

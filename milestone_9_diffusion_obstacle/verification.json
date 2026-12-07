@@ -1,0 +1,15 @@
+{
+  "rows": 300,
+  "train_rows": 796,
+  "val_phi": 20,
+  "test_used": false,
+  "no_test_artifacts_opened": true,
+  "all_samples_retained": true,
+  "constant_dimensions_exact": true,
+  "ETO_metrics_reproduced": true,
+  "ETO_routes_match_M8": true,
+  "ETO_all_pass_planner_tolerance": true,
+  "safety_circle_tolerance_independently_checked": true,
+  "old_files_unchanged": true,
+  "changed_paths": []
+}

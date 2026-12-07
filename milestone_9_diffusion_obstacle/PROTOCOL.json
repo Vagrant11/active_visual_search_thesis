@@ -1,0 +1,107 @@
+{
+  "train_rows": 796,
+  "train_phi": 160,
+  "val_rows": 100,
+  "val_phi": 20,
+  "test_used": false,
+  "no_test_artifact_opened": true,
+  "original_M7_config": {
+    "seed": 20261009,
+    "phase": "formal",
+    "steps": 100,
+    "schedule": "cosine s=0.008, beta max=0.999",
+    "prediction": "epsilon",
+    "sampler": "ancestral DDPM, posterior variance, no clipping/guidance/projection",
+    "epochs": 1000,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "diffusion_width": 256,
+    "regression_width": 283,
+    "hidden_layers": 3,
+    "time_embedding_dim": 32,
+    "parameters": {
+      "diffusion": 208229,
+      "regression": 207823
+    },
+    "torch_version": "2.10.0",
+    "device": "cpu",
+    "threads": 2,
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "python": "3.10.19 (main, Oct 21 2025, 16:37:10) [Clang 20.1.8 ]",
+    "train_rows": 480,
+    "val_rows": 60,
+    "selection": "minimum fixed-noise validation MSE, checked every 10 epochs",
+    "normalization": "train-only per-coordinate affine standardization; std floor 0.001",
+    "samples_per_phi": 8,
+    "nearest_neighbor": "Euclidean distance of RAW Fourier coefficients; earliest training row breaks ties"
+  },
+  "diffusion_spec": {
+    "name": "exclude_constants",
+    "scale": "linear",
+    "prediction": "clean",
+    "fixed": true,
+    "updates": 8000,
+    "ema": false
+  },
+  "constant_dimensions": [
+    0,
+    1,
+    2,
+    3,
+    98,
+    99
+  ],
+  "diffusion_rng_seed": 20261110,
+  "regression_rng_seed": 20261011,
+  "diffusion_selection": "8000 updates, final non-EMA weights; no sample selection or retries",
+  "regression_selection": "M7 train-only zscore, val MSE checkpoint selection; 8000 updates, validation every 80 updates",
+  "regression_update_budget": "same 8000 updates as original M7 (1000 epochs x 8 batches); batch64 with replacement",
+  "nearest": "raw Fourier Euclidean distance; first valid train row breaks ties; all 796 are candidates",
+  "sampling_seed_formula": "20261009 + 10000 + phi_seed*8 + sample_id",
+  "environment": {
+    "obstacles": [
+      {
+        "xmin": 0.43,
+        "ymin": 0.43,
+        "xmax": 0.57,
+        "ymax": 0.57
+      }
+    ],
+    "camera": {
+      "sensing_radius": 0.25,
+      "fov_degrees": 90.0
+    },
+    "budget": 15.0,
+    "observation_dt": 0.05,
+    "scan_rate": 1.5707963267948966,
+    "clearance": 0.015
+  },
+  "collision_disks": [
+    [
+      0.5,
+      0.5,
+      0.11399494936611662
+    ]
+  ],
+  "collision_check": "M5 geometry_audit, complete line segments; rectangle and safety disk separately, contact included",
+  "route_check": "M5 route_side as reused by M8; all diagonal crossings, not a strict homotopy classification",
+  "thresholds": [
+    0.05,
+    0.055,
+    0.06
+  ],
+  "dynamics": "M7 geometry_metrics: dt=tf/50; v49=0; u49 unidentifiable",
+  "plotting": "all 20 val phi plus first 6 by phi_seed; chosen before evaluation, no attractive-case selection",
+  "source_sha256": {
+    "milestone_7_diffusion_pilot/pilot.py": "7a64a0ae506d46627f029e5bf8e5bf84325ff8ff473da6f96ef59bf5c21e78cf",
+    "milestone_7_diffusion_pilot/debug/ablate.py": "b9480744bc5f960c7b7b9b26b27cb85cca8ec7e35f6e3876354a23fed67908aa",
+    "milestone_7_diffusion_pilot/debug/diagnose.py": "ed496d707cb5c125e576499cb8690ed09d92e89bef61d591328c95dd197c8969",
+    "milestone_7_diffusion_pilot/formal/training_config.json": "f5106942c153ecf2ced1f6d1416fa07c59ca38554ab8c7005f18ba47838d34ea",
+    "milestone_7_diffusion_pilot/formal/schedule.npz": "69966923796080f22700f30929ac15c980da873d975417889810581f8201f336",
+    "milestone_8_dataset_obstacle/config.json": "bc0acc26aa625038157a8f7bfc9e23bfa05d06617f4605ef1179b9e8252ff327",
+    "milestone_3/planner.py": "be4d9d4a8af8654e2b186121998983e809f54bd5699b180c4c819e163ce1b63c",
+    "milestone_4/analyze_pilot.py": "22f02f504536950e2f39ce60ba662baf28ca01a136ea0188c7d286e6bd5bb2d6",
+    "milestone_5_init_sensitivity/common.py": "bc79bb2b02c8a211ee79c0b6a248aec666d56932fedb38d75858d9cb53f2f625"
+  }
+}

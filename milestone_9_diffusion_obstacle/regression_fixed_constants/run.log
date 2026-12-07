@@ -1,0 +1,25 @@
+PHASE prepare
+Prepared 796 valid train trajectories, 20 val phi; fixed coordinates identified from train only.
+PHASE train_generate
+Fixed-constant regression: 1000/8000
+Fixed-constant regression: 2000/8000
+Fixed-constant regression: 3000/8000
+Fixed-constant regression: 4000/8000
+Fixed-constant regression: 5000/8000
+Fixed-constant regression: 6000/8000
+Fixed-constant regression: 7000/8000
+Fixed-constant regression: 8000/8000
+PHASE evaluate_base
+Matplotlib is building the font cache; this may take a moment.
+Evaluated 30/160 val trajectories.
+Evaluated 60/160 val trajectories.
+Evaluated 90/160 val trajectories.
+Evaluated 120/160 val trajectories.
+Evaluated 150/160 val trajectories.
+PHASE postprocess
+PHASE evaluate_post
+Evaluated 30/60 val trajectories.
+Evaluated 60/60 val trajectories.
+PHASE report
+PHASE verify
+Verified 95 model outputs; fixed coordinates and initial velocity exact in all variants; old files unchanged.

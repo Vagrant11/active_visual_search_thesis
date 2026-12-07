@@ -1,0 +1,21 @@
+{
+  "methods": {
+    "diffusion": {
+      "seconds": 6.871827916998882,
+      "updates": 8000,
+      "selected_update": 8000,
+      "parameters": 208229
+    },
+    "regression": {
+      "seconds": 5.471379249996971,
+      "updates": 8000,
+      "selected_update": 3360,
+      "parameters": 207823
+    }
+  },
+  "torch_version": "2.10.0",
+  "train_rows": 796,
+  "device": "cpu",
+  "threads": 2,
+  "ema": false
+}

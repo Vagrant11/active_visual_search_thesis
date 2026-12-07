@@ -1,0 +1,62 @@
+PHASE prepare
+Traceback (most recent call last):
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/pilot.py", line 585, in <module>
+    dict(run=run,prepare=prepare,train=train_and_generate,evaluate=evaluate,report=report,verify=verify)[phase]()
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/pilot.py", line 102, in prepare
+    specs = ast.literal_eval(next(n.value for n in stage.body if isinstance(n, ast.Assign)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/ast.py", line 107, in literal_eval
+    return _convert(node_or_string)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/ast.py", line 96, in _convert
+    return dict(zip(map(_convert, node.keys),
+  File "/opt/miniconda3/envs/erg/lib/python3.9/ast.py", line 106, in _convert
+    return _convert_signed_num(node)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/ast.py", line 80, in _convert_signed_num
+    return _convert_num(node)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/ast.py", line 71, in _convert_num
+    _raise_malformed_node(node)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/ast.py", line 68, in _raise_malformed_node
+    raise ValueError(f'malformed node or string: {node!r}')
+ValueError: malformed node or string: <ast.Call object at 0x103f8bee0>
+Traceback (most recent call last):
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/pilot.py", line 585, in <module>
+    dict(run=run,prepare=prepare,train=train_and_generate,evaluate=evaluate,report=report,verify=verify)[phase]()
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/pilot.py", line 576, in run
+    subprocess.run([python,'-B',str(Path(__file__).resolve()),'--phase',phase],check=True,cwd=ROOT)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/miniconda3/envs/erg/bin/python', '-B', '/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/pilot.py', '--phase', 'prepare']' returned non-zero exit status 1.
+PHASE prepare
+Prepared 796 train trajectories + 100 val ETO trajectories; no test artifacts opened.
+PHASE train
+diffusion: 1000/8000
+diffusion: 2000/8000
+diffusion: 3000/8000
+diffusion: 4000/8000
+diffusion: 5000/8000
+diffusion: 6000/8000
+diffusion: 7000/8000
+diffusion: 8000/8000
+regression: 1000/8000
+regression: 2000/8000
+regression: 3000/8000
+regression: 4000/8000
+regression: 5000/8000
+regression: 6000/8000
+regression: 7000/8000
+regression: 8000/8000
+Generated all 160 diffusion + 20 regression + 20 nearest + 100 ETO references.
+PHASE evaluate
+Matplotlib is building the font cache; this may take a moment.
+Evaluated 30/300 val trajectories.
+Evaluated 60/300 val trajectories.
+Evaluated 90/300 val trajectories.
+Evaluated 120/300 val trajectories.
+Evaluated 150/300 val trajectories.
+Evaluated 180/300 val trajectories.
+Evaluated 210/300 val trajectories.
+Evaluated 240/300 val trajectories.
+Evaluated 270/300 val trajectories.
+Evaluated 300/300 val trajectories.
+PHASE report
+PHASE verify
+Verified all 300 val rows; no test usage, source files unchanged, ETO metrics reproduced.

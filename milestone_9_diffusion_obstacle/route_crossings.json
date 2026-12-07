@@ -1,0 +1,7310 @@
+[
+  {
+    "row": 0,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5901357724748774,
+          0.40986422752512264
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 1,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4228195891580199,
+          0.57718041084198
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 2,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5900992915708918,
+          0.40990070842910825
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 3,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5901254969265977,
+          0.40987450307340234
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 4,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.42278199498020813,
+          0.5772180050197919
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 5,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.589948733880707,
+          0.410051266119293
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 6,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.42268621000608686,
+          0.5773137899939131
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 7,
+    "phi_seed": 5,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4222066726660439,
+          0.5777933273339562
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 8,
+    "phi_seed": 5,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5175285111553996,
+          0.48247148884460045
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 9,
+    "phi_seed": 5,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5871412840164485,
+          0.41285871598355145
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 10,
+    "phi_seed": 5,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5873429511966844,
+          0.41265704880331555
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 11,
+    "phi_seed": 5,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5873438605089807,
+          0.41265613949101926
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 12,
+    "phi_seed": 5,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4125995808624212,
+          0.5874004191375788
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 13,
+    "phi_seed": 5,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5873432316296252,
+          0.4126567683703748
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 14,
+    "phi_seed": 5,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4125998983749802,
+          0.5874001016250199
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 15,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5563481375237457,
+          0.4436518624762544
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.23727380951290522,
+          0.7627261904870948
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.24366527979951114,
+          0.7563347202004889
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 16,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5540409506131738,
+          0.4459590493868262
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.238066273408656,
+          0.761933726591344
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.24246101360123118,
+          0.7575389863987688
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 17,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5624021742508658,
+          0.4375978257491342
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.23493223647130637,
+          0.7650677635286937
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.250114835253356,
+          0.749885164746644
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 18,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4233216936924808,
+          0.5766783063075192
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 19,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.556400298998818,
+          0.44359970100118196
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.23576514993930744,
+          0.7642348500606926
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.2470219106884275,
+          0.7529780893115725
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 20,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4651050559042075,
+          0.5348949440957925
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 21,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4427261600393277,
+          0.5572738399606723
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 22,
+    "phi_seed": 19,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5615259317949169,
+          0.4384740682050831
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.23596402726118262,
+          0.7640359727388174
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.24906984490813874,
+          0.7509301550918612
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 23,
+    "phi_seed": 19,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.498540734225719,
+          0.501459265774281
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 24,
+    "phi_seed": 19,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5821406678020788,
+          0.41785933219792115
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 25,
+    "phi_seed": 19,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5824164729901381,
+          0.41758352700986195
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 26,
+    "phi_seed": 19,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5824254885804037,
+          0.4175745114195963
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 27,
+    "phi_seed": 19,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.40150334776154095,
+          0.598496652238459
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 28,
+    "phi_seed": 19,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5824153754941966,
+          0.4175846245058033
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 29,
+    "phi_seed": 19,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4106921802007328,
+          0.5893078197992673
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 30,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.40163791282053196,
+          0.598362087179468
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 31,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3941455369789793,
+          0.6058544630210206
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 32,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.39482052601970585,
+          0.6051794739802941
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 33,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3940159382241847,
+          0.6059840617758153
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 34,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3942371869273515,
+          0.6057628130726486
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 35,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3932003866296181,
+          0.6067996133703819
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 36,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.39424758026932216,
+          0.6057524197306778
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 37,
+    "phi_seed": 20,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3939636148827751,
+          0.6060363851172249
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 38,
+    "phi_seed": 20,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.40428025595393663,
+          0.5957197440460633
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 39,
+    "phi_seed": 20,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 19,
+        "xy": [
+          0.6211430310130727,
+          0.37885696898692733
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.3341946030461498,
+          0.6658053969538502
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 39,
+        "xy": [
+          0.41608621934055035,
+          0.5839137806594497
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 40,
+    "phi_seed": 20,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 20,
+        "xy": [
+          0.6140164990693278,
+          0.3859835009306722
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.34340989053143056,
+          0.6565901094685694
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.41644374702613013,
+          0.5835562529738699
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 41,
+    "phi_seed": 20,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 20,
+        "xy": [
+          0.6140165176839184,
+          0.3859834823160816
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3434098297528325,
+          0.6565901702471675
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.4164437454824837,
+          0.5835562545175164
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 42,
+    "phi_seed": 20,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3855904698741514,
+          0.6144095301258486
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 43,
+    "phi_seed": 20,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 20,
+        "xy": [
+          0.614016499233985,
+          0.38598350076601495
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.34340981436276247,
+          0.6565901856372375
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.416443749687226,
+          0.583556250312774
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 44,
+    "phi_seed": 20,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.38559039248968,
+          0.6144096075103199
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 45,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5843899139245894,
+          0.4156100860754106
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.4093847776877488,
+          0.5906152223122513
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.43751682662357205,
+          0.562483173376428
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 46,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5849250263558102,
+          0.4150749736441897
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.40947336980887683,
+          0.5905266301911232
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.43776351491270166,
+          0.5622364850872983
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 47,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.5827496083458263,
+          0.4172503916541737
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.40767725935815186,
+          0.5923227406418481
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.4371854818030258,
+          0.5628145181969741
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 48,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5852694568138435,
+          0.4147305431861566
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.41070361727889304,
+          0.589296382721107
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.437936401251334,
+          0.562063598748666
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 49,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5846092753408021,
+          0.41539072465919785
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.4090442376851054,
+          0.5909557623148947
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.43749390603627025,
+          0.5625060939637297
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 50,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5843241106980565,
+          0.4156758893019436
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.409611041866046,
+          0.590388958133954
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.43764002349407294,
+          0.5623599765059271
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 51,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5839707400125292,
+          0.41602925998747076
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.4089359754077872,
+          0.5910640245922129
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.43770206428225167,
+          0.5622979357177483
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 52,
+    "phi_seed": 30,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.4015366659793152,
+          0.5984633340206849
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 53,
+    "phi_seed": 30,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.42103771787849437,
+          0.5789622821215057
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 54,
+    "phi_seed": 30,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.6076169412866785,
+          0.39238305871332146
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.3890546911681475,
+          0.6109453088318525
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.4190478496534613,
+          0.5809521503465387
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 55,
+    "phi_seed": 30,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.6197973176855051,
+          0.380202682314495
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3622056253228137,
+          0.6377943746771862
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.41434011864749404,
+          0.585659881352506
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 56,
+    "phi_seed": 30,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.6197994505007715,
+          0.38020054949922855
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3621974620699614,
+          0.6378025379300386
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.41433979726401937,
+          0.5856602027359806
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 57,
+    "phi_seed": 30,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3956669009757019,
+          0.6043330990242981
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 58,
+    "phi_seed": 30,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.6082249342183556,
+          0.3917750657816444
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.3879728946102816,
+          0.6120271053897184
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.41831844988756034,
+          0.5816815501124396
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 59,
+    "phi_seed": 30,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.3954885481750988,
+          0.6045114518249012
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 60,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6263152644033615,
+          0.3736847355966385
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 61,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6262305701207771,
+          0.3737694298792229
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 62,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6257370307490033,
+          0.3742629692509967
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 63,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.3993108775255751,
+          0.6006891224744249
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.6454807413999196,
+          0.35451925860008043
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5938704215415455,
+          0.40612957845845454
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 64,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.625808536999495,
+          0.37419146300050493
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 65,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6259991827033449,
+          0.3740008172966551
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 66,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6264968125757943,
+          0.3735031874242057
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 67,
+    "phi_seed": 38,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6260622745620874,
+          0.3739377254379126
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 68,
+    "phi_seed": 38,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.5705569040110845,
+          0.42944309598891545
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 69,
+    "phi_seed": 38,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6077927262081222,
+          0.3922072737918778
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 70,
+    "phi_seed": 38,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6089472874178472,
+          0.3910527125821528
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 71,
+    "phi_seed": 38,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6089471300907505,
+          0.3910528699092495
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 72,
+    "phi_seed": 38,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.3875550027858605,
+          0.6124449972141395
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6717337727880917,
+          0.3282662272119083
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5861838202515887,
+          0.4138161797484114
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 73,
+    "phi_seed": 38,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6089472874767594,
+          0.3910527125232406
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 74,
+    "phi_seed": 38,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.38761025032742386,
+          0.6123897496725761
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6712121210089668,
+          0.3287878789910333
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5860436283252503,
+          0.4139563716747498
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 75,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 27,
+        "xy": [
+          0.2569401409273243,
+          0.7430598590726757
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 76,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 29,
+        "xy": [
+          0.2722334151852948,
+          0.7277665848147051
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 77,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 29,
+        "xy": [
+          0.2712750129146542,
+          0.7287249870853458
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 78,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 31,
+        "xy": [
+          0.29820389939263453,
+          0.7017961006073655
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 79,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 27,
+        "xy": [
+          0.25874138434019955,
+          0.7412586156598004
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 80,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 29,
+        "xy": [
+          0.2729134167945714,
+          0.7270865832054286
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 81,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 29,
+        "xy": [
+          0.2812758065756996,
+          0.7187241934243004
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 82,
+    "phi_seed": 49,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 28,
+        "xy": [
+          0.27059240781330784,
+          0.7294075921866922
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 83,
+    "phi_seed": 49,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 15,
+        "xy": [
+          0.4884906602838818,
+          0.5115093397161182
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.2961870050596945,
+          0.7038129949403055
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.3655395600066625,
+          0.6344604399933376
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 84,
+    "phi_seed": 49,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 18,
+        "xy": [
+          0.5899073844570248,
+          0.4100926155429751
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.224938440304313,
+          0.775061559695687
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.3429378279847666,
+          0.6570621720152334
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 85,
+    "phi_seed": 49,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 19,
+        "xy": [
+          0.5959674326416705,
+          0.4040325673583295
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.2452538904636283,
+          0.7547461095363717
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.36629448625160876,
+          0.6337055137483912
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 86,
+    "phi_seed": 49,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 12,
+        "xy": [
+          0.5883729889266832,
+          0.41162701107331673
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.24591744405671967,
+          0.7540825559432803
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.38852991016103106,
+          0.6114700898389689
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 87,
+    "phi_seed": 49,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.24950631580793084,
+          0.7504936841920692
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 88,
+    "phi_seed": 49,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 12,
+        "xy": [
+          0.5883676388738541,
+          0.41163236112614593
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.2459381690517387,
+          0.7540618309482613
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.38867337630592597,
+          0.6113266236940741
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 89,
+    "phi_seed": 49,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.24950658576817955,
+          0.7504934142318205
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 90,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 20,
+        "xy": [
+          0.6318238557019528,
+          0.36817614429804724
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.211924672081005,
+          0.788075327918995
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.2399938710819455,
+          0.7600061289180545
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 91,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5628040599393888,
+          0.4371959400606113
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.37607694310282713,
+          0.6239230568971729
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.2585182211600188,
+          0.7414817788399812
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 92,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.37591153256521004,
+          0.62408846743479
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 93,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.3758816578831582,
+          0.6241183421168418
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 94,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.3751532135666804,
+          0.6248467864333196
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 95,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 20,
+        "xy": [
+          0.6392530626237501,
+          0.3607469373762499
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.19658975381474444,
+          0.8034102461852556
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.23632917575348214,
+          0.7636708242465179
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 96,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5597168841252477,
+          0.44028311587475233
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.3720800991165949,
+          0.6279199008834051
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.2554891600574017,
+          0.7445108399425984
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 97,
+    "phi_seed": 53,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.3760858534462275,
+          0.6239141465537725
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 98,
+    "phi_seed": 53,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.38911003658572463,
+          0.6108899634142754
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.38180059063559574,
+          0.6181994093644043
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.3244336976478869,
+          0.6755663023521131
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 99,
+    "phi_seed": 53,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.22434453560015016,
+          0.7756554643998499
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 11,
+        "xy": [
+          0.14835687267900943,
+          0.8516431273209906
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 22,
+        "xy": [
+          0.5927372695502018,
+          0.40726273044979816
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.3113870650263099,
+          0.6886129349736901
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.24867535309154326,
+          0.7513246469084567
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 100,
+    "phi_seed": 53,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.1724836626890699,
+          0.8275163373109301
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.2504033568591675,
+          0.7495966431408325
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5833549248955482,
+          0.4166450751044518
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 101,
+    "phi_seed": 53,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.5952621520641637,
+          0.4047378479358363
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.26249441692859654,
+          0.7375055830714035
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.30738429916000964,
+          0.6926157008399904
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 102,
+    "phi_seed": 53,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 16,
+        "xy": [
+          0.24117684890830107,
+          0.758823151091699
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 20,
+        "xy": [
+          0.1483381937490369,
+          0.8516618062509631
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 39,
+        "xy": [
+          0.3796766783715665,
+          0.6203233216284335
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 103,
+    "phi_seed": 53,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5944997146439699,
+          0.4055002853560301
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.3164508109418781,
+          0.6835491890581219
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.25928378350241466,
+          0.7407162164975853
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 104,
+    "phi_seed": 53,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 16,
+        "xy": [
+          0.24116944512840408,
+          0.7588305548715959
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 20,
+        "xy": [
+          0.14830163094585352,
+          0.8516983690541465
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 39,
+        "xy": [
+          0.3796978175692646,
+          0.6203021824307354
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 105,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5717627324640346,
+          0.42823726753596536
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 106,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5838930063825795,
+          0.41610699361742054
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 107,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5851771764221787,
+          0.4148228235778213
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 108,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5843094776768087,
+          0.4156905223231912
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 109,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.41396226273207287,
+          0.5860377372679271
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.5987318801527544,
+          0.4012681198472456
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.5858876198145466,
+          0.41411238018545343
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 110,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.41378302969804054,
+          0.5862169703019595
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.5975955616607213,
+          0.40240443833927875
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.5864479583221324,
+          0.4135520416778676
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 111,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.584582743159341,
+          0.415417256840659
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 112,
+    "phi_seed": 83,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.4138564563217147,
+          0.5861435436782853
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.5977428258471522,
+          0.4022571741528478
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.5865860614671473,
+          0.41341393853285263
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 113,
+    "phi_seed": 83,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 40,
+        "xy": [
+          0.5412457541540097,
+          0.45875424584599034
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 114,
+    "phi_seed": 83,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5889928549854785,
+          0.41100714501452146
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 115,
+    "phi_seed": 83,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5890683558623003,
+          0.4109316441376996
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 116,
+    "phi_seed": 83,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5890723066218496,
+          0.4109276933781504
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 117,
+    "phi_seed": 83,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.3893983098720474,
+          0.6106016901279526
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.6170381133451546,
+          0.3829618866548454
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.584461217686015,
+          0.415538782313985
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 118,
+    "phi_seed": 83,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5890723122541931,
+          0.4109276877458069
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 119,
+    "phi_seed": 83,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.39232798810707653,
+          0.6076720118929234
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6076995121860647,
+          0.39230048781393534
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.5835833207913191,
+          0.4164166792086808
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 120,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.5513665273201568,
+          0.4486334726798432
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.37052649357605083,
+          0.6294735064239492
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.42936246331627614,
+          0.5706375366837239
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 121,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.5536345602196435,
+          0.4463654397803565
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.3700438934513018,
+          0.6299561065486983
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.4274877200038771,
+          0.572512279996123
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 122,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.39792685296207136,
+          0.6020731470379286
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 123,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.5542821332951503,
+          0.4457178667048497
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.37044119587406654,
+          0.6295588041259335
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.42750644861622344,
+          0.5724935513837766
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 124,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.5521849649862688,
+          0.4478150350137312
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.37064477516664274,
+          0.6293552248333573
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.42899780039262,
+          0.57100219960738
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 125,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.39833180863747203,
+          0.6016681913625279
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 126,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.555306036216684,
+          0.44469396378331605
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.3719147921585304,
+          0.6280852078414696
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.42638603020447935,
+          0.5736139697955206
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 127,
+    "phi_seed": 85,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.39890875558010896,
+          0.601091244419891
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 128,
+    "phi_seed": 85,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 41,
+        "xy": [
+          0.4223011652394274,
+          0.5776988347605726
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 129,
+    "phi_seed": 85,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.5961044322657219,
+          0.4038955677342781
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.39702957066298505,
+          0.602970429337015
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.3510863527118131,
+          0.6489136472881869
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 130,
+    "phi_seed": 85,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.6048589923056794,
+          0.3951410076943206
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.35783323668495987,
+          0.6421667633150401
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4129953355547896,
+          0.5870046644452104
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 131,
+    "phi_seed": 85,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.6020035064868171,
+          0.39799649351318295
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.3692596986743844,
+          0.6307403013256156
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4183008983351522,
+          0.5816991016648477
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 132,
+    "phi_seed": 85,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.4011208818477479,
+          0.598879118152252
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 133,
+    "phi_seed": 85,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.6097115973615769,
+          0.39028840263842307
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.34667467209030683,
+          0.6533253279096932
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4147793385132706,
+          0.5852206614867295
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 134,
+    "phi_seed": 85,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.4011204036378028,
+          0.5988795963621972
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 135,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.436943794128013,
+          0.563056205871987
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6391079722930013,
+          0.36089202770699874
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.8265146756981059,
+          0.17348532430189406
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 136,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 17,
+        "xy": [
+          0.6907369842893747,
+          0.3092630157106253
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 21,
+        "xy": [
+          0.7867250949410457,
+          0.21327490505895433
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.6232963399180025,
+          0.37670366008199746
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 137,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.43753148742373654,
+          0.5624685125762634
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6391485591776082,
+          0.36085144082239184
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.8273643049673274,
+          0.17263569503267268
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 138,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.4352955088678049,
+          0.5647044911321951
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.638948781621949,
+          0.36105121837805104
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.828534988941669,
+          0.17146501105833103
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 139,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 17,
+        "xy": [
+          0.6908744301109342,
+          0.3091255698890658
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 21,
+        "xy": [
+          0.7866608320225864,
+          0.2133391679774136
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.6233937306027987,
+          0.3766062693972014
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 140,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.43616458267744596,
+          0.563835417322554
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6382786611358221,
+          0.3617213388641779
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.8300351354758114,
+          0.16996486452418855
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 141,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 17,
+        "xy": [
+          0.6900730056080815,
+          0.3099269943919185
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 21,
+        "xy": [
+          0.7849296455903947,
+          0.2150703544096053
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.6234524889462151,
+          0.37654751105378487
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 142,
+    "phi_seed": 86,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 17,
+        "xy": [
+          0.6904064341649364,
+          0.30959356583506364
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 21,
+        "xy": [
+          0.7839593009924346,
+          0.21604069900756542
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.6241845867068743,
+          0.3758154132931258
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 143,
+    "phi_seed": 86,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 39,
+        "xy": [
+          0.657471955459653,
+          0.34252804454034697
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 144,
+    "phi_seed": 86,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 28,
+        "xy": [
+          0.7592780023733708,
+          0.24072199762662913
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 34,
+        "xy": [
+          0.6537360124638896,
+          0.3462639875361104
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.6283178705660217,
+          0.37168212943397827
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 145,
+    "phi_seed": 86,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 17,
+        "xy": [
+          0.6903124135144582,
+          0.3096875864855418
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 21,
+        "xy": [
+          0.7726283881572172,
+          0.22737161184278276
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.5928541019404462,
+          0.40714589805955387
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 146,
+    "phi_seed": 86,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 29,
+        "xy": [
+          0.7703759051990691,
+          0.22962409480093093
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.7283251567574113,
+          0.2716748432425887
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.6080318335706565,
+          0.3919681664293435
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 147,
+    "phi_seed": 86,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.4075699141928314,
+          0.5924300858071686
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.7814198718597705,
+          0.21858012814022948
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.6172921933205688,
+          0.38270780667943116
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 148,
+    "phi_seed": 86,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 29,
+        "xy": [
+          0.7703759387717151,
+          0.2296240612282849
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.7283250828525007,
+          0.2716749171474993
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.6080318666978841,
+          0.3919681333021159
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 149,
+    "phi_seed": 86,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 19,
+        "xy": [
+          0.4104175184801397,
+          0.5895824815198603
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.6822420843474684,
+          0.3177579156525316
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.6626187427399385,
+          0.3373812572600616
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 150,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 12,
+        "xy": [
+          0.5316734901255895,
+          0.46832650987441055
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 26,
+        "xy": [
+          0.2273997765772424,
+          0.7726002234227576
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.322833341497604,
+          0.677166658502396
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 151,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.20644872255968727,
+          0.7935512774403127
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 152,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.21032123143412348,
+          0.7896787685658765
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 153,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.2110290236632708,
+          0.7889709763367292
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 154,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.20960822450906882,
+          0.7903917754909312
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 155,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.20995827676177517,
+          0.7900417232382249
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 156,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5921453366917763,
+          0.40785466330822373
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.21475371499019744,
+          0.7852462850098025
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 34,
+        "xy": [
+          0.34142811199551676,
+          0.6585718880044832
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 157,
+    "phi_seed": 90,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5937561485832749,
+          0.4062438514167252
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.21386373383692375,
+          0.7861362661630763
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 34,
+        "xy": [
+          0.34104110046220315,
+          0.6589588995377968
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 158,
+    "phi_seed": 90,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 12,
+        "xy": [
+          0.4844370617857981,
+          0.5155629382142018
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 159,
+    "phi_seed": 90,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5813635986299058,
+          0.41863640137009417
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.21872636962758396,
+          0.781273630372416
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.3531572009970027,
+          0.6468427990029972
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 160,
+    "phi_seed": 90,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5812722874789424,
+          0.4187277125210575
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.21823437082426764,
+          0.7817656291757323
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 34,
+        "xy": [
+          0.34680034923371234,
+          0.6531996507662877
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 161,
+    "phi_seed": 90,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 17,
+        "xy": [
+          0.5942362031737827,
+          0.4057637968262173
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.2286432681009676,
+          0.7713567318990324
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 35,
+        "xy": [
+          0.3337090215024975,
+          0.6662909784975025
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 162,
+    "phi_seed": 90,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.23400316264723708,
+          0.7659968373527629
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 163,
+    "phi_seed": 90,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5812722933103802,
+          0.4187277066896198
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.21826846879950665,
+          0.7817315312004933
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 34,
+        "xy": [
+          0.3464687769282037,
+          0.6535312230717963
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 164,
+    "phi_seed": 90,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.23403603236388915,
+          0.7659639676361109
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 165,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.3605461798133663,
+          0.6394538201866337
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.13591199067424245,
+          0.8640880093257576
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.3112503391312822,
+          0.6887496608687178
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 166,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.28441775775805395,
+          0.7155822422419461
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 13,
+        "xy": [
+          0.20901357980414598,
+          0.7909864201958541
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 23,
+        "xy": [
+          0.5927533475305479,
+          0.40724665246945213
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 35,
+        "xy": [
+          0.24721356844304815,
+          0.7527864315569519
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.23751780336932507,
+          0.762482196630675
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 167,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.36041799307656575,
+          0.6395820069234343
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.13616561228909582,
+          0.8638343877109042
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.31076471789016946,
+          0.6892352821098305
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 168,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.36002369964966885,
+          0.6399763003503312
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.1361486948270376,
+          0.8638513051729624
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.31172332770929734,
+          0.6882766722907027
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 169,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.2981909710327632,
+          0.7018090289672368
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 14,
+        "xy": [
+          0.2560737012426572,
+          0.7439262987573427
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 23,
+        "xy": [
+          0.5930732801854193,
+          0.40692671981458073
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 33,
+        "xy": [
+          0.23936801390027151,
+          0.7606319860997285
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.1994119589192133,
+          0.8005880410807867
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 170,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.3014339367856694,
+          0.6985660632143306
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 15,
+        "xy": [
+          0.26511539734190326,
+          0.7348846026580967
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 23,
+        "xy": [
+          0.5924211939219964,
+          0.40757880607800356
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 33,
+        "xy": [
+          0.24321834104180756,
+          0.7567816589581924
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.18873197415922555,
+          0.8112680258407745
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 171,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.2966988441800053,
+          0.7033011558199947
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 14,
+        "xy": [
+          0.24986941860805853,
+          0.7501305813919414
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 23,
+        "xy": [
+          0.5928007971822811,
+          0.4071992028177189
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 33,
+        "xy": [
+          0.23853937213325288,
+          0.7614606278667471
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.2029708053516169,
+          0.7970291946483831
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 172,
+    "phi_seed": 94,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.285622080926297,
+          0.7143779190737031
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 14,
+        "xy": [
+          0.2231009263378655,
+          0.7768990736621345
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 23,
+        "xy": [
+          0.5921072263392839,
+          0.4078927736607161
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 35,
+        "xy": [
+          0.24106911810013393,
+          0.7589308818998661
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.22981946181172458,
+          0.7701805381882754
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 173,
+    "phi_seed": 94,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.2764513419123688,
+          0.7235486580876311
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 15,
+        "xy": [
+          0.26823024812817986,
+          0.7317697518718201
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 19,
+        "xy": [
+          0.4212848828118892,
+          0.5787151171881108
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.2423260531147756,
+          0.7576739468852244
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.23519670632886777,
+          0.7648032936711322
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 174,
+    "phi_seed": 94,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 8,
+        "xy": [
+          0.3127128804546485,
+          0.6872871195453515
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 14,
+        "xy": [
+          0.2892328837545274,
+          0.7107671162454726
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 22,
+        "xy": [
+          0.5941836637321094,
+          0.40581633626789065
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 33,
+        "xy": [
+          0.23595142702075653,
+          0.7640485729792434
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.1404538959674999,
+          0.8595461040325001
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 175,
+    "phi_seed": 94,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.2807504583356197,
+          0.7192495416643804
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 11,
+        "xy": [
+          0.2101960137056739,
+          0.7898039862943261
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 23,
+        "xy": [
+          0.5930189990478544,
+          0.4069810009521456
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.2864297690785173,
+          0.7135702309214826
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 39,
+        "xy": [
+          0.2984460481948566,
+          0.7015539518051435
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 176,
+    "phi_seed": 94,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 9,
+        "xy": [
+          0.3122084591740013,
+          0.6877915408259987
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 14,
+        "xy": [
+          0.2495587091266606,
+          0.7504412908733394
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 22,
+        "xy": [
+          0.5912222002017716,
+          0.4087777997982287
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.2800931861549927,
+          0.7199068138450073
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.13705642093226927,
+          0.8629435790677307
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 177,
+    "phi_seed": 94,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.3483876056971781,
+          0.6516123943028219
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.15300699516323493,
+          0.846993004836765
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.31236349344764025,
+          0.6876365065523597
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 178,
+    "phi_seed": 94,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.25489927647427796,
+          0.7451007235257221
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 14,
+        "xy": [
+          0.3021630525929059,
+          0.6978369474070941
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 22,
+        "xy": [
+          0.5937465714169754,
+          0.40625342858302466
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 34,
+        "xy": [
+          0.14087604638461104,
+          0.859123953615389
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.2755880879381037,
+          0.7244119120618964
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 179,
+    "phi_seed": 94,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.364885885401241,
+          0.635114114598759
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 23,
+        "xy": [
+          0.15374727553427384,
+          0.8462527244657262
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.2999224158309776,
+          0.7000775841690223
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 180,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.583751567202994,
+          0.416248432797006
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.35040292551222507,
+          0.6495970744877749
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.3562861868656704,
+          0.6437138131343296
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 181,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.3994097790837113,
+          0.6005902209162888
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 182,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.4001311243889523,
+          0.5998688756110477
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 183,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5864430103772694,
+          0.4135569896227306
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.35074359627051516,
+          0.6492564037294849
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.3479311988669119,
+          0.6520688011330882
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 184,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.4000222770048534,
+          0.5999777229951466
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 185,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.39980177831816094,
+          0.600198221681839
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 186,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 25,
+        "xy": [
+          0.5850802282350221,
+          0.41491977176497785
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.35009525056487173,
+          0.6499047494351282
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.35207660010905556,
+          0.6479233998909445
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 187,
+    "phi_seed": 128,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.39982077227501356,
+          0.6001792277249864
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 188,
+    "phi_seed": 128,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 40,
+        "xy": [
+          0.36546085055062827,
+          0.6345391494493717
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 189,
+    "phi_seed": 128,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6370232885831539,
+          0.362976711416846
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.36632123183534776,
+          0.6336787681646522
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.24135346831239665,
+          0.7586465316876033
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 190,
+    "phi_seed": 128,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.40614728290157165,
+          0.5938527170984284
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 191,
+    "phi_seed": 128,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.5904103535222615,
+          0.4095896464777386
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.3943834709258781,
+          0.6056165290741219
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.2489768827508254,
+          0.7510231172491746
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 192,
+    "phi_seed": 128,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.40598986497418993,
+          0.5940101350258101
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 193,
+    "phi_seed": 128,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5905935780517162,
+          0.40940642194828386
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 30,
+        "xy": [
+          0.3879291213814098,
+          0.6120708786185902
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.3325796092635366,
+          0.6674203907364634
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 194,
+    "phi_seed": 128,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.40595602971152767,
+          0.5940439702884723
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 195,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6044879199853276,
+          0.3955120800146724
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 196,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6048722610832051,
+          0.39512773891679487
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 197,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6045395604841215,
+          0.3954604395158785
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 198,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.40587798354014515,
+          0.5941220164598549
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.6070417086049058,
+          0.3929582913950942
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5949017432912728,
+          0.4050982567087273
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 199,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.40406502855322474,
+          0.5959349714467752
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.6089135112205974,
+          0.39108648877940255
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5950292214649825,
+          0.4049707785350175
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 200,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.403652360312947,
+          0.596347639687053
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.610032764253922,
+          0.389967235746078
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5948829894521286,
+          0.40511701054787136
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 201,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.6043416211960583,
+          0.39565837880394167
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 202,
+    "phi_seed": 129,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.40420791359056246,
+          0.5957920864094375
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.6088939625940696,
+          0.3911060374059304
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5949512530756037,
+          0.4050487469243963
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 203,
+    "phi_seed": 129,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 40,
+        "xy": [
+          0.5215441803968002,
+          0.47845581960319983
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 204,
+    "phi_seed": 129,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5934324680410158,
+          0.40656753195898426
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 205,
+    "phi_seed": 129,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5951901297468047,
+          0.4048098702531953
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 206,
+    "phi_seed": 129,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5951824765376882,
+          0.4048175234623118
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 207,
+    "phi_seed": 129,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.38188160936605775,
+          0.6181183906339422
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.6428480068436978,
+          0.3571519931563022
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.5855000738564122,
+          0.4144999261435878
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 208,
+    "phi_seed": 129,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5952210386432679,
+          0.4047789613567321
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 209,
+    "phi_seed": 129,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.3818834299990419,
+          0.6181165700009581
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.6428436826221456,
+          0.3571563173778543
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.5854995151503438,
+          0.4145004848496562
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 210,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.5905415570107915,
+          0.4094584429892085
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.3655968977987418,
+          0.6344031022012582
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.42407849688894483,
+          0.5759215031110552
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 211,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5831060928196821,
+          0.41689390718031794
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 212,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.582213052934988,
+          0.417786947065012
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 213,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5831521754863045,
+          0.41684782451369545
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 214,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5831508607170584,
+          0.41684913928294165
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 215,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5835653208271779,
+          0.41643467917282206
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 216,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5837149616943665,
+          0.41628503830563346
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 217,
+    "phi_seed": 139,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 37,
+        "xy": [
+          0.5834357544226118,
+          0.4165642455773882
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 218,
+    "phi_seed": 139,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 40,
+        "xy": [
+          0.5074259114438198,
+          0.4925740885561803
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 219,
+    "phi_seed": 139,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5848588280204151,
+          0.41514117197958494
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 220,
+    "phi_seed": 139,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5851823402900087,
+          0.4148176597099913
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 221,
+    "phi_seed": 139,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6066419625051497,
+          0.39335803749485027
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.39335803749499243,
+          0.6066419625050076
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.41908812729717426,
+          0.5809118727028257
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 222,
+    "phi_seed": 139,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.3947742264911384,
+          0.6052257735088615
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.6033213794887884,
+          0.3966786205112116
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.582151423531719,
+          0.41784857646828105
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 223,
+    "phi_seed": 139,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6066419541321894,
+          0.3933580458678106
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.39335804586406353,
+          0.6066419541359365
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4190880914910491,
+          0.5809119085089509
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 224,
+    "phi_seed": 139,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.4159632284540826,
+          0.5840367715459174
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 225,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5926884636561007,
+          0.4073115363438993
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 226,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5924938835000377,
+          0.4075061164999622
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 227,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5924627168140102,
+          0.4075372831859898
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 228,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.4139725521069276,
+          0.5860274478930724
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 229,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.41416732473131473,
+          0.5858326752686852
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 230,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.59248555851573,
+          0.4075144414842699
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 231,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5926077165205399,
+          0.40739228347946016
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 232,
+    "phi_seed": 140,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5925336658933331,
+          0.40746633410666694
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 233,
+    "phi_seed": 140,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5247365362254122,
+          0.4752634637745879
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 234,
+    "phi_seed": 140,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5986685923527516,
+          0.4013314076472484
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 235,
+    "phi_seed": 140,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5961154999625768,
+          0.40388450003742316
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 236,
+    "phi_seed": 140,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5961302410528357,
+          0.4038697589471643
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 237,
+    "phi_seed": 140,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.4105897735384764,
+          0.5894102264615235
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 238,
+    "phi_seed": 140,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.5961151244825901,
+          0.40388487551740987
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 239,
+    "phi_seed": 140,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 11,
+        "xy": [
+          0.4105897622249863,
+          0.5894102377750137
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 240,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4866674701532566,
+          0.5133325298467434
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 241,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5577282393234688,
+          0.4422717606765312
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 242,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5476247402442512,
+          0.45237525975574877
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 243,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5526607447421799,
+          0.4473392552578201
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 244,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5553785987392093,
+          0.4446214012607907
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 245,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5464697602282738,
+          0.4535302397717263
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 246,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5616567533694706,
+          0.43834324663052937
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 247,
+    "phi_seed": 143,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5252836135152239,
+          0.47471638648477615
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 248,
+    "phi_seed": 143,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4976074709643562,
+          0.5023925290356438
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 249,
+    "phi_seed": 143,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5821406678020788,
+          0.41785933219792115
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 250,
+    "phi_seed": 143,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5831043186572047,
+          0.4168956813427953
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 251,
+    "phi_seed": 143,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.58298315140882,
+          0.41701684859118004
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 252,
+    "phi_seed": 143,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.40867563679932295,
+          0.591324363200677
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 253,
+    "phi_seed": 143,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5831133660947885,
+          0.4168866339052115
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 254,
+    "phi_seed": 143,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4086756289858238,
+          0.5913243710141762
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 255,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.5623892716383287,
+          0.43761072836167125
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.40468910201918024,
+          0.5953108979808198
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.4182576403484481,
+          0.5817423596515519
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 256,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.5626852575981939,
+          0.4373147424018062
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.40593574162391677,
+          0.5940642583760832
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.41794016405359546,
+          0.5820598359464045
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 257,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.5626152500019127,
+          0.4373847499980873
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.4064089238064801,
+          0.5935910761935199
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.41792415018776446,
+          0.5820758498122356
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 258,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.4050595808158993,
+          0.5949404191841007
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 259,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.40507369238197105,
+          0.594926307618029
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 260,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.56256405623263,
+          0.4374359437673701
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.4064592717940423,
+          0.5935407282059577
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.41781259343851646,
+          0.5821874065614836
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 261,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.42918742067236076,
+          0.5708125793276393
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.5629062212830995,
+          0.4370937787169005
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.5871880636569251,
+          0.4128119363430749
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 262,
+    "phi_seed": 182,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.5624747935844872,
+          0.43752520641551285
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.40437911627780737,
+          0.5956208837221927
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.4179870664046766,
+          0.5820129335953234
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 263,
+    "phi_seed": 182,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 41,
+        "xy": [
+          0.4562101072372706,
+          0.5437898927627294
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 264,
+    "phi_seed": 182,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6106626468860578,
+          0.38933735311394224
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3848805629989436,
+          0.6151194370010564
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.4171257984054185,
+          0.5828742015945815
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 265,
+    "phi_seed": 182,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6154994647823555,
+          0.3845005352176445
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3838618095299474,
+          0.6161381904700526
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.41849599805685755,
+          0.5815040019431424
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 266,
+    "phi_seed": 182,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6154994679069421,
+          0.38450053209305796
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.38386180526658603,
+          0.6161381947334139
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.41849599805685733,
+          0.5815040019431427
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 267,
+    "phi_seed": 182,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.40000959786683166,
+          0.5999904021331683
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.5991682657077575,
+          0.40083173429224245
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.5811518861750131,
+          0.4188481138249868
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 268,
+    "phi_seed": 182,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 22,
+        "xy": [
+          0.6155056570770083,
+          0.38449434292299167
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3838538643608818,
+          0.6161461356391181
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 41,
+        "xy": [
+          0.4184959979854187,
+          0.5815040020145813
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 269,
+    "phi_seed": 182,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.41169222983237075,
+          0.5883077701676293
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 270,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5940160843987011,
+          0.4059839156012989
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.4017409100551187,
+          0.5982590899448813
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4184345894680938,
+          0.5815654105319062
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 271,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5960436736098272,
+          0.4039563263901728
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3996227952895194,
+          0.6003772047104806
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.41769251803112206,
+          0.5823074819688779
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 272,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5960282779856206,
+          0.40397172201437936
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3994555922787948,
+          0.6005444077212052
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4176859641324243,
+          0.5823140358675757
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 273,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5954264142819554,
+          0.40457358571804464
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.40014051930600786,
+          0.5998594806939922
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.41783131530270246,
+          0.5821686846972975
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 274,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5958088790845726,
+          0.4041911209154274
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.4004317481859555,
+          0.5995682518140445
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.41797690957597305,
+          0.582023090424027
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 275,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5926313872167145,
+          0.4073686127832855
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.40298188424760106,
+          0.5970181157523989
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.418976187008213,
+          0.5810238129917871
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 276,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 24,
+        "xy": [
+          0.5763767568427564,
+          0.42362324315724365
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.41506633284634786,
+          0.5849336671536521
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4245093810082945,
+          0.5754906189917055
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 277,
+    "phi_seed": 195,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.5952905034943944,
+          0.4047094965056056
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 28,
+        "xy": [
+          0.3995315413088244,
+          0.6004684586911756
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4178449492555921,
+          0.5821550507444079
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 278,
+    "phi_seed": 195,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 41,
+        "xy": [
+          0.4730578061399189,
+          0.5269421938600811
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 279,
+    "phi_seed": 195,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.6026667624327333,
+          0.39733323756726663
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.39881732471228454,
+          0.6011826752877155
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4187522829256053,
+          0.5812477170743947
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 280,
+    "phi_seed": 195,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.6010278335433805,
+          0.3989721664566195
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.39977749231879317,
+          0.6002225076812069
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.4189557879416359,
+          0.5810442120583641
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 281,
+    "phi_seed": 195,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.5843832598781694,
+          0.41561674012183053
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 282,
+    "phi_seed": 195,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.415054180179859,
+          0.584945819820141
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 283,
+    "phi_seed": 195,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 23,
+        "xy": [
+          0.6010278321057692,
+          0.3989721678942309
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.39977749861085643,
+          0.6002225013891436
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 42,
+        "xy": [
+          0.41895577977976295,
+          0.581044220220237
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 284,
+    "phi_seed": 195,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 38,
+        "xy": [
+          0.41498371243645643,
+          0.5850162875635436
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 285,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5902257700328658,
+          0.40977422996713414
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 286,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5903485188538321,
+          0.4096514811461679
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 287,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.42264653787572826,
+          0.5773534621242717
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 288,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 3,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4224581686369108,
+          0.5775418313630891
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 289,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.4223253079926045,
+          0.5776746920073955
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 290,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 5,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5901778936287844,
+          0.40982210637121563
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 291,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 6,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5900443768480799,
+          0.40995562315192013
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 292,
+    "phi_seed": 198,
+    "method": "diffusion",
+    "sample_id": 7,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.590125665087132,
+          0.4098743349128679
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 293,
+    "phi_seed": 198,
+    "method": "regression",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.516747959222617,
+          0.48325204077738304
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 294,
+    "phi_seed": 198,
+    "method": "nearest_neighbor",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5854521090781777,
+          0.41454789092182226
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 295,
+    "phi_seed": 198,
+    "method": "ETO",
+    "sample_id": 0,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5862558104724014,
+          0.41374418952759856
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 296,
+    "phi_seed": 198,
+    "method": "ETO",
+    "sample_id": 1,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.586270135619247,
+          0.413729864380753
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 297,
+    "phi_seed": 198,
+    "method": "ETO",
+    "sample_id": 2,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.41240307600960374,
+          0.5875969239903962
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "row": 298,
+    "phi_seed": 198,
+    "method": "ETO",
+    "sample_id": 3,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.5862611704865198,
+          0.41373882951348023
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "row": 299,
+    "phi_seed": 198,
+    "method": "ETO",
+    "sample_id": 4,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.41240394706381445,
+          0.5875960529361856
+        ],
+        "side": "upper_left"
+      }
+    ]
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "rows": 220,
+  "groups": [
+    "diff_eta0.5_raw",
+    "reg_raw",
+    "reg_project",
+    "reg_gd100_project"
+  ],
+  "smoothing": "original M7 smooth",
+  "no_projection_after_smoothing": true,
+  "solver_calls": 0
+}

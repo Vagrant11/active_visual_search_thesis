@@ -1,0 +1,163 @@
+{
+  "environment": {
+    "obstacles": [
+      {
+        "xmin": 0.43,
+        "ymin": 0.43,
+        "xmax": 0.57,
+        "ymax": 0.57
+      }
+    ],
+    "camera": {
+      "sensing_radius": 0.25,
+      "fov_degrees": 90.0
+    },
+    "budget": 15.0,
+    "observation_dt": 0.05,
+    "scan_rate": 1.5707963267948966,
+    "clearance": 0.015
+  },
+  "collision_disks": [
+    [
+      0.5,
+      0.5,
+      0.11399494936611662
+    ]
+  ],
+  "constant_dimensions": [
+    0,
+    1,
+    2,
+    3,
+    98,
+    99
+  ],
+  "M7_config": {
+    "seed": 20261009,
+    "phase": "formal",
+    "steps": 100,
+    "schedule": "cosine s=0.008, beta max=0.999",
+    "prediction": "epsilon",
+    "sampler": "ancestral DDPM, posterior variance, no clipping/guidance/projection",
+    "epochs": 1000,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "optimizer": "Adam",
+    "diffusion_width": 256,
+    "regression_width": 283,
+    "hidden_layers": 3,
+    "time_embedding_dim": 32,
+    "parameters": {
+      "diffusion": 208229,
+      "regression": 207823
+    },
+    "torch_version": "2.10.0",
+    "device": "cpu",
+    "threads": 2,
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "python": "3.10.19 (main, Oct 21 2025, 16:37:10) [Clang 20.1.8 ]",
+    "train_rows": 480,
+    "val_rows": 60,
+    "selection": "minimum fixed-noise validation MSE, checked every 10 epochs",
+    "normalization": "train-only per-coordinate affine standardization; std floor 0.001",
+    "samples_per_phi": 8,
+    "nearest_neighbor": "Euclidean distance of RAW Fourier coefficients; earliest training row breaks ties"
+  },
+  "diffusion_spec": {
+    "name": "exclude_constants",
+    "scale": "linear",
+    "prediction": "clean",
+    "fixed": true,
+    "updates": 8000,
+    "ema": false
+  },
+  "val_phi": [
+    5,
+    19,
+    20,
+    30,
+    38,
+    49,
+    53,
+    83,
+    85,
+    86,
+    90,
+    94,
+    128,
+    129,
+    139,
+    140,
+    143,
+    182,
+    195,
+    198
+  ],
+  "only_val": true,
+  "test_used": false,
+  "retraining": false,
+  "weights": "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/diffusion.pt",
+  "strengths": [
+    0.0,
+    0.05,
+    0.2,
+    0.5
+  ],
+  "steps_per_denoising_step": 1,
+  "loss": "sum(relu(radius-distance)^2), all 50 nodes and 49 midpoints; physical units",
+  "regression_GD": {
+    "steps": 100,
+    "step_size": 0.2,
+    "projection_after": true,
+    "preserve_original_constant_coordinates": true,
+    "repair_endpoints": false
+  },
+  "projection": {
+    "radius_margin": 1e-06,
+    "only_nodes": true,
+    "iterations": 1,
+    "center_direction": [
+      1.0,
+      0.0
+    ]
+  },
+  "center_gradient": "if distance exactly zero, use deterministic +x outward descent, counted explicitly",
+  "guidance": "detach physical clean positions, torch.autograd.grad, no network gradient; constant coordinates frozen; tf unchanged by gradient step",
+  "clipping": "retain existing DDPM clipping; after guidance clamp positions to [0,1] and restore constant coordinates",
+  "pairing": "same M9 seed for each phi/sample; eta0 must reproduce all 160 M9 samples bitwise",
+  "selection": "eight diffusion settings only: minimum safety-circle violation rate at planner tolerance, maximum E<=.055 rate, minimum mean E; exact ties smaller eta then no projection",
+  "selection_split": "val; no independent confirmation set",
+  "safety_circle_tolerance": "max(0,r^2-min_segment_distance^2)>1e-6; strict geometry retained too",
+  "smoothing": {
+    "kernel": [
+      0.25,
+      0.5,
+      0.25
+    ],
+    "passes": 1,
+    "preserved_nodes": [
+      0,
+      1,
+      49
+    ],
+    "source": "M7 smooth"
+  },
+  "time_scaling": "M7 s=max(1,max_speed,sqrt(max_abs_control_component)); dt=tf/50; final velocity zero; u49 unidentifiable",
+  "post_groups": "selected diffusion setting plus regression raw/projection/GD+projection; no projection again after smoothing",
+  "ETO_tf_reference": "mean of all 5 valid same-phi ETO tf; also save ratios to minimum and each ETO",
+  "plot_rule": "all 20 phi; detail first 6 phi by seed, sample_id=0; no attractive-case selection",
+  "source_sha256": {
+    "milestone_9_diffusion_obstacle/diffusion.pt": "6a97f65d9e76fcd7d51d6b751bb1bf3542d242a8ae842f93011aae3df83578c3",
+    "milestone_9_diffusion_obstacle/diffusion_scaling.npz": "af0175902b66ea34567bacd46491cbede6b9159927e0aeb0a41d28f94f56b48d",
+    "milestone_9_diffusion_obstacle/schedule.npz": "69966923796080f22700f30929ac15c980da873d975417889810581f8201f336",
+    "milestone_9_diffusion_obstacle/val_samples.npz": "c8a5ed5998a4526b58ebac6fea457ed1303674458a90e533429ec56ac3dfdda2",
+    "milestone_9_diffusion_obstacle/val_results.json": "e2c88e755eaca6566a7b1020fd6fab3af9400ab70b4174f901e73079525d2d87",
+    "milestone_9_diffusion_obstacle/pilot.py": "2fa62c270b3a709651423037642ed16de98fda5cab013c6934887a27970cf11e",
+    "milestone_7_diffusion_pilot/debug/ablate.py": "b9480744bc5f960c7b7b9b26b27cb85cca8ec7e35f6e3876354a23fed67908aa",
+    "milestone_7_diffusion_pilot/refine/analysis/run_analysis.py": "83372200e71acb76169d57f11ebc5ed786510281ebcf6bdcff7428dabe4474d6",
+    "milestone_7_diffusion_pilot/refine/experiment.py": "e0a22821cd18fddd59876084170a9586be36f9b1eb6f5952f5a78ffdc5b143ef",
+    "milestone_3/experiment.py": "04fc4009f0581d941b4c264783f20c89988d7fbf5b710417a4f6acc2722472a7",
+    "milestone_3/planner.py": "be4d9d4a8af8654e2b186121998983e809f54bd5699b180c4c819e163ce1b63c",
+    "milestone_5_init_sensitivity/common.py": "bc79bb2b02c8a211ee79c0b6a248aec666d56932fedb38d75858d9cb53f2f625"
+  }
+}

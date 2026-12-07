@@ -1,0 +1,109 @@
+PHASE prepare
+Frozen: 8 paired diffusion settings, regression 3 variants, 20 val phi; no training.
+PHASE generate
+/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/guidance/experiment.py:175: UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /Users/runner/work/pytorch/pytorch/pytorch/torch/csrc/utils/tensor_new.cpp:256.)
+  singular=torch.tensor([center,center+[.3,.3]],dtype=torch.float64)
+Generated phi 5: all settings retained.
+Generated phi 19: all settings retained.
+Generated phi 20: all settings retained.
+Generated phi 30: all settings retained.
+Generated phi 38: all settings retained.
+Generated phi 49: all settings retained.
+Generated phi 53: all settings retained.
+Generated phi 83: all settings retained.
+Generated phi 85: all settings retained.
+Generated phi 86: all settings retained.
+Generated phi 90: all settings retained.
+Generated phi 94: all settings retained.
+Generated phi 128: all settings retained.
+Generated phi 129: all settings retained.
+Generated phi 139: all settings retained.
+Generated phi 140: all settings retained.
+Generated phi 143: all settings retained.
+Generated phi 182: all settings retained.
+Generated phi 195: all settings retained.
+Generated phi 198: all settings retained.
+PHASE evaluate_base
+Matplotlib is building the font cache; this may take a moment.
+Traceback (most recent call last):
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/guidance/experiment.py", line 439, in <module>
+    else:globals()[phase]()
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/guidance/experiment.py", line 322, in evaluate_base
+    rows,summaries=evaluate_folder(HERE/'base')
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/guidance/experiment.py", line 293, in evaluate_folder
+    extract(M9/'pilot.py','evaluate',scope)()
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/pilot.py", line 289, in evaluate
+    assert json.loads(json.dumps(asdict(env))) == protocol['environment']
+NameError: name 'asdict' is not defined
+Traceback (most recent call last):
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/guidance/experiment.py", line 439, in <module>
+    else:globals()[phase]()
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/guidance/experiment.py", line 427, in run
+    subprocess.run([python,'-B',str(Path(__file__).resolve()),'--phase',phase],check=True,cwd=ROOT)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/miniconda3/envs/erg/bin/python', '-B', '/Users/leofang/Desktop/active_visual_search_thesis/milestone_9_diffusion_obstacle/guidance/experiment.py', '--phase', 'evaluate_base']' returned non-zero exit status 1.
+SKIP completed phase prepare
+SKIP completed phase generate
+PHASE evaluate_base
+Evaluated 30/1440 val trajectories.
+Evaluated 60/1440 val trajectories.
+Evaluated 90/1440 val trajectories.
+Evaluated 120/1440 val trajectories.
+Evaluated 150/1440 val trajectories.
+Evaluated 180/1440 val trajectories.
+Evaluated 210/1440 val trajectories.
+Evaluated 240/1440 val trajectories.
+Evaluated 270/1440 val trajectories.
+Evaluated 300/1440 val trajectories.
+Evaluated 330/1440 val trajectories.
+Evaluated 360/1440 val trajectories.
+Evaluated 390/1440 val trajectories.
+Evaluated 420/1440 val trajectories.
+Evaluated 450/1440 val trajectories.
+Evaluated 480/1440 val trajectories.
+Evaluated 510/1440 val trajectories.
+Evaluated 540/1440 val trajectories.
+Evaluated 570/1440 val trajectories.
+Evaluated 600/1440 val trajectories.
+Evaluated 630/1440 val trajectories.
+Evaluated 660/1440 val trajectories.
+Evaluated 690/1440 val trajectories.
+Evaluated 720/1440 val trajectories.
+Evaluated 750/1440 val trajectories.
+Evaluated 780/1440 val trajectories.
+Evaluated 810/1440 val trajectories.
+Evaluated 840/1440 val trajectories.
+Evaluated 870/1440 val trajectories.
+Evaluated 900/1440 val trajectories.
+Evaluated 930/1440 val trajectories.
+Evaluated 960/1440 val trajectories.
+Evaluated 990/1440 val trajectories.
+Evaluated 1020/1440 val trajectories.
+Evaluated 1050/1440 val trajectories.
+Evaluated 1080/1440 val trajectories.
+Evaluated 1110/1440 val trajectories.
+Evaluated 1140/1440 val trajectories.
+Evaluated 1170/1440 val trajectories.
+Evaluated 1200/1440 val trajectories.
+Evaluated 1230/1440 val trajectories.
+Evaluated 1260/1440 val trajectories.
+Evaluated 1290/1440 val trajectories.
+Evaluated 1320/1440 val trajectories.
+Evaluated 1350/1440 val trajectories.
+Evaluated 1380/1440 val trajectories.
+Evaluated 1410/1440 val trajectories.
+Evaluated 1440/1440 val trajectories.
+Selected on val: diff_eta0.5_raw
+PHASE postprocess
+PHASE evaluate_post
+Evaluated 30/220 val trajectories.
+Evaluated 60/220 val trajectories.
+Evaluated 90/220 val trajectories.
+Evaluated 120/220 val trajectories.
+Evaluated 150/220 val trajectories.
+Evaluated 180/220 val trajectories.
+Evaluated 210/220 val trajectories.
+PHASE report
+PHASE verify
+Verified all variants, exact baseline replay, post scaling, old-file integrity.
