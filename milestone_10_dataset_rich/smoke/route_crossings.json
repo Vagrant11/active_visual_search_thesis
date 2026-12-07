@@ -1,0 +1,434 @@
+[
+  {
+    "phi_seed": 0,
+    "init_id": 0,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.7182669386269768,
+          0.28173306137302323
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 0,
+    "init_id": 1,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.7182669514084056,
+          0.2817330485915945
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 0,
+    "init_id": 2,
+    "valid": true,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 26,
+        "xy": [
+          0.4170266809455268,
+          0.5829733190544731
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 0,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.6115926283170194,
+          0.38840737168298056
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.8795386919684295,
+          0.12046130803157049
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.7418407030442353,
+          0.25815929695576467
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 1,
+    "valid": true,
+    "side": "lower_right",
+    "crossings": [
+      {
+        "segment": 10,
+        "xy": [
+          0.6115894910926515,
+          0.3884105089073486
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 24,
+        "xy": [
+          0.8795413704919081,
+          0.12045862950809191
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.7418251013724818,
+          0.2581748986275182
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 1,
+    "init_id": 2,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 8,
+        "xy": [
+          0.6637377000504714,
+          0.33626229994952855
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 12,
+        "xy": [
+          0.7880763231561002,
+          0.21192367684389976
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 21,
+        "xy": [
+          0.4035327921103779,
+          0.5964672078896222
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.8653145950048693,
+          0.13468540499513068
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.8815158237267511,
+          0.1184841762732489
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 0,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 18,
+        "xy": [
+          0.8138684640885977,
+          0.1861315359114023
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.2415245705940278,
+          0.7584754294059722
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.376621034226189,
+          0.623378965773811
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 1,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 18,
+        "xy": [
+          0.8138684641746378,
+          0.18613153582536224
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 32,
+        "xy": [
+          0.24152457627185978,
+          0.7584754237281403
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 38,
+        "xy": [
+          0.37662104929331236,
+          0.6233789507066876
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 2,
+    "init_id": 2,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 15,
+        "xy": [
+          0.25413958532170455,
+          0.7458604146782954
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.8039090932835967,
+          0.1960909067164033
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 39,
+        "xy": [
+          0.5983551798915707,
+          0.40164482010842933
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 0,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.7065856854122116,
+          0.2934143145877885
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.2229901365593736,
+          0.7770098634406264
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.4049863176291046,
+          0.5950136823708954
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 1,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 21,
+        "xy": [
+          0.7065856773410681,
+          0.29341432265893186
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 31,
+        "xy": [
+          0.2229902140850014,
+          0.7770097859149986
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.40498634219884316,
+          0.5950136578011569
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 3,
+    "init_id": 2,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 15,
+        "xy": [
+          0.21537475413853613,
+          0.7846252458614639
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 25,
+        "xy": [
+          0.7088321289252447,
+          0.29116787107475534
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 40,
+        "xy": [
+          0.5867236749096421,
+          0.413276325090358
+        ],
+        "side": "lower_right"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 0,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 20,
+        "xy": [
+          0.5898618415667926,
+          0.41013815843320744
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 29,
+        "xy": [
+          0.28077161744759116,
+          0.7192283825524088
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 36,
+        "xy": [
+          0.18352953369934696,
+          0.816470466300653
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 1,
+    "valid": true,
+    "side": "mixed",
+    "crossings": [
+      {
+        "segment": 18,
+        "xy": [
+          0.5861518224783354,
+          0.41384817752166464
+        ],
+        "side": "lower_right"
+      },
+      {
+        "segment": 27,
+        "xy": [
+          0.28604997213561045,
+          0.7139500278643895
+        ],
+        "side": "upper_left"
+      },
+      {
+        "segment": 37,
+        "xy": [
+          0.16891074096727268,
+          0.8310892590327273
+        ],
+        "side": "upper_left"
+      }
+    ]
+  },
+  {
+    "phi_seed": 4,
+    "init_id": 2,
+    "valid": true,
+    "side": "upper_left",
+    "crossings": [
+      {
+        "segment": 30,
+        "xy": [
+          0.18894943900412098,
+          0.811050560995879
+        ],
+        "side": "upper_left"
+      }
+    ]
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "attempts": 15,
+  "valid": 15,
+  "valid_rate": 1.0,
+  "threshold": 0.8,
+  "passed": true,
+  "decision": "continue_full",
+  "reason": "Smoke valid=15/15 (100.0%); required >=80% (12/15). No retries.",
+  "evaluated_unix": 1791470336.393703
+}

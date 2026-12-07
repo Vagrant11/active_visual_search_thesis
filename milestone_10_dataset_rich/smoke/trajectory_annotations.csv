@@ -1,0 +1,16 @@
+phi_seed,init_id,valid,final_route_side,route_sequence,route_crossing_count,is_shortest_tf_valid,is_highest_pdet_valid
+0,0,True,lower_right,lower_right,1,True,False
+0,1,True,lower_right,lower_right,1,False,False
+0,2,True,upper_left,upper_left,1,False,True
+1,0,True,lower_right,lower_right,3,False,False
+1,1,True,lower_right,lower_right,3,True,False
+1,2,True,mixed,lower_right>upper_left>lower_right,5,False,True
+2,0,True,mixed,lower_right>upper_left,3,False,False
+2,1,True,mixed,lower_right>upper_left,3,False,False
+2,2,True,mixed,upper_left>lower_right,3,True,True
+3,0,True,mixed,lower_right>upper_left,3,False,False
+3,1,True,mixed,lower_right>upper_left,3,False,False
+3,2,True,mixed,upper_left>lower_right,3,True,True
+4,0,True,mixed,lower_right>upper_left,3,False,True
+4,1,True,mixed,lower_right>upper_left,3,False,False
+4,2,True,upper_left,upper_left,1,True,False

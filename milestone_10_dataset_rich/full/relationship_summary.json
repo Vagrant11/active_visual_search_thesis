@@ -1,0 +1,31 @@
+{
+  "tf_pair_tolerance_seconds": 0.0001,
+  "pdet_tie_tolerance": 1e-12,
+  "conditional_t_find_tie_tolerance_seconds": 1e-06,
+  "pair_count": 1800,
+  "both_valid_pairs": 1788,
+  "different_tf_pairs": 1370,
+  "longer_pdet_counts": {
+    "higher": 946,
+    "lower": 424
+  },
+  "longer_t_find_counts": {
+    "higher": 1022,
+    "lower": 348
+  },
+  "route_categories_per_phi": {
+    "2": 549,
+    "1": 32,
+    "3": 19
+  },
+  "route_sequences_per_phi": {
+    "2": 554,
+    "3": 45,
+    "1": 1
+  },
+  "shortest_also_highest_count": 107,
+  "within_phi_centered_correlations": {
+    "detection_probability_tf": 0.45143232067701355,
+    "weighted_mean_t_find_tf": 0.7305351849960696
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "pid": 47177,
+  "process_group": 47177,
+  "command": [
+    "/usr/bin/nohup",
+    "/usr/bin/caffeinate",
+    "-i",
+    "/opt/miniconda3/envs/erg/bin/python",
+    "-u",
+    "-B",
+    "/Users/leofang/Desktop/active_visual_search_thesis/milestone_10_dataset_rich/runner.py"
+  ],
+  "log": "/Users/leofang/Desktop/active_visual_search_thesis/milestone_10_dataset_rich/full/run.log"
+}

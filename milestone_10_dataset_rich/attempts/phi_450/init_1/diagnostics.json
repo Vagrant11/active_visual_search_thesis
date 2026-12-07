@@ -1,0 +1,15 @@
+{
+  "valid": false,
+  "feasible": false,
+  "solver_success": false,
+  "solver_message": "Positive directional derivative for linesearch",
+  "iterations": 75,
+  "finite": true,
+  "max_equality_residual": 0.11912825472065507,
+  "max_inequality_violation": 20.299060219087448,
+  "collision_free": true,
+  "ergodicity": 0.49673867133974314,
+  "optimization_seconds": 4.2189039170000004,
+  "planning_seconds_including_compile": 5.169142375,
+  "backend": "scipy-SLSQP / upstream formulation"
+}
