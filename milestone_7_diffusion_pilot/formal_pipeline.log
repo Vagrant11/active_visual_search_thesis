@@ -1,0 +1,55 @@
+Waiting for full/COMPLETE.json; no training until full data passes verification.
+Waiting: 128/600 attempts finished.
+Waiting: 130/600 attempts finished.
+Waiting: 134/600 attempts finished.
+Waiting: 138/600 attempts finished.
+Waiting: 140/600 attempts finished.
+Waiting: 143/600 attempts finished.
+Waiting: 146/600 attempts finished.
+Waiting: 150/600 attempts finished.
+Waiting: 153/600 attempts finished.
+Waiting: 155/600 attempts finished.
+Waiting: 158/600 attempts finished.
+Waiting: 161/600 attempts finished.
+Waiting: 163/600 attempts finished.
+Waiting: 166/600 attempts finished.
+Waiting: 169/600 attempts finished.
+Waiting: 172/600 attempts finished.
+Waiting: 174/600 attempts finished.
+Waiting: 177/600 attempts finished.
+Waiting: 180/600 attempts finished.
+Waiting: 183/600 attempts finished.
+Waiting: 186/600 attempts finished.
+Waiting: 189/600 attempts finished.
+Waiting: 191/600 attempts finished.
+Waiting: 194/600 attempts finished.
+Waiting for full/COMPLETE.json; no training until full data passes verification.
+Full data: 600 rows, all three initializations, split grouping, smoke reuse and CSV alignment verified.
+Protected files unchanged: 7368
+formal: diffusion epoch 100/1000
+formal: diffusion epoch 200/1000
+formal: diffusion epoch 300/1000
+formal: diffusion epoch 400/1000
+formal: diffusion epoch 500/1000
+formal: diffusion epoch 600/1000
+formal: diffusion epoch 700/1000
+formal: diffusion epoch 800/1000
+formal: diffusion epoch 900/1000
+formal: diffusion epoch 1000/1000
+formal: regression epoch 100/1000
+formal: regression epoch 200/1000
+formal: regression epoch 300/1000
+formal: regression epoch 400/1000
+formal: regression epoch 500/1000
+formal: regression epoch 600/1000
+formal: regression epoch 700/1000
+formal: regression epoch 800/1000
+formal: regression epoch 900/1000
+formal: regression epoch 1000/1000
+val: evaluated 260 rows, no planner calls.
+test: evaluated 260 rows, no planner calls.
+formal: pipeline complete.
+Full data: 600 rows, all three initializations, split grouping, smoke reuse and CSV alignment verified.
+formal: train-only normalization, frozen checkpoints, sample counts, nearest-neighbor source and split use verified.
+Protected files unchanged: 7368
+FORMAL PIPELINE COMPLETE, all data/model/protected-file checks passed.

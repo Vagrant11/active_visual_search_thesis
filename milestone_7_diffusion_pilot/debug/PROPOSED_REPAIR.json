@@ -1,0 +1,44 @@
+{
+  "status": "proposed_only_waiting_for_user_confirmation",
+  "test_allowed": false,
+  "stage_a": {
+    "train": false,
+    "change": "compute predicted clean sample, clip in ORIGINAL units, use equivalent posterior mean",
+    "xy_bounds": [
+      0,
+      1
+    ],
+    "tf_bounds_from_train": [
+      4.110436984521384,
+      5.661559674700607
+    ],
+    "tf_bounds_caveat": "empirical train envelope, not an original planner upper bound; restricts extrapolation",
+    "models": [
+      "original formal diffusion checkpoint",
+      "diagnostic overfit-1 checkpoint",
+      "diagnostic overfit-8 checkpoint"
+    ],
+    "keep": [
+      "noise schedule",
+      "100 steps",
+      "posterior variance",
+      "all original sampling seeds",
+      "all samples",
+      "normalization",
+      "network weights"
+    ],
+    "checks": [
+      "repeat 1/8 memorization checks without retraining",
+      "log first-step stability",
+      "val constraint and detection checks"
+    ],
+    "caution": "numerical stability alone does not establish trajectory feasibility"
+  },
+  "later_separate_ablation_candidates": [
+    "retrain with physically bounded [-1,1] clean coordinates; separately encode tf from train-only bounds",
+    "predict clean x0 directly instead of epsilon, keeping explicit posterior coefficients",
+    "exclude constant coordinates 0,1,2,3,98,99 and restore exact values (initial zero velocity fixes node1 too)",
+    "EMA only after sampler/parameterization stability is demonstrated"
+  ],
+  "no_hyperparameter_search_or_repair_executed": true
+}

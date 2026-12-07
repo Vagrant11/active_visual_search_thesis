@@ -1,0 +1,798 @@
+{
+  "val": {
+    "diffusion": {
+      "n": 160,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 99,
+          "mean": 0.3598319477447516,
+          "median": 0.35125691768902273,
+          "min": 0.16675306517577046,
+          "max": 0.7138220545850756,
+          "std": 0.11086771341346778
+        },
+        "tf": {
+          "n": 160,
+          "mean": -1.378993673618254,
+          "median": 2.3470281834098663,
+          "min": -66.9030237091881,
+          "max": 25.980481940425683,
+          "std": 12.170658360040523
+        },
+        "detection_probability": {
+          "n": 99,
+          "mean": 0.2698723336788057,
+          "median": 0.1749820189012875,
+          "min": 0.014573252120073193,
+          "max": 0.8999251549570044,
+          "std": 0.25373465888674346
+        },
+        "conditional_mean_t_find": {
+          "n": 99,
+          "mean": 1.9578888998263748,
+          "median": 1.1757424114089698,
+          "min": 0.0013568149918949412,
+          "max": 13.600189530980433,
+          "std": 2.3121144345300406
+        },
+        "start_error": {
+          "n": 160,
+          "mean": 0.021544662831724116,
+          "median": 0.011582150936746954,
+          "min": 0.0003430080624873842,
+          "max": 0.10537563355969132,
+          "std": 0.021521831078052042
+        },
+        "end_error": {
+          "n": 160,
+          "mean": 0.015256038545914665,
+          "median": 0.009765856614916676,
+          "min": 0.0005297909523977439,
+          "max": 0.07640234279140248,
+          "std": 0.014778852406320833
+        },
+        "max_speed": {
+          "n": 99,
+          "mean": 461.19395578536364,
+          "median": 87.07030003195003,
+          "min": 9.327096944957063,
+          "max": 9932.03665719432,
+          "std": 1469.2030491983317
+        },
+        "max_abs_acceleration_component": {
+          "n": 99,
+          "mean": 416984.2643103207,
+          "median": 1150.6998682861047,
+          "min": 97.94893669884789,
+          "max": 17958944.32790389,
+          "std": 2379245.605985084
+        },
+        "generation_seconds": {
+          "n": 160,
+          "mean": 0.004459047394266236,
+          "median": 0.004440729506313801,
+          "min": 0.004213625012198463,
+          "max": 0.0049533339915797114,
+          "std": 0.00010942926204606165
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.0,
+        "ergodic_pass_tolerance": 0.0,
+        "out_of_bounds": 1.0,
+        "out_of_bounds_tolerance": 1.0,
+        "endpoint_fail": 1.0,
+        "dynamics_fail": 1.0,
+        "qualified_strict": 0.0,
+        "qualified_tolerance": 0.0
+      },
+      "failures": {
+        "coverage_strict": 160,
+        "coverage_tolerance": 160,
+        "out_of_bounds": 160,
+        "dynamics": 160,
+        "endpoints": 160,
+        "speed": 160,
+        "acceleration": 160,
+        "initial_velocity": 160,
+        "invalid_tf": 64,
+        "evaluation_errors": 0
+      }
+    },
+    "regression": {
+      "n": 20,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 20,
+          "mean": 0.06571975680920185,
+          "median": 0.06158623087892945,
+          "min": 0.050997175403553155,
+          "max": 0.09127680511215848,
+          "std": 0.012217124247997962
+        },
+        "tf": {
+          "n": 20,
+          "mean": 4.622009800329034,
+          "median": 4.66273537168074,
+          "min": 4.125345443950258,
+          "max": 5.0984670202788305,
+          "std": 0.2640384135901948
+        },
+        "detection_probability": {
+          "n": 20,
+          "mean": 0.8203052032391017,
+          "median": 0.8306797116043154,
+          "min": 0.7553724156304057,
+          "max": 0.8718377043520366,
+          "std": 0.0360830040672204
+        },
+        "conditional_mean_t_find": {
+          "n": 20,
+          "mean": 1.3861422643963828,
+          "median": 1.3808981512407852,
+          "min": 0.85985217634035,
+          "max": 1.9999091480470848,
+          "std": 0.3432087910518597
+        },
+        "start_error": {
+          "n": 20,
+          "mean": 1.0107815468801741e-05,
+          "median": 1.0065457054503253e-05,
+          "min": 7.949165496977471e-07,
+          "max": 2.403906147765694e-05,
+          "std": 6.572462615329217e-06
+        },
+        "end_error": {
+          "n": 20,
+          "mean": 9.344543913559619e-06,
+          "median": 7.015699255110806e-06,
+          "min": 4.4892166050797393e-07,
+          "max": 2.807820092952101e-05,
+          "std": 7.838365842934987e-06
+        },
+        "max_speed": {
+          "n": 20,
+          "mean": 0.9097924972822795,
+          "median": 0.9085099093019713,
+          "min": 0.7900536074061428,
+          "max": 1.1063288983293593,
+          "std": 0.07600020095882408
+        },
+        "max_abs_acceleration_component": {
+          "n": 20,
+          "mean": 2.5244493498484766,
+          "median": 2.3257439103576,
+          "min": 1.201710885673644,
+          "max": 5.1918882116720875,
+          "std": 1.023905218181048
+        },
+        "generation_seconds": {
+          "n": 20,
+          "mean": 2.747300604823977e-05,
+          "median": 2.6124995201826096e-05,
+          "min": 2.3667002096772194e-05,
+          "max": 3.370802733115852e-05,
+          "std": 2.731435564090164e-06
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.0,
+        "ergodic_pass_tolerance": 0.0,
+        "out_of_bounds": 0.0,
+        "out_of_bounds_tolerance": 0.0,
+        "endpoint_fail": 0.5,
+        "dynamics_fail": 1.0,
+        "qualified_strict": 0.0,
+        "qualified_tolerance": 0.0
+      },
+      "failures": {
+        "coverage_strict": 20,
+        "coverage_tolerance": 20,
+        "out_of_bounds": 0,
+        "dynamics": 20,
+        "endpoints": 10,
+        "speed": 2,
+        "acceleration": 20,
+        "initial_velocity": 20,
+        "invalid_tf": 0,
+        "evaluation_errors": 0
+      }
+    },
+    "nearest_neighbor": {
+      "n": 20,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 20,
+          "mean": 0.0559380156500072,
+          "median": 0.052386401889104206,
+          "min": 0.05037823630348044,
+          "max": 0.0742710799144667,
+          "std": 0.0066713682702089884
+        },
+        "tf": {
+          "n": 20,
+          "mean": 4.618446977942441,
+          "median": 4.657635059611323,
+          "min": 4.145484367564938,
+          "max": 5.125065010864941,
+          "std": 0.27156189681931825
+        },
+        "detection_probability": {
+          "n": 20,
+          "mean": 0.7926445443993984,
+          "median": 0.791973299825447,
+          "min": 0.7250562741811373,
+          "max": 0.8880767759871535,
+          "std": 0.049056649816506995
+        },
+        "conditional_mean_t_find": {
+          "n": 20,
+          "mean": 1.2898817933884683,
+          "median": 1.305234844430713,
+          "min": 0.8469418965882327,
+          "max": 1.7812110640107222,
+          "std": 0.27834673462773896
+        },
+        "start_error": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "end_error": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "max_speed": {
+          "n": 20,
+          "mean": 0.9279307816647406,
+          "median": 0.9437803863604385,
+          "min": 0.7903037709157104,
+          "max": 1.0000000003873957,
+          "std": 0.06665528447148505
+        },
+        "max_abs_acceleration_component": {
+          "n": 20,
+          "mean": 1.0000000000141227,
+          "median": 1.0000000000000249,
+          "min": 0.9999999999999837,
+          "max": 1.000000000274673,
+          "std": 5.978328060373864e-11
+        },
+        "generation_seconds": {
+          "n": 20,
+          "mean": 6.681464874418453e-05,
+          "median": 6.366698653437197e-05,
+          "min": 4.237500252202153e-05,
+          "max": 0.00011654201080091298,
+          "std": 2.081533437782514e-05
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.0,
+        "ergodic_pass_tolerance": 0.0,
+        "out_of_bounds": 0.0,
+        "out_of_bounds_tolerance": 0.0,
+        "endpoint_fail": 0.0,
+        "dynamics_fail": 0.0,
+        "qualified_strict": 0.0,
+        "qualified_tolerance": 0.0
+      },
+      "failures": {
+        "coverage_strict": 20,
+        "coverage_tolerance": 20,
+        "out_of_bounds": 0,
+        "dynamics": 0,
+        "endpoints": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "initial_velocity": 0,
+        "invalid_tf": 0,
+        "evaluation_errors": 0
+      }
+    },
+    "ETO": {
+      "n": 60,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 60,
+          "mean": 0.05000000000954414,
+          "median": 0.05000000000326088,
+          "min": 0.05000000000000007,
+          "max": 0.050000000085613484,
+          "std": 1.9670482550160884e-11
+        },
+        "tf": {
+          "n": 60,
+          "mean": 4.622448517589214,
+          "median": 4.648640862284092,
+          "min": 4.118243826006659,
+          "max": 5.177116723436779,
+          "std": 0.26356987920684777
+        },
+        "detection_probability": {
+          "n": 60,
+          "mean": 0.7915584384888785,
+          "median": 0.8038758878618346,
+          "min": 0.6243120327185838,
+          "max": 0.8767433525932747,
+          "std": 0.06451269532546873
+        },
+        "conditional_mean_t_find": {
+          "n": 60,
+          "mean": 1.3178059188681452,
+          "median": 1.3092052354930739,
+          "min": 0.8820999309645023,
+          "max": 1.9598331419629151,
+          "std": 0.2813468422705495
+        },
+        "start_error": {
+          "n": 60,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "end_error": {
+          "n": 60,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "max_speed": {
+          "n": 60,
+          "mean": 0.9255447784652443,
+          "median": 0.922770704689695,
+          "min": 0.7952827038314854,
+          "max": 1.0000000004517144,
+          "std": 0.059061534953738164
+        },
+        "max_abs_acceleration_component": {
+          "n": 60,
+          "mean": 1.0000000000037172,
+          "median": 1.0000000000000253,
+          "min": 0.9999999999990001,
+          "max": 1.0000000001673435,
+          "std": 2.203193538586274e-11
+        },
+        "generation_seconds": {
+          "n": 60,
+          "mean": 8.422288029183333,
+          "median": 8.135012563,
+          "min": 5.390970625,
+          "max": 13.916630290999999,
+          "std": 1.7840578799371103
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.0,
+        "ergodic_pass_tolerance": 1.0,
+        "out_of_bounds": 0.0,
+        "out_of_bounds_tolerance": 0.0,
+        "endpoint_fail": 0.0,
+        "dynamics_fail": 0.0,
+        "qualified_strict": 0.0,
+        "qualified_tolerance": 1.0
+      },
+      "failures": {
+        "coverage_strict": 60,
+        "coverage_tolerance": 0,
+        "out_of_bounds": 0,
+        "dynamics": 0,
+        "endpoints": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "initial_velocity": 0,
+        "invalid_tf": 0,
+        "evaluation_errors": 0
+      }
+    }
+  },
+  "test": {
+    "diffusion": {
+      "n": 160,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 99,
+          "mean": 0.4155479130023122,
+          "median": 0.4080215258776451,
+          "min": 0.16781181061564102,
+          "max": 0.7582456101221646,
+          "std": 0.12699111739792665
+        },
+        "tf": {
+          "n": 160,
+          "mean": 1.1266248910327694,
+          "median": 2.92953261094977,
+          "min": -36.06855292924412,
+          "max": 35.82533855906699,
+          "std": 10.178345052310492
+        },
+        "detection_probability": {
+          "n": 99,
+          "mean": 0.2949424533841047,
+          "median": 0.21041551421357596,
+          "min": 0.010354857529974379,
+          "max": 0.9286291587614901,
+          "std": 0.2745499811434162
+        },
+        "conditional_mean_t_find": {
+          "n": 99,
+          "mean": 2.8144642507896926,
+          "median": 1.6937330164425357,
+          "min": 0.0006679347640477395,
+          "max": 23.98370749958889,
+          "std": 3.8497793691659723
+        },
+        "start_error": {
+          "n": 160,
+          "mean": 0.02215270621273011,
+          "median": 0.014533900831812684,
+          "min": 0.0003169378638421361,
+          "max": 0.13014783384389222,
+          "std": 0.02195967547314607
+        },
+        "end_error": {
+          "n": 160,
+          "mean": 0.018074867470832985,
+          "median": 0.011817924559730818,
+          "min": 0.0006081754399285053,
+          "max": 0.09255438445566119,
+          "std": 0.017349992489526594
+        },
+        "max_speed": {
+          "n": 99,
+          "mean": 3914.3841126316374,
+          "median": 95.22330050294185,
+          "min": 7.107169776697323,
+          "max": 327550.86816355615,
+          "std": 32827.65090568116
+        },
+        "max_abs_acceleration_component": {
+          "n": 99,
+          "mean": 43564760.451524474,
+          "median": 885.7934900026501,
+          "min": 78.4725547881327,
+          "max": 4225976659.0433793,
+          "std": 422564153.0000007
+        },
+        "generation_seconds": {
+          "n": 160,
+          "mean": 0.0044483688070613425,
+          "median": 0.0044267710036365315,
+          "min": 0.004196333000436425,
+          "max": 0.005242874991381541,
+          "std": 0.0001323556115874028
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.0,
+        "ergodic_pass_tolerance": 0.0,
+        "out_of_bounds": 1.0,
+        "out_of_bounds_tolerance": 1.0,
+        "endpoint_fail": 1.0,
+        "dynamics_fail": 1.0,
+        "qualified_strict": 0.0,
+        "qualified_tolerance": 0.0
+      },
+      "failures": {
+        "coverage_strict": 160,
+        "coverage_tolerance": 160,
+        "out_of_bounds": 160,
+        "dynamics": 160,
+        "endpoints": 160,
+        "speed": 160,
+        "acceleration": 160,
+        "initial_velocity": 160,
+        "invalid_tf": 63,
+        "evaluation_errors": 0
+      }
+    },
+    "regression": {
+      "n": 20,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 20,
+          "mean": 0.06210106322022289,
+          "median": 0.05853054105319003,
+          "min": 0.049673262500716665,
+          "max": 0.08427818523986036,
+          "std": 0.01077203909037406
+        },
+        "tf": {
+          "n": 20,
+          "mean": 4.798361888784428,
+          "median": 4.764973007849792,
+          "min": 4.110805008139151,
+          "max": 5.4426985739682445,
+          "std": 0.3081579774292593
+        },
+        "detection_probability": {
+          "n": 20,
+          "mean": 0.808215983390116,
+          "median": 0.806204068921496,
+          "min": 0.7287441463975733,
+          "max": 0.881451875353817,
+          "std": 0.039809810233921425
+        },
+        "conditional_mean_t_find": {
+          "n": 20,
+          "mean": 1.727625497798304,
+          "median": 1.8770897312006416,
+          "min": 0.92177443459359,
+          "max": 2.2977789086965843,
+          "std": 0.41025867633372254
+        },
+        "start_error": {
+          "n": 20,
+          "mean": 1.0794808877973203e-05,
+          "median": 8.668779224077172e-06,
+          "min": 2.5980739966821667e-06,
+          "max": 6.179348676083137e-05,
+          "std": 1.207242691112032e-05
+        },
+        "end_error": {
+          "n": 20,
+          "mean": 1.0080676782817253e-05,
+          "median": 8.85360784568148e-06,
+          "min": 6.249459077535592e-07,
+          "max": 2.2564604960485206e-05,
+          "std": 6.831998031766877e-06
+        },
+        "max_speed": {
+          "n": 20,
+          "mean": 0.9210285558304452,
+          "median": 0.9159802276913348,
+          "min": 0.8139849028512662,
+          "max": 1.0455698209869742,
+          "std": 0.057636842245068425
+        },
+        "max_abs_acceleration_component": {
+          "n": 20,
+          "mean": 2.3485969869147105,
+          "median": 2.007022139335244,
+          "min": 1.4362086691708098,
+          "max": 5.718062871317699,
+          "std": 1.0782953544146407
+        },
+        "generation_seconds": {
+          "n": 20,
+          "mean": 2.926674787886441e-05,
+          "median": 2.89169984171167e-05,
+          "min": 2.5250017642974854e-05,
+          "max": 4.041599459014833e-05,
+          "std": 3.1292104388017302e-06
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.05,
+        "ergodic_pass_tolerance": 0.05,
+        "out_of_bounds": 0.0,
+        "out_of_bounds_tolerance": 0.0,
+        "endpoint_fail": 0.4,
+        "dynamics_fail": 1.0,
+        "qualified_strict": 0.0,
+        "qualified_tolerance": 0.0
+      },
+      "failures": {
+        "coverage_strict": 19,
+        "coverage_tolerance": 19,
+        "out_of_bounds": 0,
+        "dynamics": 20,
+        "endpoints": 8,
+        "speed": 2,
+        "acceleration": 20,
+        "initial_velocity": 19,
+        "invalid_tf": 0,
+        "evaluation_errors": 0
+      }
+    },
+    "nearest_neighbor": {
+      "n": 20,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 20,
+          "mean": 0.05340099234144977,
+          "median": 0.05180800291989248,
+          "min": 0.049989929345533674,
+          "max": 0.06276626601248875,
+          "std": 0.003126666642105465
+        },
+        "tf": {
+          "n": 20,
+          "mean": 4.790929924649358,
+          "median": 4.732101513978413,
+          "min": 4.110436984521384,
+          "max": 5.364960354610516,
+          "std": 0.3051910874455661
+        },
+        "detection_probability": {
+          "n": 20,
+          "mean": 0.7800544891165032,
+          "median": 0.779472135072558,
+          "min": 0.7232726152894774,
+          "max": 0.8819873723377876,
+          "std": 0.03601796608034097
+        },
+        "conditional_mean_t_find": {
+          "n": 20,
+          "mean": 1.5807449325507916,
+          "median": 1.6133203157838967,
+          "min": 0.8966433259951746,
+          "max": 2.1103324039926705,
+          "std": 0.3647892089079717
+        },
+        "start_error": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "end_error": {
+          "n": 20,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "max_speed": {
+          "n": 20,
+          "mean": 0.9338722815519486,
+          "median": 0.9217915874824129,
+          "min": 0.8398596396033189,
+          "max": 1.0000000001171756,
+          "std": 0.059404754017319775
+        },
+        "max_abs_acceleration_component": {
+          "n": 20,
+          "mean": 1.0000000000377445,
+          "median": 1.000000000000024,
+          "min": 1.0000000000000155,
+          "max": 1.000000000274673,
+          "std": 9.003808656892144e-11
+        },
+        "generation_seconds": {
+          "n": 20,
+          "mean": 7.967695128172637e-05,
+          "median": 6.522951298393309e-05,
+          "min": 5.416700150817633e-05,
+          "max": 0.00016416702419519424,
+          "std": 2.8621058088103296e-05
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.05,
+        "ergodic_pass_tolerance": 0.05,
+        "out_of_bounds": 0.0,
+        "out_of_bounds_tolerance": 0.0,
+        "endpoint_fail": 0.0,
+        "dynamics_fail": 0.0,
+        "qualified_strict": 0.05,
+        "qualified_tolerance": 0.05
+      },
+      "failures": {
+        "coverage_strict": 19,
+        "coverage_tolerance": 19,
+        "out_of_bounds": 0,
+        "dynamics": 0,
+        "endpoints": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "initial_velocity": 0,
+        "invalid_tf": 0,
+        "evaluation_errors": 0
+      }
+    },
+    "ETO": {
+      "n": 60,
+      "metrics": {
+        "ergodic_metric": {
+          "n": 60,
+          "mean": 0.050000000013396016,
+          "median": 0.0500000000025874,
+          "min": 0.05,
+          "max": 0.050000000237300925,
+          "std": 3.603715365613987e-11
+        },
+        "tf": {
+          "n": 60,
+          "mean": 4.792356447683586,
+          "median": 4.748309219502982,
+          "min": 4.113658454130944,
+          "max": 5.44999717420274,
+          "std": 0.3097982988440558
+        },
+        "detection_probability": {
+          "n": 60,
+          "mean": 0.7708050847700554,
+          "median": 0.772220535298748,
+          "min": 0.6111471090837093,
+          "max": 0.8854798444370722,
+          "std": 0.06039732247449056
+        },
+        "conditional_mean_t_find": {
+          "n": 60,
+          "mean": 1.6087658642978855,
+          "median": 1.7081192899574211,
+          "min": 0.9070179635192149,
+          "max": 2.1324874276934005,
+          "std": 0.37498169180442303
+        },
+        "start_error": {
+          "n": 60,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "end_error": {
+          "n": 60,
+          "mean": 0.0,
+          "median": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "std": 0.0
+        },
+        "max_speed": {
+          "n": 60,
+          "mean": 0.9351834536467724,
+          "median": 0.9336559175557637,
+          "min": 0.8284043074186072,
+          "max": 1.0000000000413483,
+          "std": 0.056963023394373126
+        },
+        "max_abs_acceleration_component": {
+          "n": 60,
+          "mean": 1.0000000000205684,
+          "median": 1.000000000000026,
+          "min": 1.0000000000000109,
+          "max": 1.0000000004730518,
+          "std": 8.273212209720352e-11
+        },
+        "generation_seconds": {
+          "n": 60,
+          "mean": 10.11033491528333,
+          "median": 10.558044458,
+          "min": 6.092295042,
+          "max": 14.060960999999999,
+          "std": 2.161363866750359
+        }
+      },
+      "rates": {
+        "ergodic_pass_strict": 0.016666666666666666,
+        "ergodic_pass_tolerance": 1.0,
+        "out_of_bounds": 0.0,
+        "out_of_bounds_tolerance": 0.0,
+        "endpoint_fail": 0.0,
+        "dynamics_fail": 0.0,
+        "qualified_strict": 0.016666666666666666,
+        "qualified_tolerance": 1.0
+      },
+      "failures": {
+        "coverage_strict": 59,
+        "coverage_tolerance": 0,
+        "out_of_bounds": 0,
+        "dynamics": 0,
+        "endpoints": 0,
+        "speed": 0,
+        "acceleration": 0,
+        "initial_velocity": 0,
+        "invalid_tf": 0,
+        "evaluation_errors": 0
+      }
+    }
+  }
+}

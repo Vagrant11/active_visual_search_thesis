@@ -1,0 +1,22 @@
+{
+  "stage": "5a",
+  "train_rows": 8,
+  "reproduced": 64,
+  "reproduction_samples": 64,
+  "gate_passed": true,
+  "max_node_error": 0.0004624248711270579,
+  "max_tf_error": 0.0004297311502758916,
+  "val": {
+    "n": 160,
+    "phi_count": 20,
+    "metric_n": 160,
+    "out_of_bounds_rate": 0.0,
+    "out_of_bounds_tolerance_rate": 0.0,
+    "ergodic_mean": 0.37180703729539044,
+    "ergodic_median": 0.3477506560905768,
+    "ergodic_min": 0.06230710400551446,
+    "ergodic_max": 0.9599947517649213,
+    "ergodic_pass_rate": 0.0,
+    "ergodic_pass_tolerance_rate": 0.0
+  }
+}

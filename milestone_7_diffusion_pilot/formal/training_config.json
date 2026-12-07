@@ -1,0 +1,31 @@
+{
+  "seed": 20261009,
+  "phase": "formal",
+  "steps": 100,
+  "schedule": "cosine s=0.008, beta max=0.999",
+  "prediction": "epsilon",
+  "sampler": "ancestral DDPM, posterior variance, no clipping/guidance/projection",
+  "epochs": 1000,
+  "batch_size": 64,
+  "learning_rate": 0.001,
+  "optimizer": "Adam",
+  "diffusion_width": 256,
+  "regression_width": 283,
+  "hidden_layers": 3,
+  "time_embedding_dim": 32,
+  "parameters": {
+    "diffusion": 208229,
+    "regression": 207823
+  },
+  "torch_version": "2.10.0",
+  "device": "cpu",
+  "threads": 2,
+  "platform": "macOS-26.2-arm64-arm-64bit",
+  "python": "3.10.19 (main, Oct 21 2025, 16:37:10) [Clang 20.1.8 ]",
+  "train_rows": 480,
+  "val_rows": 60,
+  "selection": "minimum fixed-noise validation MSE, checked every 10 epochs",
+  "normalization": "train-only per-coordinate affine standardization; std floor 0.001",
+  "samples_per_phi": 8,
+  "nearest_neighbor": "Euclidean distance of RAW Fourier coefficients; earliest training row breaks ties"
+}

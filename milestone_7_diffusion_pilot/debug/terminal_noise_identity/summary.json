@@ -1,0 +1,26 @@
+{
+  "results": [
+    {
+      "split": "train",
+      "forward_samples": 480,
+      "alpha_bar": 2.4285407107527135e-07,
+      "network_epsilon_rmse": 0.3293854296207428,
+      "identity_epsilon_rmse": 0.000477939669508487,
+      "identity_theoretical_rmse": 0.0004779404844157398,
+      "network_to_identity_ratio": 689.1778411268574,
+      "network_to_input_rmse": 0.3295041620731354
+    },
+    {
+      "split": "val",
+      "forward_samples": 480,
+      "alpha_bar": 2.4285407107527135e-07,
+      "network_epsilon_rmse": 0.3293972611427307,
+      "identity_epsilon_rmse": 0.0004589322197716683,
+      "identity_theoretical_rmse": 0.00045893213246017694,
+      "network_to_identity_ratio": 717.7470810539628,
+      "network_to_input_rmse": 0.3295130133628845
+    }
+  ],
+  "test_used": false,
+  "interpretation": "Identity already solves terminal epsilon prediction to about 0.0005. Network approximation/optimization error dominates; these observations do not isolate one architectural or training cause."
+}

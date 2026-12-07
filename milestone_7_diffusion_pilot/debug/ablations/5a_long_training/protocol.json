@@ -1,0 +1,30 @@
+{
+  "stage": "5a",
+  "spec": {
+    "name": "long_training",
+    "scale": "linear",
+    "prediction": "clean",
+    "fixed": true,
+    "updates": 40000,
+    "ema": false
+  },
+  "constant_dimensions": [
+    0,
+    1,
+    2,
+    3,
+    98,
+    99
+  ],
+  "selection_seed": 20261010,
+  "initialization_seed": 20261009,
+  "training_rng_seed": 20261110,
+  "reproduction_threshold": {
+    "max_node_distance": 0.01,
+    "abs_tf_seconds": 0.01
+  },
+  "gate": "both 8/8 and 64/64; only then a new 480-row training is allowed",
+  "val_small_model_warning": "val for 1/8-row models is diagnostic extrapolation, not full-data generalization",
+  "full_model_training": "batch64 replacement, fixed final weights; no validation checkpoint selection",
+  "test_used": false
+}

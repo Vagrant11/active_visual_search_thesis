@@ -1,0 +1,12 @@
+{
+  "training_executed": true,
+  "train_rows": 480,
+  "updates_start": 0,
+  "updates_end": 8000,
+  "additional_training_seconds": 7.546947458002251,
+  "continued_from": null,
+  "selection": "final checkpoint; no best sample/checkpoint selection",
+  "prediction": "clean",
+  "ema_for_inference": false,
+  "ema_decay": 0.999
+}

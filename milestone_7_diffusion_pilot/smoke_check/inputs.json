@@ -1,0 +1,21 @@
+{
+  "path": "/Users/leofang/Desktop/active_visual_search_thesis/milestone_6_dataset_pilot/smoke/dataset.npz",
+  "sha256": "a4c0209049bf8f66cfd3ca6a70bd5cc26982d1e34af4f16551292fd3c28141b7",
+  "source_sha256": "6a2df9e87fbd13dcb4b40e0933147d2934f110abf38a98d24b8f4ba1888e6adb",
+  "phase": "smoke",
+  "active_phi_by_split": {
+    "train": [
+      0,
+      1
+    ],
+    "val": [
+      2
+    ],
+    "test": [
+      3
+    ]
+  },
+  "formal_test_excluded_from_smoke": true,
+  "no_retries": true,
+  "no_sample_selection": true
+}

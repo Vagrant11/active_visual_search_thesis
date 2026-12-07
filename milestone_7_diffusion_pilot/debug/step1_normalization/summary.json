@@ -1,0 +1,179 @@
+{
+  "train_rows": 480,
+  "train_phi": 160,
+  "saved_parameters_match_train_exactly": true,
+  "near_zero_definition": "raw std < 1e-8",
+  "scale_floor": 0.001,
+  "near_zero_dimensions": [
+    {
+      "kind": "target",
+      "dimension": 0,
+      "label": "node_00_x",
+      "mean": 0.10000000000000085,
+      "raw_std": 8.465450562766819e-16,
+      "saved_mean": 0.10000000000000085,
+      "saved_scale": 0.001,
+      "scale_floored": true,
+      "near_zero": true,
+      "normalized_mean": -8.465450562766819e-13,
+      "normalized_std": 0.0,
+      "raw_min": 0.1,
+      "raw_max": 0.1,
+      "normalized_min": -8.465450562766819e-13,
+      "normalized_max": -8.465450562766819e-13
+    },
+    {
+      "kind": "target",
+      "dimension": 1,
+      "label": "node_00_y",
+      "mean": 0.10000000000000085,
+      "raw_std": 8.465450562766819e-16,
+      "saved_mean": 0.10000000000000085,
+      "saved_scale": 0.001,
+      "scale_floored": true,
+      "near_zero": true,
+      "normalized_mean": -8.465450562766819e-13,
+      "normalized_std": 0.0,
+      "raw_min": 0.1,
+      "raw_max": 0.1,
+      "normalized_min": -8.465450562766819e-13,
+      "normalized_max": -8.465450562766819e-13
+    },
+    {
+      "kind": "target",
+      "dimension": 2,
+      "label": "node_01_x",
+      "mean": 0.10000000000000085,
+      "raw_std": 8.465450562766819e-16,
+      "saved_mean": 0.10000000000000085,
+      "saved_scale": 0.001,
+      "scale_floored": true,
+      "near_zero": true,
+      "normalized_mean": -8.465450562766819e-13,
+      "normalized_std": 0.0,
+      "raw_min": 0.1,
+      "raw_max": 0.1,
+      "normalized_min": -8.465450562766819e-13,
+      "normalized_max": -8.465450562766819e-13
+    },
+    {
+      "kind": "target",
+      "dimension": 3,
+      "label": "node_01_y",
+      "mean": 0.10000000000000085,
+      "raw_std": 8.465450562766819e-16,
+      "saved_mean": 0.10000000000000085,
+      "saved_scale": 0.001,
+      "scale_floored": true,
+      "near_zero": true,
+      "normalized_mean": -8.465450562766819e-13,
+      "normalized_std": 0.0,
+      "raw_min": 0.1,
+      "raw_max": 0.1,
+      "normalized_min": -8.465450562766819e-13,
+      "normalized_max": -8.465450562766819e-13
+    },
+    {
+      "kind": "target",
+      "dimension": 98,
+      "label": "node_49_x",
+      "mean": 0.8999999999999931,
+      "raw_std": 6.8833827526759706e-15,
+      "saved_mean": 0.8999999999999931,
+      "saved_scale": 0.001,
+      "scale_floored": true,
+      "near_zero": true,
+      "normalized_mean": 6.8833827526759706e-12,
+      "normalized_std": 0.0,
+      "raw_min": 0.9,
+      "raw_max": 0.9,
+      "normalized_min": 6.8833827526759706e-12,
+      "normalized_max": 6.8833827526759706e-12
+    },
+    {
+      "kind": "target",
+      "dimension": 99,
+      "label": "node_49_y",
+      "mean": 0.8999999999999931,
+      "raw_std": 6.8833827526759706e-15,
+      "saved_mean": 0.8999999999999931,
+      "saved_scale": 0.001,
+      "scale_floored": true,
+      "near_zero": true,
+      "normalized_mean": 6.8833827526759706e-12,
+      "normalized_std": 0.0,
+      "raw_min": 0.9,
+      "raw_max": 0.9,
+      "normalized_min": 6.8833827526759706e-12,
+      "normalized_max": 6.8833827526759706e-12
+    },
+    {
+      "kind": "condition",
+      "dimension": 0,
+      "label": "phi_k_00",
+      "mean": 1.0,
+      "raw_std": 0.0,
+      "saved_mean": 1.0,
+      "saved_scale": 0.001,
+      "scale_floored": true,
+      "near_zero": true,
+      "normalized_mean": 0.0,
+      "normalized_std": 0.0,
+      "raw_min": 1.0,
+      "raw_max": 1.0,
+      "normalized_min": 0.0,
+      "normalized_max": 0.0
+    }
+  ],
+  "floored_dimensions": [
+    {
+      "kind": "target",
+      "dimension": 0,
+      "label": "node_00_x",
+      "raw_std": 8.465450562766819e-16
+    },
+    {
+      "kind": "target",
+      "dimension": 1,
+      "label": "node_00_y",
+      "raw_std": 8.465450562766819e-16
+    },
+    {
+      "kind": "target",
+      "dimension": 2,
+      "label": "node_01_x",
+      "raw_std": 8.465450562766819e-16
+    },
+    {
+      "kind": "target",
+      "dimension": 3,
+      "label": "node_01_y",
+      "raw_std": 8.465450562766819e-16
+    },
+    {
+      "kind": "target",
+      "dimension": 98,
+      "label": "node_49_x",
+      "raw_std": 6.8833827526759706e-15
+    },
+    {
+      "kind": "target",
+      "dimension": 99,
+      "label": "node_49_y",
+      "raw_std": 6.8833827526759706e-15
+    },
+    {
+      "kind": "condition",
+      "dimension": 0,
+      "label": "phi_k_00",
+      "raw_std": 0.0
+    },
+    {
+      "kind": "condition",
+      "dimension": 63,
+      "label": "phi_k_63",
+      "raw_std": 0.000550182186459036
+    }
+  ],
+  "target_normalized_abs_max": 9.791762567364074
+}

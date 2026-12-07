@@ -1,0 +1,40 @@
+{
+  "train_rows": 480,
+  "noise_replicates": 32,
+  "seed": 20261010,
+  "zero_based_last_step": 99,
+  "alpha_bar_last": 2.4285407107527135e-07,
+  "beta_last": 0.9990000128746033,
+  "conditional_noise_std": 0.9999998785729571,
+  "residual_signal_max_abs": 0.004825402652349378,
+  "residual_signal_rms": 0.0004779404740518747,
+  "theoretical_marginal_variance_min": 0.9999997571459289,
+  "theoretical_marginal_variance_max": 1.0000000000000056,
+  "last_step": {
+    "n": 1551360,
+    "mean": 0.0007566332249223478,
+    "std": 1.0000361332846932,
+    "skew": 0.001821679041624872,
+    "excess_kurtosis": 0.002687009680036656,
+    "abs_gt_3_fraction": 0.002688608704620462,
+    "ks_statistic": 0.0006090889722973891,
+    "ks_pvalue": 0.6124139284074879
+  },
+  "pure_noise_control": {
+    "n": 1551360,
+    "mean": 0.0007566331914875482,
+    "std": 1.0000362084291605,
+    "skew": 0.001820418121992706,
+    "excess_kurtosis": 0.002687345080402359,
+    "abs_gt_3_fraction": 0.0026866749174917492,
+    "ks_statistic": 0.0005931845577344941,
+    "ks_pvalue": 0.645762529811847
+  },
+  "largest_abs_dimension_mean": 0.019952887669205666,
+  "dimension_std_range": [
+    0.9887471795082092,
+    1.0115479230880737
+  ],
+  "empirical_off_diagonal_covariance_max_abs": 0.029314447971381455,
+  "interpretation": "Monte Carlo moments plus exact residual-signal/variance bounds; KS is descriptive, not proof of joint normality."
+}

@@ -1,0 +1,24 @@
+{
+  "count": 1,
+  "selection_seed": 20261010,
+  "source_rows": [
+    177
+  ],
+  "phi_seeds": [
+    59
+  ],
+  "init_ids": [
+    0
+  ],
+  "updates": 8000,
+  "batch": 64,
+  "sampler": "exact original sample_diffusion extracted from AST",
+  "normalization": "unchanged formal train normalization, NOT refit on subset",
+  "small_dataset_batch": "replacement sampling to retain batch size 64; independent noise per item",
+  "samples_per_condition": 8,
+  "selection": "last update; no checkpoint selection or retry",
+  "diagnostic_reproduction_thresholds": {
+    "max_node_distance": 0.01,
+    "abs_tf_error_seconds": 0.01
+  }
+}

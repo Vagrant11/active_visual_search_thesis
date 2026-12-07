@@ -1,0 +1,1022 @@
+{
+  "val_phi": [
+    5,
+    19,
+    20,
+    30,
+    38,
+    49,
+    53,
+    83,
+    85,
+    86,
+    90,
+    94,
+    128,
+    129,
+    139,
+    140,
+    143,
+    182,
+    195,
+    198
+  ],
+  "train_rows": 480,
+  "nodes": 50,
+  "gamma": 0.05,
+  "maxiter": 600,
+  "diffusion_checkpoint": "/Users/leofang/Desktop/active_visual_search_thesis/milestone_7_diffusion_pilot/debug/ablations/4_exclude_constants/train_480/model.pt",
+  "diffusion_training_updates": 8000,
+  "ema": false,
+  "sampling_seed_formula": "20261009 + 10000 + phi_seed*8 + sample_id",
+  "samples_per_phi": 8,
+  "master_seed": 20261009,
+  "order_seed": 20261011,
+  "jobs": [
+    {
+      "order": 0,
+      "phi_seed": 83,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 1,
+      "phi_seed": 195,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 2,
+      "phi_seed": 83,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 3,
+      "phi_seed": 143,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 4,
+      "phi_seed": 198,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 5,
+      "phi_seed": 140,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 6,
+      "phi_seed": 90,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 7,
+      "phi_seed": 83,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 8,
+      "phi_seed": 83,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 9,
+      "phi_seed": 128,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 10,
+      "phi_seed": 139,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 11,
+      "phi_seed": 5,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 12,
+      "phi_seed": 128,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 13,
+      "phi_seed": 20,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 14,
+      "phi_seed": 129,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 15,
+      "phi_seed": 30,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 16,
+      "phi_seed": 140,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 17,
+      "phi_seed": 90,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 18,
+      "phi_seed": 129,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 19,
+      "phi_seed": 53,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 20,
+      "phi_seed": 139,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 21,
+      "phi_seed": 140,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 22,
+      "phi_seed": 5,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 23,
+      "phi_seed": 86,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 24,
+      "phi_seed": 49,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 25,
+      "phi_seed": 49,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 26,
+      "phi_seed": 20,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 27,
+      "phi_seed": 198,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 28,
+      "phi_seed": 139,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 29,
+      "phi_seed": 139,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 30,
+      "phi_seed": 198,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 31,
+      "phi_seed": 19,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 32,
+      "phi_seed": 143,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 33,
+      "phi_seed": 85,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 34,
+      "phi_seed": 128,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 35,
+      "phi_seed": 90,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 36,
+      "phi_seed": 53,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 37,
+      "phi_seed": 86,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 38,
+      "phi_seed": 94,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 39,
+      "phi_seed": 49,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 40,
+      "phi_seed": 30,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 41,
+      "phi_seed": 38,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 42,
+      "phi_seed": 195,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 43,
+      "phi_seed": 30,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 44,
+      "phi_seed": 20,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 45,
+      "phi_seed": 19,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 46,
+      "phi_seed": 38,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 47,
+      "phi_seed": 94,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 48,
+      "phi_seed": 5,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 49,
+      "phi_seed": 86,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 50,
+      "phi_seed": 5,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 51,
+      "phi_seed": 85,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 52,
+      "phi_seed": 182,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 53,
+      "phi_seed": 49,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 54,
+      "phi_seed": 53,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 55,
+      "phi_seed": 90,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 56,
+      "phi_seed": 195,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 57,
+      "phi_seed": 140,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 58,
+      "phi_seed": 5,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 59,
+      "phi_seed": 86,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 60,
+      "phi_seed": 85,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 61,
+      "phi_seed": 83,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 62,
+      "phi_seed": 85,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 63,
+      "phi_seed": 94,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 64,
+      "phi_seed": 198,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 65,
+      "phi_seed": 53,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 66,
+      "phi_seed": 143,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 67,
+      "phi_seed": 19,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 68,
+      "phi_seed": 140,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 69,
+      "phi_seed": 94,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 70,
+      "phi_seed": 90,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 71,
+      "phi_seed": 129,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 72,
+      "phi_seed": 143,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 73,
+      "phi_seed": 195,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 74,
+      "phi_seed": 129,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 75,
+      "phi_seed": 139,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 76,
+      "phi_seed": 129,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 77,
+      "phi_seed": 198,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 78,
+      "phi_seed": 143,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 79,
+      "phi_seed": 182,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 80,
+      "phi_seed": 30,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 81,
+      "phi_seed": 53,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 82,
+      "phi_seed": 143,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 83,
+      "phi_seed": 182,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 84,
+      "phi_seed": 5,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 85,
+      "phi_seed": 128,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 86,
+      "phi_seed": 195,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 87,
+      "phi_seed": 140,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 88,
+      "phi_seed": 94,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 89,
+      "phi_seed": 128,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 90,
+      "phi_seed": 128,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 91,
+      "phi_seed": 129,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 92,
+      "phi_seed": 20,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 93,
+      "phi_seed": 139,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 94,
+      "phi_seed": 129,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 95,
+      "phi_seed": 94,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 96,
+      "phi_seed": 30,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 97,
+      "phi_seed": 49,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 98,
+      "phi_seed": 5,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 99,
+      "phi_seed": 30,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 100,
+      "phi_seed": 85,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 101,
+      "phi_seed": 20,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 102,
+      "phi_seed": 19,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 103,
+      "phi_seed": 86,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 104,
+      "phi_seed": 198,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 105,
+      "phi_seed": 129,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 106,
+      "phi_seed": 182,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 107,
+      "phi_seed": 182,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 108,
+      "phi_seed": 83,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 109,
+      "phi_seed": 19,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 110,
+      "phi_seed": 38,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 111,
+      "phi_seed": 30,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 112,
+      "phi_seed": 143,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 113,
+      "phi_seed": 182,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 114,
+      "phi_seed": 85,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 115,
+      "phi_seed": 20,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 116,
+      "phi_seed": 90,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 117,
+      "phi_seed": 19,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 118,
+      "phi_seed": 38,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 119,
+      "phi_seed": 38,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 120,
+      "phi_seed": 94,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 121,
+      "phi_seed": 143,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 122,
+      "phi_seed": 182,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 123,
+      "phi_seed": 49,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 124,
+      "phi_seed": 128,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 125,
+      "phi_seed": 90,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 126,
+      "phi_seed": 139,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 127,
+      "phi_seed": 53,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 128,
+      "phi_seed": 198,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 129,
+      "phi_seed": 198,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 130,
+      "phi_seed": 19,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 131,
+      "phi_seed": 5,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 132,
+      "phi_seed": 86,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 133,
+      "phi_seed": 38,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 134,
+      "phi_seed": 19,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 135,
+      "phi_seed": 86,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 136,
+      "phi_seed": 85,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 137,
+      "phi_seed": 140,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 138,
+      "phi_seed": 49,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 139,
+      "phi_seed": 38,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 140,
+      "phi_seed": 85,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 141,
+      "phi_seed": 195,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 142,
+      "phi_seed": 49,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 143,
+      "phi_seed": 90,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 144,
+      "phi_seed": 139,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 145,
+      "phi_seed": 38,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 146,
+      "phi_seed": 195,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 147,
+      "phi_seed": 30,
+      "group": 6,
+      "name": "regression_full"
+    },
+    {
+      "order": 148,
+      "phi_seed": 53,
+      "group": 1,
+      "name": "default"
+    },
+    {
+      "order": 149,
+      "phi_seed": 20,
+      "group": 2,
+      "name": "diffusion_0_position"
+    },
+    {
+      "order": 150,
+      "phi_seed": 128,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 151,
+      "phi_seed": 20,
+      "group": 7,
+      "name": "nearest_position"
+    },
+    {
+      "order": 152,
+      "phi_seed": 140,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 153,
+      "phi_seed": 86,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 154,
+      "phi_seed": 53,
+      "group": 5,
+      "name": "regression_position"
+    },
+    {
+      "order": 155,
+      "phi_seed": 94,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 156,
+      "phi_seed": 83,
+      "group": 4,
+      "name": "diffusion_min_E_full"
+    },
+    {
+      "order": 157,
+      "phi_seed": 182,
+      "group": 3,
+      "name": "diffusion_0_full"
+    },
+    {
+      "order": 158,
+      "phi_seed": 195,
+      "group": 8,
+      "name": "nearest_full_saved"
+    },
+    {
+      "order": 159,
+      "phi_seed": 83,
+      "group": 8,
+      "name": "nearest_full_saved"
+    }
+  ],
+  "parallel": false,
+  "attempts_per_job": 1,
+  "minimum_E_selection": "all 8 samples; exact raw E; tie by sample_id; no tf/feasibility/outcome filtering",
+  "full_reconstruction": "dt=tf/50; v0..48=diff(xy)/dt; v49=0; u0..48=diff(v)/dt; u49=0",
+  "nearest_full": "saved train trajectory positions, tf, velocities and ALL controls exactly",
+  "position_only": "preserve planner default initial velocities, controls, tf; no position/end-point projection",
+  "timing": "inference excludes model loading, condition preparation and IO; optimizer and compile-inclusive times separate; audits timed separately",
+  "detection": "own tf cutoff; weights=current val phi; invalid finite positive-tf trajectories evaluated and labeled",
+  "thresholds": [
+    0.05,
+    0.055,
+    0.06
+  ],
+  "test_used": false,
+  "source_sha256": {
+    "milestone_7_diffusion_pilot/debug/ablations/4_exclude_constants/train_480/model.pt": "102ef1bb3ff3965e52e06a3e2a49771071400889411b91383f54aab656194df5",
+    "milestone_7_diffusion_pilot/debug/ablations/4_exclude_constants/train_480/scaling.npz": "60b3136714b7a71a3ac21e1f1b169a1f32560ad65d4f3b593a5356784b012a92",
+    "milestone_7_diffusion_pilot/formal/regression.pt": "b8700fc6372c51da779d1f5030d8047a81096148d20006ca07fc77b05fe089c2",
+    "milestone_7_diffusion_pilot/formal/normalization.npz": "22aa0367bcd1cc018d01b4f7f544da0b5bbcb1c09d09b7f70f531a786f63883a",
+    "milestone_7_diffusion_pilot/formal/schedule.npz": "69966923796080f22700f30929ac15c980da873d975417889810581f8201f336",
+    "milestone_7_diffusion_pilot/debug/ablate.py": "b9480744bc5f960c7b7b9b26b27cb85cca8ec7e35f6e3876354a23fed67908aa",
+    "milestone_7_diffusion_pilot/pilot.py": "7a64a0ae506d46627f029e5bf8e5bf84325ff8ff473da6f96ef59bf5c21e78cf",
+    "milestone_3/planner.py": "be4d9d4a8af8654e2b186121998983e809f54bd5699b180c4c819e163ce1b63c",
+    "milestone_5_init_sensitivity/common.py": "bc79bb2b02c8a211ee79c0b6a248aec666d56932fedb38d75858d9cb53f2f625"
+  }
+}
