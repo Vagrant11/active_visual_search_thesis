@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "baseline_exact_checks": 91,
+  "total_solver_attempts": 11,
+  "randomized_attempts": 10,
+  "valid_randomized_runs": 10,
+  "pair_count": 45,
+  "protected_files_unchanged": 7112,
+  "verified": [
+    "initializer injection preserves velocities, controls, tf, endpoints",
+    "both cutoff metrics independently summed from saved grid detections",
+    "all pair distances independently recomputed",
+    "group counts and valid-only min/max/population std",
+    "all protected paths, including added/deleted files"
+  ],
+  "implementation_sha256": {
+    "common.py": "bc79bb2b02c8a211ee79c0b6a248aec666d56932fedb38d75858d9cb53f2f625",
+    "run_experiment.py": "cf478df546e90f3d52afa6f4cd477ac17b7d79aab0a6a4016204458c05014fd1",
+    "summarize.py": "272a21e09f28df9bc39e716c291d60d3ecaaed938af11a3932533ae1ad7cb8fb",
+    "test_sensitivity.py": "c4c00ba34de64fbf19efecdd4f0e238b4d62922c7df364f0e87d4e87401aa5a9",
+    "verify_results.py": "78a0c72bde24c901399a42bdb32063d04e7abc55c991f780299327fc0d5a9102"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "scene_id": "cx0.25_cy0.25_layoutB",
+  "prior": "oracle",
+  "gamma": 0.05,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "jitter_uniform_halfwidth": 0.1,
+  "baseline_attempts": 1,
+  "randomized_attempts": 10,
+  "no_retries": true,
+  "planner_settings": {
+    "callable": "milestone_3.planner.plan",
+    "gammas": [
+      0.1,
+      0.05
+    ],
+    "nodes": 50,
+    "maxiter": 600,
+    "warm_start": false,
+    "initial_state": [
+      0.1,
+      0.1,
+      0,
+      0
+    ],
+    "terminal_state": [
+      0.9,
+      0.9,
+      0,
+      0
+    ]
+  },
+  "versions": {
+    "numpy": "2.0.2",
+    "scipy": "1.13.1",
+    "jax": "0.4.30",
+    "matplotlib": "3.9.4"
+  },
+  "python": "3.9.25 (main, Nov  3 2025, 22:29:32) \n[Clang 20.1.8 ]",
+  "executable": "/opt/miniconda3/envs/erg/bin/python",
+  "baseline_gate": "Exact arrays and all deterministic saved results; stop on any mismatch",
+  "cutoffs": {
+    "tf": "Original evaluator with budget=tf; includes exact tf endpoint",
+    "15s": "Original frozen environment budget and observation grid"
+  },
+  "distances": "Mean Euclidean xy distance at matching node index k (normalized time k/N)",
+  "distance_groups": "Assigned initialization group; within lower_right, within upper_left, pooled within, between",
+  "valid_summary": "Randomized runs only, excluding baseline; population std ddof=0; per-metric counts",
+  "route_side": "All segment intersections with x+y=cx+cy: x>cx lower_right, x<cx upper_left; mixed retained"
+}

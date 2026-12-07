@@ -1,0 +1,598 @@
+{
+  "passed": true,
+  "comparison": "Exact values; array bytes must match; no tolerance",
+  "excluded_nondeterministic_metadata": {
+    "reason": "Wall-clock duration and timestamps are not numerical solver results",
+    "timing_fields": {
+      "optimization_seconds": {
+        "actual": 7.638446917000001,
+        "expected": 8.277097083000001
+      },
+      "planning_seconds_including_compile": {
+        "actual": 8.715012958,
+        "expected": 9.377780042
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "field": "states",
+      "equal": true,
+      "actual_shape": [
+        50,
+        4
+      ],
+      "expected_shape": [
+        50,
+        4
+      ],
+      "actual_dtype": "float64",
+      "expected_dtype": "float64",
+      "unequal_elements": 0,
+      "max_abs_finite_difference": 0.0
+    },
+    {
+      "field": "controls",
+      "equal": true,
+      "actual_shape": [
+        50,
+        2
+      ],
+      "expected_shape": [
+        50,
+        2
+      ],
+      "actual_dtype": "float64",
+      "expected_dtype": "float64",
+      "unequal_elements": 0,
+      "max_abs_finite_difference": 0.0
+    },
+    {
+      "field": "tf",
+      "equal": true,
+      "actual_shape": [],
+      "expected_shape": [],
+      "actual_dtype": "float64",
+      "expected_dtype": "float64",
+      "unequal_elements": 0,
+      "max_abs_finite_difference": 0.0
+    },
+    {
+      "field": "diagnostics.valid",
+      "equal": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "field": "diagnostics.feasible",
+      "equal": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "field": "diagnostics.solver_success",
+      "equal": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "field": "diagnostics.solver_message",
+      "equal": true,
+      "actual": "Optimization terminated successfully",
+      "expected": "Optimization terminated successfully"
+    },
+    {
+      "field": "diagnostics.iterations",
+      "equal": true,
+      "actual": 229,
+      "expected": 229
+    },
+    {
+      "field": "diagnostics.finite",
+      "equal": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "field": "diagnostics.max_equality_residual",
+      "equal": true,
+      "actual": 3.3306690738754696e-15,
+      "expected": 3.3306690738754696e-15
+    },
+    {
+      "field": "diagnostics.max_inequality_violation",
+      "equal": true,
+      "actual": 8.551021002389803e-12,
+      "expected": 8.551021002389803e-12
+    },
+    {
+      "field": "diagnostics.collision_free",
+      "equal": true,
+      "actual": true,
+      "expected": true
+    },
+    {
+      "field": "diagnostics.ergodicity",
+      "equal": true,
+      "actual": 0.050000000008551024,
+      "expected": 0.050000000008551024
+    },
+    {
+      "field": "diagnostics.backend",
+      "equal": true,
+      "actual": "scipy-SLSQP / upstream formulation",
+      "expected": "scipy-SLSQP / upstream formulation"
+    },
+    {
+      "field": "first_seen_15s",
+      "equal": true,
+      "actual_shape": [
+        1600
+      ],
+      "expected_shape": [
+        1600
+      ],
+      "actual_dtype": "float64",
+      "expected_dtype": "float64",
+      "unequal_elements": 0,
+      "max_abs_finite_difference": 0.0
+    },
+    {
+      "field": "exact_metrics.exact_detection_probability",
+      "equal": true,
+      "actual": 0.8047703073141987,
+      "expected": 0.8047703073141987
+    },
+    {
+      "field": "exact_metrics.exact_weighted_mean_t_find",
+      "equal": true,
+      "actual": 0.9604892187495722,
+      "expected": 0.9604892187495722
+    },
+    {
+      "field": "exact_metrics.exact_weighted_median_t_find",
+      "equal": true,
+      "actual": 0.4,
+      "expected": 0.4
+    },
+    {
+      "field": "exact_metrics.uniform_detection_probability",
+      "equal": true,
+      "actual": 0.5332898172323759,
+      "expected": 0.5332898172323759
+    },
+    {
+      "field": "exact_metrics.uniform_weighted_mean_t_find",
+      "equal": true,
+      "actual": 2.499877600979193,
+      "expected": 2.499877600979193
+    },
+    {
+      "field": "exact_metrics.uniform_weighted_median_t_find",
+      "equal": true,
+      "actual": 3.1,
+      "expected": 3.1
+    },
+    {
+      "field": "exact_metrics.visible_free_fraction",
+      "equal": true,
+      "actual": 0.5332898172323759,
+      "expected": 0.5332898172323759
+    },
+    {
+      "field": "exact_metrics.oracle_probability_mass_covered",
+      "equal": true,
+      "actual": 0.8047703073141987,
+      "expected": 0.8047703073141987
+    },
+    {
+      "field": "exact_metrics.trajectory_length",
+      "equal": true,
+      "actual": 1.7725289317458461,
+      "expected": 1.7725289317458461
+    },
+    {
+      "field": "exact_metrics.prior_entropy_nats",
+      "equal": true,
+      "actual": 6.526106681399354,
+      "expected": 6.526106681399354
+    },
+    {
+      "field": "sampled.seed_100.seed",
+      "equal": true,
+      "actual": 100,
+      "expected": 100
+    },
+    {
+      "field": "sampled.seed_100.planned_episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_100.status",
+      "equal": true,
+      "actual": "evaluated",
+      "expected": "evaluated"
+    },
+    {
+      "field": "sampled.seed_100.episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_100.success_rate",
+      "equal": true,
+      "actual": 0.77734375,
+      "expected": 0.77734375
+    },
+    {
+      "field": "sampled.seed_100.mean_capped_time",
+      "equal": true,
+      "actual": 4.126171875000001,
+      "expected": 4.126171875000001
+    },
+    {
+      "field": "sampled.seed_100.median_capped_time",
+      "equal": true,
+      "actual": 0.65,
+      "expected": 0.65
+    },
+    {
+      "field": "sampled.seed_100.mean_t_find_success_only",
+      "equal": true,
+      "actual": 1.0115577889447236,
+      "expected": 1.0115577889447236
+    },
+    {
+      "field": "sampled.seed_100.median_t_find_success_only",
+      "equal": true,
+      "actual": 0.45,
+      "expected": 0.45
+    },
+    {
+      "field": "sampled.seed_100.mean_path_length_until_stop",
+      "equal": true,
+      "actual": 0.6336717314486071,
+      "expected": 0.6336717314486071
+    },
+    {
+      "field": "sampled.seed_100.success_count",
+      "equal": true,
+      "actual": 199,
+      "expected": 199
+    },
+    {
+      "field": "sampled.seed_100.timeout_count",
+      "equal": true,
+      "actual": 57,
+      "expected": 57
+    },
+    {
+      "field": "sampled.seed_100.timeout_rate",
+      "equal": true,
+      "actual": 0.22265625,
+      "expected": 0.22265625
+    },
+    {
+      "field": "sampled.seed_101.seed",
+      "equal": true,
+      "actual": 101,
+      "expected": 101
+    },
+    {
+      "field": "sampled.seed_101.planned_episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_101.status",
+      "equal": true,
+      "actual": "evaluated",
+      "expected": "evaluated"
+    },
+    {
+      "field": "sampled.seed_101.episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_101.success_rate",
+      "equal": true,
+      "actual": 0.77734375,
+      "expected": 0.77734375
+    },
+    {
+      "field": "sampled.seed_101.mean_capped_time",
+      "equal": true,
+      "actual": 4.113085937499999,
+      "expected": 4.113085937499999
+    },
+    {
+      "field": "sampled.seed_101.median_capped_time",
+      "equal": true,
+      "actual": 0.55,
+      "expected": 0.55
+    },
+    {
+      "field": "sampled.seed_101.mean_t_find_success_only",
+      "equal": true,
+      "actual": 0.9947236180904525,
+      "expected": 0.9947236180904525
+    },
+    {
+      "field": "sampled.seed_101.median_t_find_success_only",
+      "equal": true,
+      "actual": 0.35000000000000003,
+      "expected": 0.35000000000000003
+    },
+    {
+      "field": "sampled.seed_101.mean_path_length_until_stop",
+      "equal": true,
+      "actual": 0.6355775349469845,
+      "expected": 0.6355775349469845
+    },
+    {
+      "field": "sampled.seed_101.success_count",
+      "equal": true,
+      "actual": 199,
+      "expected": 199
+    },
+    {
+      "field": "sampled.seed_101.timeout_count",
+      "equal": true,
+      "actual": 57,
+      "expected": 57
+    },
+    {
+      "field": "sampled.seed_101.timeout_rate",
+      "equal": true,
+      "actual": 0.22265625,
+      "expected": 0.22265625
+    },
+    {
+      "field": "sampled.seed_102.seed",
+      "equal": true,
+      "actual": 102,
+      "expected": 102
+    },
+    {
+      "field": "sampled.seed_102.planned_episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_102.status",
+      "equal": true,
+      "actual": "evaluated",
+      "expected": "evaluated"
+    },
+    {
+      "field": "sampled.seed_102.episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_102.success_rate",
+      "equal": true,
+      "actual": 0.8203125,
+      "expected": 0.8203125
+    },
+    {
+      "field": "sampled.seed_102.mean_capped_time",
+      "equal": true,
+      "actual": 3.426953125,
+      "expected": 3.426953125
+    },
+    {
+      "field": "sampled.seed_102.median_capped_time",
+      "equal": true,
+      "actual": 0.5,
+      "expected": 0.5
+    },
+    {
+      "field": "sampled.seed_102.mean_t_find_success_only",
+      "equal": true,
+      "actual": 0.891904761904762,
+      "expected": 0.891904761904762
+    },
+    {
+      "field": "sampled.seed_102.median_t_find_success_only",
+      "equal": true,
+      "actual": 0.375,
+      "expected": 0.375
+    },
+    {
+      "field": "sampled.seed_102.mean_path_length_until_stop",
+      "equal": true,
+      "actual": 0.5436781951725287,
+      "expected": 0.5436781951725287
+    },
+    {
+      "field": "sampled.seed_102.success_count",
+      "equal": true,
+      "actual": 210,
+      "expected": 210
+    },
+    {
+      "field": "sampled.seed_102.timeout_count",
+      "equal": true,
+      "actual": 46,
+      "expected": 46
+    },
+    {
+      "field": "sampled.seed_102.timeout_rate",
+      "equal": true,
+      "actual": 0.1796875,
+      "expected": 0.1796875
+    },
+    {
+      "field": "sampled.seed_103.seed",
+      "equal": true,
+      "actual": 103,
+      "expected": 103
+    },
+    {
+      "field": "sampled.seed_103.planned_episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_103.status",
+      "equal": true,
+      "actual": "evaluated",
+      "expected": "evaluated"
+    },
+    {
+      "field": "sampled.seed_103.episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_103.success_rate",
+      "equal": true,
+      "actual": 0.82421875,
+      "expected": 0.82421875
+    },
+    {
+      "field": "sampled.seed_103.mean_capped_time",
+      "equal": true,
+      "actual": 3.4281250000000005,
+      "expected": 3.4281250000000005
+    },
+    {
+      "field": "sampled.seed_103.median_capped_time",
+      "equal": true,
+      "actual": 0.55,
+      "expected": 0.55
+    },
+    {
+      "field": "sampled.seed_103.mean_t_find_success_only",
+      "equal": true,
+      "actual": 0.9601895734597158,
+      "expected": 0.9601895734597158
+    },
+    {
+      "field": "sampled.seed_103.median_t_find_success_only",
+      "equal": true,
+      "actual": 0.4,
+      "expected": 0.4
+    },
+    {
+      "field": "sampled.seed_103.mean_path_length_until_stop",
+      "equal": true,
+      "actual": 0.5568609781405682,
+      "expected": 0.5568609781405682
+    },
+    {
+      "field": "sampled.seed_103.success_count",
+      "equal": true,
+      "actual": 211,
+      "expected": 211
+    },
+    {
+      "field": "sampled.seed_103.timeout_count",
+      "equal": true,
+      "actual": 45,
+      "expected": 45
+    },
+    {
+      "field": "sampled.seed_103.timeout_rate",
+      "equal": true,
+      "actual": 0.17578125,
+      "expected": 0.17578125
+    },
+    {
+      "field": "sampled.seed_104.seed",
+      "equal": true,
+      "actual": 104,
+      "expected": 104
+    },
+    {
+      "field": "sampled.seed_104.planned_episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_104.status",
+      "equal": true,
+      "actual": "evaluated",
+      "expected": "evaluated"
+    },
+    {
+      "field": "sampled.seed_104.episodes",
+      "equal": true,
+      "actual": 256,
+      "expected": 256
+    },
+    {
+      "field": "sampled.seed_104.success_rate",
+      "equal": true,
+      "actual": 0.79296875,
+      "expected": 0.79296875
+    },
+    {
+      "field": "sampled.seed_104.mean_capped_time",
+      "equal": true,
+      "actual": 3.751171875,
+      "expected": 3.751171875
+    },
+    {
+      "field": "sampled.seed_104.median_capped_time",
+      "equal": true,
+      "actual": 0.525,
+      "expected": 0.525
+    },
+    {
+      "field": "sampled.seed_104.mean_t_find_success_only",
+      "equal": true,
+      "actual": 0.8142857142857144,
+      "expected": 0.8142857142857144
+    },
+    {
+      "field": "sampled.seed_104.median_t_find_success_only",
+      "equal": true,
+      "actual": 0.4,
+      "expected": 0.4
+    },
+    {
+      "field": "sampled.seed_104.mean_path_length_until_stop",
+      "equal": true,
+      "actual": 0.559534397414061,
+      "expected": 0.559534397414061
+    },
+    {
+      "field": "sampled.seed_104.success_count",
+      "equal": true,
+      "actual": 203,
+      "expected": 203
+    },
+    {
+      "field": "sampled.seed_104.timeout_count",
+      "equal": true,
+      "actual": 53,
+      "expected": 53
+    },
+    {
+      "field": "sampled.seed_104.timeout_rate",
+      "equal": true,
+      "actual": 0.20703125,
+      "expected": 0.20703125
+    },
+    {
+      "field": "episodes_15s",
+      "equal": true,
+      "actual_rows": 1280,
+      "expected_rows": 1280,
+      "mismatch_count": 0
+    }
+  ]
+}
