@@ -1,0 +1,12 @@
+# Planner / evaluation dependencies (Python 3.9). Used by every milestone.
+# pip install -r requirements.txt
+# The PyTorch students (M7, M9, M12, M14) use a separate environment:
+# see requirements-ai.txt. Conda users: environment.yml / environment-ai.yml.
+jax==0.4.30
+jaxlib==0.4.30
+numpy==2.0.2
+scipy==1.13.1
+matplotlib==3.9.4
+pillow==11.3.0
+pyyaml==6.0.3     # upstream build_solver.py
+ipython==8.18.1   # upstream build_solver.py

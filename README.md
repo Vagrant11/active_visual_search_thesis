@@ -115,6 +115,10 @@ conda env create -f environment.yml      # "erg": JAX planner + evaluation (all 
 conda env create -f environment-ai.yml   # "ai":  PyTorch students (M7, M9, M12, M14)
 ```
 
+Without conda, install the same pinned versions into two virtual environments:
+`pip install -r requirements.txt` (Python 3.9) and
+`pip install -r requirements-ai.txt` (Python 3.10).
+
 The upstream planner lives in the
 [`external/time_optimal_ergodic_search`](https://github.com/ialab-yale/time_optimal_ergodic_search)
 submodule and is not modified.
