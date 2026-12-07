@@ -14,10 +14,13 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Amortising the planner (M6–M14).** ETO takes several seconds per solve.
-   Can a model learn φ → trajectory from ETO "teacher" solutions? The milestones
-   compare nearest-neighbour lookup, MSE regression and conditional diffusion
-   with each other, with ETO, and with classical search baselines.
+2. **Learning how to search (M6–M14).** Can a model learn the search behaviour
+   itself (where to look, in what order, and for how long, given a prior φ)
+   from ETO "teacher" solutions? The milestones compare nearest-neighbour
+   lookup, MSE regression and conditional diffusion with each other, with ETO,
+   and with classical search baselines. A central question is whether a learner
+   can capture the several distinct search strategies the teacher uses for the
+   same prior.
 
 ![ETO teacher vs. three students on a symmetric bimodal prior](milestone_14_imitation/bimodal_students/figures/S_02_row.png)
 
@@ -40,12 +43,11 @@ pilot test evaluation, test splits have not been opened.
   no retries and no cherry-picking, and failures stay in the denominators:
   600/600 valid without obstacles, 996/1000 in an obstacle scene, and 1794/1800
   on 1–3 component Gaussian-mixture priors.
-- **Learned generators (M7, M9, M12).** Diffusion samples a trajectory in about
-  5 ms, against about 8 s for an ETO solve. On M12, its ergodic metric is
-  statistically indistinguishable from nearest-neighbour lookup (the bootstrap
-  95% CI of the difference spans 0). However, raw diffusion samples violate the
-  acceleration bound in 100% of cases, whereas nearest-neighbour trajectories
-  are always physically feasible.
+- **Learned generators (M7, M9, M12).** On M12's rich priors, diffusion and
+  nearest-neighbour lookup show no detectable difference in ergodic metric (the
+  bootstrap 95% CI of the difference spans 0). However, raw diffusion samples
+  violate the acceleration bound in 100% of cases, whereas nearest-neighbour
+  trajectories are always physically feasible.
 - **Classical baselines (M11).** At a common time budget, ETO reaches
   P<sub>det</sub> = 0.79. The best classical policy, greedy-on-posterior, reaches
   0.75, and a fast lawnmower sweep reaches 0.56.
