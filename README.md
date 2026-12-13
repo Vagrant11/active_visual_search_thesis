@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M15).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M17).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -66,14 +66,27 @@ pilot test evaluation, test splits have not been opened.
   metric (0.052 → 0.114), so the control representation is what matters.
   Coverage still trails nearest-neighbour lookup: mean ergodic metric 0.057 vs
   0.053.
+- **Where the remaining error comes from (M15 analyses).** With 240 training
+  priors, three findings locate the error:
+  - About three quarters of the excess over 0.05 appears only on priors the
+    model has not seen.
+  - Validation priors farther from the training set score worse (Spearman
+    ρ ≈ 0.4).
+  - The error lies in path shape, not in how time is spent along the path:
+    loops around the peaks are tighter or missing.
+- **Data scaling (M16, M17).** 960 new teacher solves, all valid, double the
+  training set to 480 priors. With 8000 updates:
+  - Validation error improves from 60 to 240 priors (0.067 → 0.057), then
+    stays flat at 480.
+  - Nearest-neighbour lookup keeps improving (0.058 → 0.052).
+  - The model fits its own training priors less well as data grows
+    (0.051 → 0.053), so the limit shifts from generalisation towards the model
+    itself.
 
 ### Next steps
 
-- Close the coverage gap between executable diffusion samples and
-  nearest-neighbour lookup. The gap comes mainly from generalisation to unseen
-  priors: on training priors the same model reaches a mean ergodic metric of
-  0.052, and about three quarters of its excess over 0.05 on validation priors
-  appears only on priors it has not seen (M15 diagnosis).
+- Test whether the plateau at 480 priors comes from model capacity or
+  training length (wider network and more updates; M18).
 - Run the single, pre-registered evaluation on the held-out test splits.
 - Bring learned generators back to the first thread: test how they behave when
   the conditioning prior φ is itself wrong (M4 error families), and move from
@@ -97,7 +110,9 @@ pilot test evaluation, test splits have not been opened.
 | 12 | [`milestone_12_diffusion_rich`](milestone_12_diffusion_rich/README.md) | Students on rich priors, with bootstrap comparisons grouped by number of mixture components |
 | 13 | [`milestone_13_teacher_modes`](milestone_13_teacher_modes/README.md) | Which peak ETO visits first on bimodal priors, and how that depends on initialisation |
 | 14 | [`milestone_14_imitation`](milestone_14_imitation/README.md) | Imitation learning from multimodal ETO teachers: nearest neighbour vs. MSE regression vs. diffusion |
-| 15 | [`milestone_15_u_diffusion`](milestone_15_u_diffusion/README.md) | Diffusion over controls (u, tf) plus convex projection onto the planner's constraints, compared in a 2×2 design with M14 position outputs |
+| 15 | [`milestone_15_u_diffusion`](milestone_15_u_diffusion/README.md) | Diffusion over controls (u, tf) plus convex projection onto the planner's constraints, compared in a 2×2 design with M14 position outputs; follow-up analyses of where the error comes from |
+| 16 | [`milestone_16_scaling_data`](milestone_16_scaling_data/README.md) | 240 new training priors and 960 ETO teacher solves, after checking bitwise reproduction of M14 |
+| 17 | [`milestone_17_data_scaling`](milestone_17_data_scaling/README.md) | Data scaling: 60 to 480 training priors × 3 seeds against nearest-neighbour lookup and each model's own training priors |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
