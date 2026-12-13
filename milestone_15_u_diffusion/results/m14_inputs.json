@@ -1,0 +1,26 @@
+{
+  "train_val": {
+    "path": "milestone_14_imitation/bimodal_students/train_val.npz",
+    "sha256": "826e880da280171a8fbffab4a60966d95770a000497e6e6dedcf34a9c05b7af1"
+  },
+  "val_outputs": {
+    "path": "milestone_14_imitation/bimodal_students/val_outputs.npz",
+    "sha256": "7ee7b61073c408ccf9ed21e2be3a261c491f8d212c10c30a1507fef286d232a0"
+  },
+  "val_results": {
+    "path": "milestone_14_imitation/bimodal_students/val_results.json",
+    "sha256": "467d6956b294da4bf722e0d5f9bfc02b7124e8b6128df8515bb83057f63bf983"
+  },
+  "students": {
+    "path": "milestone_14_imitation/students.py",
+    "sha256": "3fb7c8dcc89b620c302780651a7f4759f92761222ba201f06b3c306a9cde25cb"
+  },
+  "common": {
+    "path": "milestone_14_imitation/common.py",
+    "sha256": "5c43c9432e61461737842f52c0f9a9358932cc6a9f15ffea476cdcef85551451"
+  },
+  "m13_functions": {
+    "path": "milestone_14_imitation/m13_functions.py",
+    "sha256": "bdbc372989d76004935e6a3fa417fd2271491c37a7f120c13facd60fd45dfb11"
+  }
+}

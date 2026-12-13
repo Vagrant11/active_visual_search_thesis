@@ -1,0 +1,67 @@
+{
+  "data": "milestone_14_imitation/bimodal_students/train_val.npz (M14 extracted train/val only; test rows never extracted)",
+  "train_rows": 960,
+  "train_phi": 240,
+  "val_rows": 160,
+  "val_phi": 40,
+  "val_groups": {
+    "general_1": 21,
+    "general_2": 9,
+    "symmetric": 10
+  },
+  "target": "ETO saved controls u_0..u_48 (2x49, row-major) + tf = 99 dims; u_49 does not enter the dynamics",
+  "conversion": "forward Euler of the planner, dt=tf/50; round trip < 1e-06 asserted (conversion.json)",
+  "condition": "phi_k 64 coefficients, train-only per-dimension z-score, std floor 1e-3 (as M14)",
+  "target_scaling": "global linear [-1,1]: u physical [-1,1] (identity), tf bimodal train [min,max]; sampler clips x0 estimate",
+  "diffusion": {
+    "recipe": "M14 students.py with output 101 -> 99 and no constant dims",
+    "seed": 20261009,
+    "steps": 100,
+    "width": 256,
+    "layers": 3,
+    "time_dim": 32,
+    "batch": 64,
+    "lr": 0.001,
+    "updates": 8000,
+    "samples": 16,
+    "diffusion_rng": 20261110,
+    "val_noise_seed": 20261026,
+    "samples_per_phi": 2,
+    "sample_seed": "20261009+10000+phi_index*16+sample_id (same rule as M14)",
+    "weights": "final update"
+  },
+  "updates": 200,
+  "threads": 4,
+  "projection": {
+    "problem": "min ||u-uhat||^2 s.t. |u|<=1, v_49=0, p_49=(0.9,0.9), 0<=p<=1, ||v_k||<=1 at fixed tf",
+    "solver": "cvxpy 1.7.5 + Clarabel 0.11.1",
+    "settings": {
+      "tol_gap_abs": 1e-10,
+      "tol_gap_rel": 1e-10,
+      "tol_feas": 1e-10,
+      "max_iter": 200
+    },
+    "accepted_status": [
+      "optimal",
+      "optimal_inaccurate"
+    ],
+    "acceptance": "status accepted AND independent Euler check passes",
+    "tf_increase": "only if infeasible at sampled tf: double c up to 8, then bisect to relative 1e-06; smallest feasible c",
+    "inputs": "M15 u samples; M14 diffusion position samples converted with M14 reconstruct convention"
+  },
+  "feasibility": {
+    "dynamic": "|u|<=1+1e-06, ||v||^2<=1+1e-06, p in [0,1] +/-1e-06, tf>=0.1, terminal position and velocity error < 1e-06; start/dynamics exact by integration",
+    "eto_valid": "dynamic AND E <= 0.05+1e-06",
+    "u_raw": "terminal error distribution only (no feasibility rate)"
+  },
+  "evaluation": {
+    "E": "milestone_3/planner.py get_ck + ErgodicMetric on 50 integrated nodes, dt=tf/50, stored phi_k",
+    "tf_ratio": "tf / mean tf of the phi's 4 ETO solutions",
+    "modes": "M13 classify (M14 copy), r = sigma = 0.13",
+    "delta": "projected minus the same sample unprojected: ||du||_F, max|du|, dE",
+    "averaging": "equal samples per phi"
+  },
+  "figures": "S_02 plus the lowest-id val phi of each group, fixed before results",
+  "smoke": true,
+  "test_used": false
+}

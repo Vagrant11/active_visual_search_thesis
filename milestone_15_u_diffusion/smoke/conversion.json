@@ -1,0 +1,15 @@
+{
+  "rows": 1120,
+  "roundtrip_max": 6.252443007781494e-11,
+  "roundtrip_median": 5.800915303666443e-15,
+  "differenced_vs_saved_u_max": 2.154131317766428e-09,
+  "teacher_dyn_feasible": 1120,
+  "teacher_max_abs_u": 1.0000000007875156,
+  "minimum_feasible_tf": {
+    "tf": 1.8762666855415868,
+    "infeasible_below": 1.8762657434094088,
+    "solves": 23,
+    "train_tf_min": 2.4757943812410392,
+    "bisection_can_trigger": false
+  }
+}

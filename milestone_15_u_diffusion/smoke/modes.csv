@@ -1,0 +1,19 @@
+group,method,n,1→2,2→1,只到 1,只到 2,都没到
+general_1,eto,4,4,0,0,0,0
+general_1,nn,1,1,0,0,0,0
+general_1,m14_pos,2,2,0,0,0,0
+general_1,m14_pos_proj,2,2,0,0,0,0
+general_1,u_raw,2,0,0,2,0,0
+general_1,u_proj,2,2,0,0,0,0
+general_2,eto,4,3,1,0,0,0
+general_2,nn,1,1,0,0,0,0
+general_2,m14_pos,2,2,0,0,0,0
+general_2,m14_pos_proj,2,2,0,0,0,0
+general_2,u_raw,2,0,0,2,0,0
+general_2,u_proj,2,2,0,0,0,0
+symmetric,eto,4,3,1,0,0,0
+symmetric,nn,1,1,0,0,0,0
+symmetric,m14_pos,2,1,1,0,0,0
+symmetric,m14_pos_proj,2,1,1,0,0,0
+symmetric,u_raw,2,2,0,0,0,0
+symmetric,u_proj,2,2,0,0,0,0

@@ -1,0 +1,10 @@
+PHASE prepare
+prepare: 960 train / 160 val rows; round trip max 6.25e-11; minimum feasible tf 1.876267 (train tf min 2.4758).
+PHASE train
+train: 6.8 s; 640 u samples.
+PHASE project
+project: 1280 projections, 0 failed, 0 needed tf increase.
+PHASE evaluate
+evaluate: 2760 rows, 0 evaluation errors; no planner solves.
+PHASE report
+report: 2760 rows; figures ['S_02', 'G_010', 'G_060', 'S_00']; integrity unchanged=True.
