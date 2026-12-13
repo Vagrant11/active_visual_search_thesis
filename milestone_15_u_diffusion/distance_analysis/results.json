@@ -1,0 +1,1526 @@
+{
+  "per_phi": [
+    {
+      "phi_id": "G_010",
+      "group": "general_1",
+      "d_z": 4.391826069974464,
+      "nearest_z": "G_048",
+      "d_lambda": 0.0726442158587897,
+      "nearest_lambda": "G_048",
+      "d_centers": 0.06252213992654931,
+      "nearest_centers": "G_048",
+      "E_u_proj": 0.05816943298240819,
+      "E_u_raw": 0.05271765718591925,
+      "E_nn": 0.048927686432469523,
+      "E_m14_pos": 0.04950805380940239,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2753847858638685,
+          0.20821678468223967
+        ],
+        [
+          0.7603571952757743,
+          0.4306059832349639
+        ]
+      ],
+      "peak_distance": 0.5335308740117222,
+      "boundary_distance": 0.20821678468223967,
+      "diagonal_sides": "same"
+    },
+    {
+      "phi_id": "G_030",
+      "group": "general_1",
+      "d_z": 1.1374572084587715,
+      "nearest_z": "G_272",
+      "d_lambda": 0.014710859182917105,
+      "nearest_lambda": "G_272",
+      "d_centers": 0.013682282439861602,
+      "nearest_centers": "G_272",
+      "E_u_proj": 0.05194475802506862,
+      "E_u_raw": 0.05209235236980814,
+      "E_nn": 0.04970979730211919,
+      "E_m14_pos": 0.052395297752815775,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2253966295057034,
+          0.7613407552283844
+        ],
+        [
+          0.7317828580442126,
+          0.5139992152918924
+        ]
+      ],
+      "peak_distance": 0.5635644149798765,
+      "boundary_distance": 0.2253966295057034,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_060",
+      "group": "general_2",
+      "d_z": 6.725237174916899,
+      "nearest_z": "G_272",
+      "d_lambda": 0.07500894842665008,
+      "nearest_lambda": "G_272",
+      "d_centers": 0.06646030813604868,
+      "nearest_centers": "G_272",
+      "E_u_proj": 0.05821244177665588,
+      "E_u_raw": 0.07420646106348608,
+      "E_nn": 0.05869763835488847,
+      "E_m14_pos": 0.05292256109794086,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.24057578619611777,
+          0.7846800987220267
+        ],
+        [
+          0.7895852252367989,
+          0.4749095552081902
+        ]
+      ],
+      "peak_distance": 0.6303722343065413,
+      "boundary_distance": 0.21041477476320114,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_077",
+      "group": "general_1",
+      "d_z": 5.4099923808220955,
+      "nearest_z": "G_247",
+      "d_lambda": 0.08380366555101304,
+      "nearest_lambda": "G_247",
+      "d_centers": 0.06790711438220226,
+      "nearest_centers": "G_247",
+      "E_u_proj": 0.06891920814291243,
+      "E_u_raw": 0.06926917140344553,
+      "E_nn": 0.050135608724217844,
+      "E_m14_pos": 0.05132596380049381,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.33667520709868154,
+          0.22161569237456788
+        ],
+        [
+          0.29429978320632066,
+          0.7556033713802949
+        ]
+      ],
+      "peak_distance": 0.5356664240737705,
+      "boundary_distance": 0.22161569237456788,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 17.5,
+      "boundary_distance_train_percentile": 65.0,
+      "d_z_val_percentile": 92.5,
+      "rank_E": 3
+    },
+    {
+      "phi_id": "G_083",
+      "group": "general_1",
+      "d_z": 3.810592747086178,
+      "nearest_z": "G_137",
+      "d_lambda": 0.06161145645620816,
+      "nearest_lambda": "G_145",
+      "d_centers": 0.05253463692813059,
+      "nearest_centers": "G_145",
+      "E_u_proj": 0.053441700332335924,
+      "E_u_raw": 0.05444166508543309,
+      "E_nn": 0.05098547765085732,
+      "E_m14_pos": 0.050186180688869465,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.5549421810112394,
+          0.21298398668387514
+        ],
+        [
+          0.3434348546061867,
+          0.7488614225474838
+        ]
+      ],
+      "peak_distance": 0.5761076074751743,
+      "boundary_distance": 0.21298398668387514,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_087",
+      "group": "general_1",
+      "d_z": 3.8429067879299663,
+      "nearest_z": "G_208",
+      "d_lambda": 0.048520293675195246,
+      "nearest_lambda": "G_074",
+      "d_centers": 0.045969073298465425,
+      "nearest_centers": "G_208",
+      "E_u_proj": 0.0540544798428324,
+      "E_u_raw": 0.05936967603078057,
+      "E_nn": 0.05324863792546819,
+      "E_m14_pos": 0.04873447170601855,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.22675633617580437,
+          0.5634963624118736
+        ],
+        [
+          0.7466444486885992,
+          0.29666288598673396
+        ]
+      ],
+      "peak_distance": 0.5843661127009694,
+      "boundary_distance": 0.22675633617580437,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_089",
+      "group": "general_1",
+      "d_z": 3.7076495164877374,
+      "nearest_z": "G_037",
+      "d_lambda": 0.05381927683154538,
+      "nearest_lambda": "G_037",
+      "d_centers": 0.04192966752225572,
+      "nearest_centers": "G_037",
+      "E_u_proj": 0.05852397532447013,
+      "E_u_raw": 0.11150259313421697,
+      "E_nn": 0.052936930030884344,
+      "E_m14_pos": 0.048616297083466674,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7922955786921859,
+          0.3312794362849229
+        ],
+        [
+          0.21910562167389516,
+          0.6287931812189239
+        ]
+      ],
+      "peak_distance": 0.645802721619601,
+      "boundary_distance": 0.20770442130781408,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_090",
+      "group": "general_1",
+      "d_z": 3.5385114897251313,
+      "nearest_z": "G_230",
+      "d_lambda": 0.05500725191122578,
+      "nearest_lambda": "G_230",
+      "d_centers": 0.04400649084261556,
+      "nearest_centers": "G_230",
+      "E_u_proj": 0.04712849901118262,
+      "E_u_raw": 0.04872895634684078,
+      "E_nn": 0.04947684611062547,
+      "E_m14_pos": 0.05352652038976215,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.3487036829416608,
+          0.23120519424479846
+        ],
+        [
+          0.727195869796016,
+          0.7300882363751379
+        ]
+      ],
+      "peak_distance": 0.626211326338812,
+      "boundary_distance": 0.23120519424479846,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_091",
+      "group": "general_1",
+      "d_z": 4.208039873252368,
+      "nearest_z": "G_214",
+      "d_lambda": 0.0715039916836526,
+      "nearest_lambda": "G_038",
+      "d_centers": 0.054031715165828414,
+      "nearest_centers": "G_038",
+      "E_u_proj": 0.04804281076953376,
+      "E_u_raw": 0.04608055605505253,
+      "E_nn": 0.05657159956436895,
+      "E_m14_pos": 0.05082326215176977,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.38350223856834315,
+          0.24004971296462055
+        ],
+        [
+          0.6582376709839924,
+          0.7751936492491781
+        ]
+      ],
+      "peak_distance": 0.6015468313994717,
+      "boundary_distance": 0.2248063507508219,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_094",
+      "group": "general_1",
+      "d_z": 2.2124105559656884,
+      "nearest_z": "G_104",
+      "d_lambda": 0.02905167388823164,
+      "nearest_lambda": "G_104",
+      "d_centers": 0.028014446941209033,
+      "nearest_centers": "G_104",
+      "E_u_proj": 0.05159687680297158,
+      "E_u_raw": 0.04915906432895306,
+      "E_nn": 0.05001236740615633,
+      "E_m14_pos": 0.05547366129925586,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7013907540230268,
+          0.6485191989736467
+        ],
+        [
+          0.3353583979016128,
+          0.2005221455234548
+        ]
+      ],
+      "peak_distance": 0.5785162449126625,
+      "boundary_distance": 0.2005221455234548,
+      "diagonal_sides": "same"
+    },
+    {
+      "phi_id": "G_112",
+      "group": "general_1",
+      "d_z": 2.9598768155277346,
+      "nearest_z": "G_274",
+      "d_lambda": 0.041654761045202306,
+      "nearest_lambda": "G_274",
+      "d_centers": 0.03343034412197388,
+      "nearest_centers": "G_274",
+      "E_u_proj": 0.05283158985973187,
+      "E_u_raw": 0.11711655217825712,
+      "E_nn": 0.054355606784731114,
+      "E_m14_pos": 0.050246623381510036,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2165204522133339,
+          0.6105207267958492
+        ],
+        [
+          0.7423056899815319,
+          0.6160490829482227
+        ]
+      ],
+      "peak_distance": 0.5258143008484155,
+      "boundary_distance": 0.2165204522133339,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_114",
+      "group": "general_1",
+      "d_z": 2.447657468517964,
+      "nearest_z": "G_026",
+      "d_lambda": 0.030976079458589836,
+      "nearest_lambda": "G_026",
+      "d_centers": 0.02659176187165829,
+      "nearest_centers": "G_026",
+      "E_u_proj": 0.04823231105224937,
+      "E_u_raw": 0.11005231436903874,
+      "E_nn": 0.05236417033202282,
+      "E_m14_pos": 0.04889163401004158,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7720591944897766,
+          0.6877029727389989
+        ],
+        [
+          0.2501585740810826,
+          0.5337864391316797
+        ]
+      ],
+      "peak_distance": 0.5441236595670811,
+      "boundary_distance": 0.22794080551022344,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_146",
+      "group": "general_1",
+      "d_z": 2.878812077882185,
+      "nearest_z": "G_290",
+      "d_lambda": 0.042884560461584204,
+      "nearest_lambda": "G_290",
+      "d_centers": 0.033249185759211916,
+      "nearest_centers": "G_290",
+      "E_u_proj": 0.05157004241480688,
+      "E_u_raw": 0.0628132174374558,
+      "E_nn": 0.047850273646823475,
+      "E_m14_pos": 0.05602338431306391,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7726933178344908,
+          0.7814176832002265
+        ],
+        [
+          0.45634232380601936,
+          0.31403225888737546
+        ]
+      ],
+      "peak_distance": 0.5643820392986526,
+      "boundary_distance": 0.21858231679977347,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_160",
+      "group": "general_2",
+      "d_z": 4.7544970581630235,
+      "nearest_z": "G_024",
+      "d_lambda": 0.07523613550466449,
+      "nearest_lambda": "G_131",
+      "d_centers": 0.06633975886971481,
+      "nearest_centers": "G_131",
+      "E_u_proj": 0.0943073377153799,
+      "E_u_raw": 0.10948309681687601,
+      "E_nn": 0.0588407909264668,
+      "E_m14_pos": 0.05666571900572104,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.24195670152585397,
+          0.7499831854573895
+        ],
+        [
+          0.7241336637784791,
+          0.2012128518403696
+        ]
+      ],
+      "peak_distance": 0.7305090704332868,
+      "boundary_distance": 0.2012128518403696,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 98.33333333333333,
+      "boundary_distance_train_percentile": 6.25,
+      "d_z_val_percentile": 90.0,
+      "rank_E": 1
+    },
+    {
+      "phi_id": "G_164",
+      "group": "general_2",
+      "d_z": 4.051533656448397,
+      "nearest_z": "G_132",
+      "d_lambda": 0.07039373992716026,
+      "nearest_lambda": "G_250",
+      "d_centers": 0.06011245378372257,
+      "nearest_centers": "G_250",
+      "E_u_proj": 0.053973295922661146,
+      "E_u_raw": 0.08857347371762098,
+      "E_nn": 0.05545078315172843,
+      "E_m14_pos": 0.05085203546618913,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.6382277225835598,
+          0.2935096609733665
+        ],
+        [
+          0.2784139669551906,
+          0.6708799350973009
+        ]
+      ],
+      "peak_distance": 0.5214156331869665,
+      "boundary_distance": 0.2784139669551906,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_165",
+      "group": "general_2",
+      "d_z": 1.1440600649310184,
+      "nearest_z": "G_055",
+      "d_lambda": 0.018216114597364524,
+      "nearest_lambda": "G_055",
+      "d_centers": 0.014816811401068386,
+      "nearest_centers": "G_055",
+      "E_u_proj": 0.0579725958583787,
+      "E_u_raw": 0.06829597118779536,
+      "E_nn": 0.049470523642655015,
+      "E_m14_pos": 0.04999597054432317,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7486623748238359,
+          0.20361168592167028
+        ],
+        [
+          0.3897752560842681,
+          0.6337644592339304
+        ]
+      ],
+      "peak_distance": 0.560206544397169,
+      "boundary_distance": 0.20361168592167028,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_172",
+      "group": "general_1",
+      "d_z": 3.8523356081021767,
+      "nearest_z": "G_066",
+      "d_lambda": 0.046866293358448274,
+      "nearest_lambda": "G_066",
+      "d_centers": 0.03878393201030407,
+      "nearest_centers": "G_066",
+      "E_u_proj": 0.06614889253425009,
+      "E_u_raw": 0.1102703546672166,
+      "E_nn": 0.053674397071314946,
+      "E_m14_pos": 0.05698690364588275,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7731857265573026,
+          0.7734141016469788
+        ],
+        [
+          0.5844260686264438,
+          0.2519577003032162
+        ]
+      ],
+      "peak_distance": 0.5545691904213234,
+      "boundary_distance": 0.22658589835302123,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 36.25,
+      "boundary_distance_train_percentile": 73.75,
+      "d_z_val_percentile": 72.5,
+      "rank_E": 4
+    },
+    {
+      "phi_id": "G_174",
+      "group": "general_1",
+      "d_z": 6.369522923548992,
+      "nearest_z": "G_193",
+      "d_lambda": 0.10263836363051655,
+      "nearest_lambda": "G_175",
+      "d_centers": 0.07999725858308701,
+      "nearest_centers": "G_175",
+      "E_u_proj": 0.08306976037874568,
+      "E_u_raw": 0.08985923610629032,
+      "E_nn": 0.06676608353699237,
+      "E_m14_pos": 0.06004112103026609,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7839445410508407,
+          0.6586746574162474
+        ],
+        [
+          0.45266555633947525,
+          0.21199467004479364
+        ]
+      ],
+      "peak_distance": 0.5561193908052076,
+      "boundary_distance": 0.21199467004479364,
+      "diagonal_sides": "same",
+      "peak_distance_train_percentile": 38.333333333333336,
+      "boundary_distance_train_percentile": 42.916666666666664,
+      "d_z_val_percentile": 95.0,
+      "rank_E": 2
+    },
+    {
+      "phi_id": "G_176",
+      "group": "general_1",
+      "d_z": 3.6271610260086407,
+      "nearest_z": "G_041",
+      "d_lambda": 0.05863361705779386,
+      "nearest_lambda": "G_041",
+      "d_centers": 0.05145835649302072,
+      "nearest_centers": "G_041",
+      "E_u_proj": 0.05696397262924203,
+      "E_u_raw": 0.06706867587142615,
+      "E_nn": 0.05592777934745145,
+      "E_m14_pos": 0.04976156683748435,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.30055784458524193,
+          0.4510742358302011
+        ],
+        [
+          0.7422759803422398,
+          0.7748030621483016
+        ]
+      ],
+      "peak_distance": 0.5476451994183209,
+      "boundary_distance": 0.22519693785169836,
+      "diagonal_sides": "same"
+    },
+    {
+      "phi_id": "G_180",
+      "group": "general_2",
+      "d_z": 2.4299981499473775,
+      "nearest_z": "G_009",
+      "d_lambda": 0.037974045918540325,
+      "nearest_lambda": "G_009",
+      "d_centers": 0.033441336765341646,
+      "nearest_centers": "G_009",
+      "E_u_proj": 0.05268716281448334,
+      "E_u_raw": 0.05936415240731488,
+      "E_nn": 0.0516150706158505,
+      "E_m14_pos": 0.050633084460522323,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2282133498006729,
+          0.7084761141083925
+        ],
+        [
+          0.611703286644268,
+          0.35332657870578216
+        ]
+      ],
+      "peak_distance": 0.5226812835342343,
+      "boundary_distance": 0.2282133498006729,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_191",
+      "group": "general_1",
+      "d_z": 3.2331906708667058,
+      "nearest_z": "G_019",
+      "d_lambda": 0.053680024046701545,
+      "nearest_lambda": "G_019",
+      "d_centers": 0.04442425070070916,
+      "nearest_centers": "G_019",
+      "E_u_proj": 0.056165599747773715,
+      "E_u_raw": 0.05939905544209679,
+      "E_nn": 0.05620222502285159,
+      "E_m14_pos": 0.05150796265490804,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7010262335365307,
+          0.2420306970708762
+        ],
+        [
+          0.6593980774864877,
+          0.7678709572767841
+        ]
+      ],
+      "peak_distance": 0.52748543357096,
+      "boundary_distance": 0.23212904272321588,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_196",
+      "group": "general_2",
+      "d_z": 3.1620984680766413,
+      "nearest_z": "G_280",
+      "d_lambda": 0.044924715037557274,
+      "nearest_lambda": "G_280",
+      "d_centers": 0.042180704766818816,
+      "nearest_centers": "G_280",
+      "E_u_proj": 0.06134840270684525,
+      "E_u_raw": 0.06384492681464032,
+      "E_nn": 0.05329578206345358,
+      "E_m14_pos": 0.05099720832610987,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7766908359001947,
+          0.23718196354499632
+        ],
+        [
+          0.44623231776076133,
+          0.70941637679122
+        ]
+      ],
+      "peak_distance": 0.5763750283148251,
+      "boundary_distance": 0.22330916409980528,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_199",
+      "group": "general_1",
+      "d_z": 3.2349750203954954,
+      "nearest_z": "G_012",
+      "d_lambda": 0.049732046079226794,
+      "nearest_lambda": "G_012",
+      "d_centers": 0.041746922458231674,
+      "nearest_centers": "G_012",
+      "E_u_proj": 0.052200795973438636,
+      "E_u_raw": 0.07942526481541945,
+      "E_nn": 0.056448081588581646,
+      "E_m14_pos": 0.04978599750078927,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.21432530382881484,
+          0.6169554613279236
+        ],
+        [
+          0.776780484834893,
+          0.6586323767093796
+        ]
+      ],
+      "peak_distance": 0.563997159493107,
+      "boundary_distance": 0.21432530382881484,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_206",
+      "group": "general_1",
+      "d_z": 0.3397987412197953,
+      "nearest_z": "G_122",
+      "d_lambda": 0.006547821472090148,
+      "nearest_lambda": "G_122",
+      "d_centers": 0.004845987396517674,
+      "nearest_centers": "G_122",
+      "E_u_proj": 0.04923275757572991,
+      "E_u_raw": 0.05317332104943494,
+      "E_nn": 0.05003953455794763,
+      "E_m14_pos": 0.051283909041827266,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.6552417881115515,
+          0.2399475743165535
+        ],
+        [
+          0.704189248449387,
+          0.7807693875745051
+        ]
+      ],
+      "peak_distance": 0.5430323080343772,
+      "boundary_distance": 0.2192306124254949,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_219",
+      "group": "general_1",
+      "d_z": 3.060929843337244,
+      "nearest_z": "G_141",
+      "d_lambda": 0.059101282189761246,
+      "nearest_lambda": "G_141",
+      "d_centers": 0.04198688903810155,
+      "nearest_centers": "G_141",
+      "E_u_proj": 0.05457049420689951,
+      "E_u_raw": 0.07061686529860187,
+      "E_nn": 0.051647884985733736,
+      "E_m14_pos": 0.05225667217587308,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.5412839331922451,
+          0.7683648024638043
+        ],
+        [
+          0.4747282398573084,
+          0.22711527600478368
+        ]
+      ],
+      "peak_distance": 0.5453262419941005,
+      "boundary_distance": 0.22711527600478368,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_220",
+      "group": "general_1",
+      "d_z": 6.8689316787996,
+      "nearest_z": "G_270",
+      "d_lambda": 0.08142584016451077,
+      "nearest_lambda": "G_133",
+      "d_centers": 0.07906629509844977,
+      "nearest_centers": "G_135",
+      "E_u_proj": 0.05159982079230421,
+      "E_u_raw": 0.05916895736200787,
+      "E_nn": 0.05073433668943539,
+      "E_m14_pos": 0.05345544496501768,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.6013860332561416,
+          0.7262567484276189
+        ],
+        [
+          0.5471714477756898,
+          0.20356270190229672
+        ]
+      ],
+      "peak_distance": 0.525498132776733,
+      "boundary_distance": 0.20356270190229672,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_235",
+      "group": "general_1",
+      "d_z": 4.348430860667283,
+      "nearest_z": "G_179",
+      "d_lambda": 0.05728035702027985,
+      "nearest_lambda": "G_179",
+      "d_centers": 0.05282034396562426,
+      "nearest_centers": "G_179",
+      "E_u_proj": 0.05870863451595641,
+      "E_u_raw": 0.06653820270137423,
+      "E_nn": 0.054889610794034385,
+      "E_m14_pos": 0.05091731945124141,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.48438869499370946,
+          0.7080865660365386
+        ],
+        [
+          0.7691577479847417,
+          0.22479995194057484
+        ]
+      ],
+      "peak_distance": 0.5609450640711178,
+      "boundary_distance": 0.22479995194057484,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_241",
+      "group": "general_2",
+      "d_z": 4.564476578962961,
+      "nearest_z": "G_169",
+      "d_lambda": 0.059925429532112565,
+      "nearest_lambda": "G_169",
+      "d_centers": 0.050328836601074387,
+      "nearest_centers": "G_169",
+      "E_u_proj": 0.05050415476970281,
+      "E_u_raw": 0.09965278593888414,
+      "E_nn": 0.05422142587786953,
+      "E_m14_pos": 0.05321138475324917,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.6209118238113891,
+          0.21848669290950726
+        ],
+        [
+          0.2155797239763734,
+          0.6806853485682959
+        ]
+      ],
+      "peak_distance": 0.6147533720521219,
+      "boundary_distance": 0.2155797239763734,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_242",
+      "group": "general_2",
+      "d_z": 3.222536491016576,
+      "nearest_z": "G_055",
+      "d_lambda": 0.05197809205539509,
+      "nearest_lambda": "G_136",
+      "d_centers": 0.04389259362387204,
+      "nearest_centers": "G_055",
+      "E_u_proj": 0.06057144732908346,
+      "E_u_raw": 0.06675760154552182,
+      "E_nn": 0.05132715650385744,
+      "E_m14_pos": 0.05314455344020662,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.3450394169169248,
+          0.663794256362891
+        ],
+        [
+          0.7348771373970896,
+          0.2081861023200691
+        ]
+      ],
+      "peak_distance": 0.5996267491860906,
+      "boundary_distance": 0.2081861023200691,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "G_299",
+      "group": "general_2",
+      "d_z": 2.339412308736547,
+      "nearest_z": "G_286",
+      "d_lambda": 0.03274563933638054,
+      "nearest_lambda": "G_286",
+      "d_centers": 0.02690104016081533,
+      "nearest_centers": "G_286",
+      "E_u_proj": 0.0568248204073475,
+      "E_u_raw": 0.06677265994589207,
+      "E_nn": 0.051777395217105865,
+      "E_m14_pos": 0.05326254217743816,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.22283728234726977,
+          0.6864350797039489
+        ],
+        [
+          0.6026177754160202,
+          0.2768869376518687
+        ]
+      ],
+      "peak_distance": 0.5585363941354708,
+      "boundary_distance": 0.22283728234726977,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_00",
+      "group": "symmetric",
+      "d_z": 2.701519523767168,
+      "nearest_z": "G_144",
+      "d_lambda": 0.044936271521340415,
+      "nearest_lambda": "G_144",
+      "d_centers": 0.03743327710658483,
+      "nearest_centers": "G_144",
+      "E_u_proj": 0.056514945275565234,
+      "E_u_raw": 0.09158384006834051,
+      "E_nn": 0.050083816970123894,
+      "E_m14_pos": 0.05058029996227676,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2871273793382247,
+          0.7134350943009901
+        ],
+        [
+          0.7134350943009901,
+          0.2871273793382247
+        ]
+      ],
+      "peak_distance": 0.6028901522446264,
+      "boundary_distance": 0.28656490569900994,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_01",
+      "group": "symmetric",
+      "d_z": 3.8813917360096863,
+      "nearest_z": "G_080",
+      "d_lambda": 0.03958476084305722,
+      "nearest_lambda": "G_080",
+      "d_centers": 0.03483022378020892,
+      "nearest_centers": "G_080",
+      "E_u_proj": 0.06246634832603785,
+      "E_u_raw": 0.08165141388846833,
+      "E_nn": 0.05333865200497822,
+      "E_m14_pos": 0.0540263438529375,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2186781462923808,
+          0.7858068456783563
+        ],
+        [
+          0.7858068456783563,
+          0.2186781462923808
+        ]
+      ],
+      "peak_distance": 0.8020410982826606,
+      "boundary_distance": 0.21419315432164365,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 99.58333333333333,
+      "boundary_distance_train_percentile": 50.0,
+      "d_z_val_percentile": 75.0,
+      "rank_E": 5
+    },
+    {
+      "phi_id": "S_02",
+      "group": "symmetric",
+      "d_z": 1.8840208064485275,
+      "nearest_z": "G_050",
+      "d_lambda": 0.03823203437995982,
+      "nearest_lambda": "G_050",
+      "d_centers": 0.029057744555101142,
+      "nearest_centers": "G_050",
+      "E_u_proj": 0.05310025140302721,
+      "E_u_raw": 0.0554581337153735,
+      "E_nn": 0.0533510409000516,
+      "E_m14_pos": 0.05004953430120368,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2537583602392893,
+          0.6435014692878812
+        ],
+        [
+          0.6435014692878812,
+          0.2537583602392893
+        ]
+      ],
+      "peak_distance": 0.5511799906579748,
+      "boundary_distance": 0.2537583602392893,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_03",
+      "group": "symmetric",
+      "d_z": 2.290760045021349,
+      "nearest_z": "G_256",
+      "d_lambda": 0.032329597067153784,
+      "nearest_lambda": "G_256",
+      "d_centers": 0.02537620000064924,
+      "nearest_centers": "G_256",
+      "E_u_proj": 0.05404889341023159,
+      "E_u_raw": 0.06967477081372986,
+      "E_nn": 0.052847966358454235,
+      "E_m14_pos": 0.052932444037582745,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.26859138096664875,
+          0.7964747020511885
+        ],
+        [
+          0.7964747020511885,
+          0.26859138096664875
+        ]
+      ],
+      "peak_distance": 0.7465397520283072,
+      "boundary_distance": 0.20352529794881147,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_04",
+      "group": "symmetric",
+      "d_z": 2.4828700569235225,
+      "nearest_z": "G_131",
+      "d_lambda": 0.03563760643917588,
+      "nearest_lambda": "G_131",
+      "d_centers": 0.031711874709499065,
+      "nearest_centers": "G_131",
+      "E_u_proj": 0.053804651588146346,
+      "E_u_raw": 0.07673242072089728,
+      "E_nn": 0.050652603459827215,
+      "E_m14_pos": 0.05285315446629515,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.25376001241478086,
+          0.7168320161244414
+        ],
+        [
+          0.7168320161244414,
+          0.25376001241478086
+        ]
+      ],
+      "peak_distance": 0.6548827080014861,
+      "boundary_distance": 0.25376001241478086,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_05",
+      "group": "symmetric",
+      "d_z": 1.6114693586579005,
+      "nearest_z": "G_256",
+      "d_lambda": 0.020470609551917738,
+      "nearest_lambda": "G_256",
+      "d_centers": 0.017946481155200263,
+      "nearest_centers": "G_256",
+      "E_u_proj": 0.05194004662021879,
+      "E_u_raw": 0.07245715534730837,
+      "E_nn": 0.051063376960047806,
+      "E_m14_pos": 0.05298353798234588,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.28104948994827694,
+          0.7975007007516617
+        ],
+        [
+          0.7975007007516617,
+          0.28104948994827694
+        ]
+      ],
+      "peak_distance": 0.730372306622153,
+      "boundary_distance": 0.20249929924833832,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_06",
+      "group": "symmetric",
+      "d_z": 2.8397387524354847,
+      "nearest_z": "G_050",
+      "d_lambda": 0.05355388224599149,
+      "nearest_lambda": "G_095",
+      "d_centers": 0.04330809723906194,
+      "nearest_centers": "G_050",
+      "E_u_proj": 0.05207215995272335,
+      "E_u_raw": 0.06369518404358879,
+      "E_nn": 0.05215093260373931,
+      "E_m14_pos": 0.05091749710059443,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.24736809823908817,
+          0.654739916846799
+        ],
+        [
+          0.654739916846799,
+          0.24736809823908817
+        ]
+      ],
+      "peak_distance": 0.5761107508036171,
+      "boundary_distance": 0.24736809823908817,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_07",
+      "group": "symmetric",
+      "d_z": 2.5512886306444016,
+      "nearest_z": "G_144",
+      "d_lambda": 0.04962783637611016,
+      "nearest_lambda": "G_144",
+      "d_centers": 0.0398853855253363,
+      "nearest_centers": "G_144",
+      "E_u_proj": 0.054173421643629774,
+      "E_u_raw": 0.09154457431916266,
+      "E_nn": 0.049461018428782345,
+      "E_m14_pos": 0.05082129019038635,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.3110411938003543,
+          0.7260635478779719
+        ],
+        [
+          0.7260635478779719,
+          0.3110411938003543
+        ]
+      ],
+      "peak_distance": 0.5869302418245756,
+      "boundary_distance": 0.2739364521220281,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_08",
+      "group": "symmetric",
+      "d_z": 3.5465341845201053,
+      "nearest_z": "G_232",
+      "d_lambda": 0.06883618518370808,
+      "nearest_lambda": "G_232",
+      "d_centers": 0.06558807620895477,
+      "nearest_centers": "G_232",
+      "E_u_proj": 0.05453324099839234,
+      "E_u_raw": 0.09113770599976598,
+      "E_nn": 0.055290441477923405,
+      "E_m14_pos": 0.050315931384895,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.28799138234054467,
+          0.6619391758851618
+        ],
+        [
+          0.6619391758851618,
+          0.28799138234054467
+        ]
+      ],
+      "peak_distance": 0.5288420412502917,
+      "boundary_distance": 0.28799138234054467,
+      "diagonal_sides": "opposite"
+    },
+    {
+      "phi_id": "S_09",
+      "group": "symmetric",
+      "d_z": 3.619769856854864,
+      "nearest_z": "G_144",
+      "d_lambda": 0.05876246047788747,
+      "nearest_lambda": "G_079",
+      "d_centers": 0.054223700824553654,
+      "nearest_centers": "G_079",
+      "E_u_proj": 0.054124291166653245,
+      "E_u_raw": 0.08138248920158464,
+      "E_nn": 0.05374502734982631,
+      "E_m14_pos": 0.050967931512960724,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.32583577901990757,
+          0.7193596061269044
+        ],
+        [
+          0.7193596061269044,
+          0.32583577901990757
+        ]
+      ],
+      "peak_distance": 0.5565267334116799,
+      "boundary_distance": 0.2806403938730956,
+      "diagonal_sides": "opposite"
+    }
+  ],
+  "correlations": [
+    {
+      "group": "general",
+      "distance": "z",
+      "method": "u_proj",
+      "primary": true,
+      "n": 30,
+      "rho": 0.3810901001112347,
+      "p_permutation": 0.03995960040399596,
+      "p_asymptotic": 0.037731055942365255
+    },
+    {
+      "group": "general",
+      "distance": "z",
+      "method": "nn",
+      "primary": false,
+      "n": 30,
+      "rho": 0.4705228031145718,
+      "p_permutation": 0.009219907800921991,
+      "p_asymptotic": 0.008689583305966498
+    },
+    {
+      "group": "general",
+      "distance": "lambda",
+      "method": "u_proj",
+      "primary": false,
+      "n": 30,
+      "rho": 0.3543937708565072,
+      "p_permutation": 0.05563944360556394,
+      "p_asymptotic": 0.05466820926126201
+    },
+    {
+      "group": "general",
+      "distance": "lambda",
+      "method": "nn",
+      "primary": false,
+      "n": 30,
+      "rho": 0.40956618464961064,
+      "p_permutation": 0.025459745402545975,
+      "p_asymptotic": 0.024602214878570946
+    },
+    {
+      "group": "general",
+      "distance": "centers",
+      "method": "u_proj",
+      "primary": false,
+      "n": 30,
+      "rho": 0.3899888765294772,
+      "p_permutation": 0.03445965540344596,
+      "p_asymptotic": 0.03313294270108102
+    },
+    {
+      "group": "general",
+      "distance": "centers",
+      "method": "nn",
+      "primary": false,
+      "n": 30,
+      "rho": 0.4398220244716351,
+      "p_permutation": 0.015769842301576985,
+      "p_asymptotic": 0.015013499912201368
+    },
+    {
+      "group": "symmetric",
+      "distance": "z",
+      "method": "u_proj",
+      "primary": true,
+      "n": 10,
+      "rho": 0.6848484848484848,
+      "p_permutation": 0.03483965160348396,
+      "p_asymptotic": 0.02888279750673276
+    },
+    {
+      "group": "symmetric",
+      "distance": "z",
+      "method": "nn",
+      "primary": false,
+      "n": 10,
+      "rho": 0.3696969696969697,
+      "p_permutation": 0.2943170568294317,
+      "p_asymptotic": 0.2930500752928223
+    },
+    {
+      "group": "symmetric",
+      "distance": "lambda",
+      "method": "u_proj",
+      "primary": false,
+      "n": 10,
+      "rho": 0.43030303030303024,
+      "p_permutation": 0.2194378056219438,
+      "p_asymptotic": 0.21449233253280775
+    },
+    {
+      "group": "symmetric",
+      "distance": "lambda",
+      "method": "nn",
+      "primary": false,
+      "n": 10,
+      "rho": 0.35757575757575755,
+      "p_permutation": 0.3124968750312497,
+      "p_asymptotic": 0.3103760917056799
+    },
+    {
+      "group": "symmetric",
+      "distance": "centers",
+      "method": "u_proj",
+      "primary": false,
+      "n": 10,
+      "rho": 0.4424242424242424,
+      "p_permutation": 0.2038879611203888,
+      "p_asymptotic": 0.20042268671194224
+    },
+    {
+      "group": "symmetric",
+      "distance": "centers",
+      "method": "nn",
+      "primary": false,
+      "n": 10,
+      "rho": 0.29696969696969694,
+      "p_permutation": 0.4050659493405066,
+      "p_asymptotic": 0.4047016712701569
+    },
+    {
+      "group": "all",
+      "distance": "z",
+      "method": "u_proj",
+      "primary": true,
+      "n": 40,
+      "rho": 0.401125703564728,
+      "p_permutation": 0.010799892001079989,
+      "p_asymptotic": 0.010310774002746704
+    },
+    {
+      "group": "all",
+      "distance": "z",
+      "method": "nn",
+      "primary": false,
+      "n": 40,
+      "rho": 0.49136960600375235,
+      "p_permutation": 0.0014699853001469984,
+      "p_asymptotic": 0.0012830159644604
+    },
+    {
+      "group": "all",
+      "distance": "lambda",
+      "method": "u_proj",
+      "primary": false,
+      "n": 40,
+      "rho": 0.32476547842401504,
+      "p_permutation": 0.040449595504044956,
+      "p_asymptotic": 0.04088850304786473
+    },
+    {
+      "group": "all",
+      "distance": "lambda",
+      "method": "nn",
+      "primary": false,
+      "n": 40,
+      "rho": 0.4296435272045029,
+      "p_permutation": 0.006159938400615994,
+      "p_asymptotic": 0.005661564303169123
+    },
+    {
+      "group": "all",
+      "distance": "centers",
+      "method": "u_proj",
+      "primary": false,
+      "n": 40,
+      "rho": 0.36097560975609755,
+      "p_permutation": 0.022629773702262976,
+      "p_asymptotic": 0.022115392045049462
+    },
+    {
+      "group": "all",
+      "distance": "centers",
+      "method": "nn",
+      "primary": false,
+      "n": 40,
+      "rho": 0.4619136960600376,
+      "p_permutation": 0.002909970900290997,
+      "p_asymptotic": 0.002695631642820983
+    }
+  ],
+  "worst": [
+    {
+      "phi_id": "G_160",
+      "group": "general_2",
+      "d_z": 4.7544970581630235,
+      "nearest_z": "G_024",
+      "d_lambda": 0.07523613550466449,
+      "nearest_lambda": "G_131",
+      "d_centers": 0.06633975886971481,
+      "nearest_centers": "G_131",
+      "E_u_proj": 0.0943073377153799,
+      "E_u_raw": 0.10948309681687601,
+      "E_nn": 0.0588407909264668,
+      "E_m14_pos": 0.05666571900572104,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.24195670152585397,
+          0.7499831854573895
+        ],
+        [
+          0.7241336637784791,
+          0.2012128518403696
+        ]
+      ],
+      "peak_distance": 0.7305090704332868,
+      "boundary_distance": 0.2012128518403696,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 98.33333333333333,
+      "boundary_distance_train_percentile": 6.25,
+      "d_z_val_percentile": 90.0,
+      "rank_E": 1
+    },
+    {
+      "phi_id": "G_174",
+      "group": "general_1",
+      "d_z": 6.369522923548992,
+      "nearest_z": "G_193",
+      "d_lambda": 0.10263836363051655,
+      "nearest_lambda": "G_175",
+      "d_centers": 0.07999725858308701,
+      "nearest_centers": "G_175",
+      "E_u_proj": 0.08306976037874568,
+      "E_u_raw": 0.08985923610629032,
+      "E_nn": 0.06676608353699237,
+      "E_m14_pos": 0.06004112103026609,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7839445410508407,
+          0.6586746574162474
+        ],
+        [
+          0.45266555633947525,
+          0.21199467004479364
+        ]
+      ],
+      "peak_distance": 0.5561193908052076,
+      "boundary_distance": 0.21199467004479364,
+      "diagonal_sides": "same",
+      "peak_distance_train_percentile": 38.333333333333336,
+      "boundary_distance_train_percentile": 42.916666666666664,
+      "d_z_val_percentile": 95.0,
+      "rank_E": 2
+    },
+    {
+      "phi_id": "G_077",
+      "group": "general_1",
+      "d_z": 5.4099923808220955,
+      "nearest_z": "G_247",
+      "d_lambda": 0.08380366555101304,
+      "nearest_lambda": "G_247",
+      "d_centers": 0.06790711438220226,
+      "nearest_centers": "G_247",
+      "E_u_proj": 0.06891920814291243,
+      "E_u_raw": 0.06926917140344553,
+      "E_nn": 0.050135608724217844,
+      "E_m14_pos": 0.05132596380049381,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.33667520709868154,
+          0.22161569237456788
+        ],
+        [
+          0.29429978320632066,
+          0.7556033713802949
+        ]
+      ],
+      "peak_distance": 0.5356664240737705,
+      "boundary_distance": 0.22161569237456788,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 17.5,
+      "boundary_distance_train_percentile": 65.0,
+      "d_z_val_percentile": 92.5,
+      "rank_E": 3
+    },
+    {
+      "phi_id": "G_172",
+      "group": "general_1",
+      "d_z": 3.8523356081021767,
+      "nearest_z": "G_066",
+      "d_lambda": 0.046866293358448274,
+      "nearest_lambda": "G_066",
+      "d_centers": 0.03878393201030407,
+      "nearest_centers": "G_066",
+      "E_u_proj": 0.06614889253425009,
+      "E_u_raw": 0.1102703546672166,
+      "E_nn": 0.053674397071314946,
+      "E_m14_pos": 0.05698690364588275,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.7731857265573026,
+          0.7734141016469788
+        ],
+        [
+          0.5844260686264438,
+          0.2519577003032162
+        ]
+      ],
+      "peak_distance": 0.5545691904213234,
+      "boundary_distance": 0.22658589835302123,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 36.25,
+      "boundary_distance_train_percentile": 73.75,
+      "d_z_val_percentile": 72.5,
+      "rank_E": 4
+    },
+    {
+      "phi_id": "S_01",
+      "group": "symmetric",
+      "d_z": 3.8813917360096863,
+      "nearest_z": "G_080",
+      "d_lambda": 0.03958476084305722,
+      "nearest_lambda": "G_080",
+      "d_centers": 0.03483022378020892,
+      "nearest_centers": "G_080",
+      "E_u_proj": 0.06246634832603785,
+      "E_u_raw": 0.08165141388846833,
+      "E_nn": 0.05333865200497822,
+      "E_m14_pos": 0.0540263438529375,
+      "n_u_proj": 16,
+      "centers": [
+        [
+          0.2186781462923808,
+          0.7858068456783563
+        ],
+        [
+          0.7858068456783563,
+          0.2186781462923808
+        ]
+      ],
+      "peak_distance": 0.8020410982826606,
+      "boundary_distance": 0.21419315432164365,
+      "diagonal_sides": "opposite",
+      "peak_distance_train_percentile": 99.58333333333333,
+      "boundary_distance_train_percentile": 50.0,
+      "d_z_val_percentile": 75.0,
+      "rank_E": 5
+    }
+  ],
+  "train_geometry": {
+    "peak_distance": [
+      0.5209768188253829,
+      0.530693996064352,
+      0.5688462422528449,
+      0.6523781166189783,
+      0.8087926682725193
+    ],
+    "boundary_distance": [
+      0.2000371261318804,
+      0.20223710073742962,
+      0.21432063309605343,
+      0.24286274214354373,
+      0.2772277540552545
+    ],
+    "diagonal_sides": {
+      "same": 41,
+      "opposite": 199,
+      "on diagonal": 0
+    }
+  },
+  "d_z_by_group": {
+    "general_1": [
+      0.3397987412197953,
+      3.6271610260086407,
+      6.8689316787996
+    ],
+    "general_2": [
+      1.1440600649310184,
+      3.222536491016576,
+      6.725237174916899
+    ],
+    "symmetric": [
+      1.6114693586579005,
+      2.626404077205785,
+      3.8813917360096863
+    ]
+  }
+}
