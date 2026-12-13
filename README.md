@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M14).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M15).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -57,12 +57,21 @@ pilot test evaluation, test splits have not been opened.
   matches the node-wise average of the teacher solutions. Diffusion keeps both
   visit orders with mean ergodic metric ≈ 0.052. It still needs about 1.5–1.8×
   time scaling to satisfy the control bounds.
+- **Executable diffusion samples (M15).** Diffusion now generates controls
+  (u, tf) instead of positions. Each sample is then projected onto the
+  planner's full constraint set, which at fixed tf is a convex SOCP. This makes
+  640/640 val samples dynamically feasible, against 0/640 for M14's position
+  outputs, and every symmetric prior still gets both visit orders. Applying the
+  same projection to M14's position outputs more than doubles their ergodic
+  metric (0.052 → 0.114), so the control representation is what matters.
+  Coverage still trails nearest-neighbour lookup: mean ergodic metric 0.057 vs
+  0.053.
 
 ### Next steps
 
-- Make generated trajectories executable: enforce dynamics and control limits
-  during sampling, or use diffusion samples as warm starts for ETO, rather than
-  rescaling time afterwards.
+- Close the coverage gap between executable diffusion samples and
+  nearest-neighbour lookup. The first step is to check whether the gap comes
+  from generalisation to unseen priors or from the model itself.
 - Run the single, pre-registered evaluation on the held-out test splits.
 - Bring learned generators back to the first thread: test how they behave when
   the conditioning prior φ is itself wrong (M4 error families), and move from
@@ -86,6 +95,7 @@ pilot test evaluation, test splits have not been opened.
 | 12 | [`milestone_12_diffusion_rich`](milestone_12_diffusion_rich/README.md) | Students on rich priors, with bootstrap comparisons grouped by number of mixture components |
 | 13 | [`milestone_13_teacher_modes`](milestone_13_teacher_modes/README.md) | Which peak ETO visits first on bimodal priors, and how that depends on initialisation |
 | 14 | [`milestone_14_imitation`](milestone_14_imitation/README.md) | Imitation learning from multimodal ETO teachers: nearest neighbour vs. MSE regression vs. diffusion |
+| 15 | [`milestone_15_u_diffusion`](milestone_15_u_diffusion/README.md) | Diffusion over controls (u, tf) plus convex projection onto the planner's constraints, compared in a 2×2 design with M14 position outputs |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
@@ -114,7 +124,7 @@ cd active_visual_search_thesis
 git submodule update --init --recursive
 
 conda env create -f environment.yml      # "erg": JAX planner + evaluation (all milestones)
-conda env create -f environment-ai.yml   # "ai":  PyTorch students (M7, M9, M12, M14)
+conda env create -f environment-ai.yml   # "ai":  PyTorch students + cvxpy (M7, M9, M12, M14, M15)
 ```
 
 Without conda, install the same pinned versions into two virtual environments:
@@ -158,7 +168,9 @@ the two environments by absolute interpreter path
 those paths. These files are left unedited because later milestones' integrity
 inventories record them. On another machine, either install Miniconda at
 `/opt/miniconda3`, symlink your conda base there, or edit the `ERG`/`AI`
-constants at the top of the script you want to run.
+constants at the top of the script you want to run. From M15 onwards, the
+paths can be overridden with environment variables (`M15_AI_PYTHON`,
+`M15_ERG_PYTHON`).
 
 ## Acknowledgements
 
