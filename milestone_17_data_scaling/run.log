@@ -1,0 +1,34 @@
+PHASE prepare
+prepare: 13 models; M16 rows round trip max 1.5e-11.
+PHASE run
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+run: n240_r0_u8000 rows=960 train 6.8s total 20.4s failed projections 0 | M15 reproduced
+run: n60_r0_u8000 rows=240 train 7.4s total 21.8s failed projections 0
+run: n120_r0_u8000 rows=480 train 6.9s total 20.4s failed projections 0
+run: n480_r0_u8000 rows=1920 train 6.6s total 19.9s failed projections 0
+run: n480_r0_u16000 rows=1920 train 13.7s total 27.1s failed projections 0
+run: n60_r1_u8000 rows=240 train 6.6s total 19.9s failed projections 0
+run: n120_r1_u8000 rows=480 train 6.6s total 20.0s failed projections 0
+run: n240_r1_u8000 rows=960 train 6.6s total 20.0s failed projections 0
+run: n480_r1_u8000 rows=1920 train 7.1s total 20.5s failed projections 0
+run: n60_r2_u8000 rows=240 train 7.1s total 20.4s failed projections 0
+run: n120_r2_u8000 rows=480 train 6.8s total 20.1s failed projections 0
+run: n240_r2_u8000 rows=960 train 6.9s total 20.2s failed projections 0
+run: n480_r2_u8000 rows=1920 train 6.5s total 19.7s failed projections 0
+PHASE evaluate
+evaluate: n240_r0_u8000 2600 rows, 0 errors
+evaluate: n60_r0_u8000 2600 rows, 0 errors
+evaluate: n120_r0_u8000 2600 rows, 0 errors
+evaluate: n480_r0_u8000 2600 rows, 0 errors
+evaluate: n480_r0_u16000 2600 rows, 0 errors
+evaluate: n60_r1_u8000 2600 rows, 0 errors
+evaluate: n120_r1_u8000 2600 rows, 0 errors
+evaluate: n240_r1_u8000 2600 rows, 0 errors
+evaluate: n480_r1_u8000 2600 rows, 0 errors
+evaluate: n60_r2_u8000 2600 rows, 0 errors
+evaluate: n120_r2_u8000 2600 rows, 0 errors
+evaluate: n240_r2_u8000 2600 rows, 0 errors
+evaluate: n480_r2_u8000 2600 rows, 0 errors
+PHASE report
+report: 13 models; integrity unchanged=True.

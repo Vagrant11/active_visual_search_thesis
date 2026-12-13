@@ -1,0 +1,26 @@
+{
+  "train_val_u": {
+    "path": "milestone_15_u_diffusion/results/train_val_u.npz",
+    "sha256": "108b0eefcc40aa2cad33fb79c4f58969782c69df9a8ed44ebfcd85ed4a2ae5dd"
+  },
+  "m15_weights": {
+    "path": "milestone_15_u_diffusion/results/u_diffusion.pt",
+    "sha256": "313ed68cb1ac95018d33fef24ad8846a7397112226149a77a1a1ad1919426ca4"
+  },
+  "m15_samples": {
+    "path": "milestone_15_u_diffusion/results/u_samples.npz",
+    "sha256": "4f415571b551ef5b1f685ea513f7809ec69dd631bf1d2f29dab2b7b638ae5dac"
+  },
+  "m15_val_results": {
+    "path": "milestone_15_u_diffusion/results/val_results.json",
+    "sha256": "01cf8216c059640b19a367f9d56a6811d749d61d430d109158b08eb8abc54d6a"
+  },
+  "m16_dataset": {
+    "path": "milestone_16_scaling_data/data/dataset.npz",
+    "sha256": "9645e861ce64ecdb0e4a125bc4d04e64dbcd05e97086a0c808d279d3c42d52a7"
+  },
+  "m15_worst": {
+    "path": "milestone_15_u_diffusion/distance_analysis/results.json",
+    "sha256": "371d3c00a86a25f4925b49c4bb4f5cb876544ca763528c4b0731b5d2bda51b84"
+  }
+}

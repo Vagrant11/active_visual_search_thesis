@@ -1,0 +1,33 @@
+{
+  "question": "How does the number of training priors change E of u-diffusion + projection, and its gap to nearest neighbour?",
+  "sizes": [
+    60,
+    120,
+    240,
+    480
+  ],
+  "replicates": [
+    0,
+    1,
+    2
+  ],
+  "extra": {
+    "size": 480,
+    "replicate": 0,
+    "updates": 16000
+  },
+  "models": [
+    "n60_r0_u200",
+    "n480_r0_u200"
+  ],
+  "subsets": "default_rng(20261217 + r).permutation(240 M14 train phi sorted by id); first 60 / 120 (nested within r)",
+  "seeds": "init SEED+1000r, batch DIFFUSION_RNG+1000r, val-curve VAL_NOISE_SEED+1000r; sample seeds as M15 (shared by all models)",
+  "recipe": "M15 unchanged (common, students_u, projection reused from milestone_15_u_diffusion); scaling fit on each model's own rows",
+  "reproduction": "n240_r0_u8000 must reproduce M15 weights and val samples bitwise and val E per sample",
+  "train_diagnosis": "40 phi from the model's own training phi, default_rng(20261218 + 1000r + size), 16 samples each",
+  "nearest_neighbour": "per model, M14 rule over its own training rows (Lambda-weighted, tie -> shortest tf, then row)",
+  "m16_phi_index": "320 + (id - 300)",
+  "new_rows_roundtrip_max": 1.4702072892447404e-11,
+  "smoke": true,
+  "test_used": false
+}
