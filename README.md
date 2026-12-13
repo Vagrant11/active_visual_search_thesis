@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M18).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M19).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -89,13 +89,23 @@ pilot test evaluation, test splits have not been opened.
   nearest-neighbour lookup (0.0521). By the rule fixed before the run, this
   counts as partial improvement: scaling this MLP and its MSE objective is
   unlikely to close the gap on its own.
+- **Ergodic-metric refinement (M19).** Two ways of using the gradient of E were
+  tried, without retraining:
+  - Projected gradient descent on finished samples lowers diffusion's
+    validation error from 0.0580 to 0.0526, statistically indistinguishable
+    from nearest-neighbour lookup (0.0521). All samples stay feasible, and
+    every symmetric prior keeps both visit orders.
+  - Guiding each sampling step does not help.
+  - The same refinement applied to nearest-neighbour lookup does better
+    (0.0507). So on E alone, the gain comes from the optimiser; diffusion's
+    remaining advantage is offering several distinct feasible strategies per
+    prior.
 
 ### Next steps
 
-- Use the ergodic metric directly, which the training objective does not
-  measure. One option guides each diffusion sampling step with the gradient
-  of E; the other refines finished samples with projected gradient descent.
-  Both are compared with nearest neighbour (M19).
+- Test whether that diversity is worth anything: refine 16 diffusion samples
+  or 16 nearest-neighbour teacher solutions per prior, keep the best of each,
+  and compare (M20).
 - Run the single, pre-registered evaluation on the held-out test splits.
 - Bring learned generators back to the first thread: test how they behave when
   the conditioning prior φ is itself wrong (M4 error families), and move from
@@ -123,6 +133,7 @@ pilot test evaluation, test splits have not been opened.
 | 16 | [`milestone_16_scaling_data`](milestone_16_scaling_data/README.md) | 240 new training priors and 960 ETO teacher solves, after checking bitwise reproduction of M14 |
 | 17 | [`milestone_17_data_scaling`](milestone_17_data_scaling/README.md) | Data scaling: 60 to 480 training priors × 3 seeds against nearest-neighbour lookup and each model's own training priors |
 | 18 | [`milestone_18_capacity`](milestone_18_capacity/README.md) | Capacity check at 480 priors: width {256, 1024} × updates {8000, 32000} × 3 seeds, with a decision rule fixed in advance |
+| 19 | [`milestone_19_ergodic_guidance`](milestone_19_ergodic_guidance/README.md) | Using the gradient of E, either inside diffusion sampling or as projected gradient descent afterwards, compared with nearest neighbour; step sizes tuned on 40 new priors |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
