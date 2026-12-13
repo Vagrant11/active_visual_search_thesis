@@ -1,0 +1,23 @@
+{
+  "question": "E gap of u-diffusion + projection: generalisation (train good, val bad) or model (train also bad)?",
+  "model": "results/u_diffusion.pt, final M15 weights, no retraining",
+  "selection": "default_rng(20261213).choice(240 train phi sorted by id, 40, replace=False), sorted",
+  "chosen": [
+    "G_001",
+    "G_012"
+  ],
+  "chosen_groups": {
+    "general_1": 2
+  },
+  "samples_per_phi": 2,
+  "sample_seed": "20261009+10000+phi_index*16+sample_id (same rule as val)",
+  "projection": "identical to M15 (projection.py, common.CLARABEL_SETTINGS, acceptance rule)",
+  "evaluation": "identical to M15",
+  "comparison": "train 40 phi (all general) vs val 30 general phi; also by teacher mode count; symmetric val listed separately",
+  "excess": "E - 0.05; ratio = train excess / val excess, per-phi means then mean over phi",
+  "bootstrap": "unpaired over phi, 10000 resamples, seed 20261214; 95% percentile intervals for val - train and for the ratio",
+  "interpretation": "ratio near 1 and interval for val - train covering 0 -> model-limited; train near 0.05 and interval excluding 0 -> generalisation; otherwise both, quantified by the ratio",
+  "nearest_neighbour": "not a reference on train phi (its nearest neighbour is itself, E = 0.05 by construction)",
+  "smoke": true,
+  "test_used": false
+}

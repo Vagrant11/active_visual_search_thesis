@@ -24,6 +24,9 @@ min ‖u − û‖²  s.t.  |u_k| ≤ 1，v_49 = 0，p_49 = (0.9, 0.9)，0 ≤ p
 | `test_m15.py` | 配方/逐字复制、终端仿射、老师往返、时间缩放单调、投影与二分的单元测试 |
 | `results/` | 正式结果：`tables.md`、`summary.csv/json`、`val_results.csv/json`、`modes.csv`、`figures/`、`protocol.json`、`conversion.json`、`integrity.json` |
 | `smoke/` | 运行检查（200 更新、3 个 φ × 2 条），不作为结果 |
+| `diagnose_train.py` | 诊断：同一模型在 40 个随机 train φ 上采样、投影、评测，与 val 并列，用于区分泛化差距和模型本身的限制 |
+| `train_diagnosis/` | 诊断结果：`tables.md`、`summary.csv/json`、`bootstrap.json`、`train_results.csv/json`、`figures/per_phi_E.png`、`protocol.json`、`integrity.json` |
+| `train_diagnosis_smoke/` | 诊断的运行检查（2 个 φ × 2 条），不作为结果 |
 
 ## 命令
 
@@ -36,6 +39,9 @@ min ‖u − û‖²  s.t.  |u_k| ≤ 1，v_49 = 0，p_49 = (0.9, 0.9)，0 ≤ p
 
 # 只从已存结果重建表格和图
 /opt/miniconda3/envs/erg/bin/python -B milestone_15_u_diffusion/pipeline.py --phase report
+
+# train φ 诊断（已执行一次；sample 在 ai 环境，evaluate 在 erg 环境）
+/opt/miniconda3/envs/erg/bin/python -B milestone_15_u_diffusion/diagnose_train.py --phase all
 ```
 
 `--phase all` 在 ai 环境中运行 prepare/train/project，在 erg 环境中运行 evaluate/report。解释器路径可以用 `M15_AI_PYTHON`、`M15_ERG_PYTHON` 覆盖。ai 环境需要 cvxpy 1.7.5（见仓库根目录的 `environment-ai.yml`）。

@@ -1,0 +1,5 @@
+phi_id,group,phi_index,sample_id,sample_seed,source_row,generation_seconds,tf_at_lower,tf_at_upper,u_coords_at_bound,tf_raw,projection_ok,tf_factor,tf_proj,projection_status,projection_initial_status,projection_bisection,projection_solves,projection_seconds
+G_001,general_1,1,0,20271025,4,0.003873583977110684,False,False,57,4.241852420543661,True,1.0,4.241852420543661,optimal,optimal,False,1,0.017260166932828724
+G_001,general_1,1,1,20271026,4,0.004016207996755838,False,False,58,4.240947047254877,True,1.0,4.240947047254877,optimal,optimal,False,1,0.0064240830251947045
+G_012,general_1,12,0,20271201,44,0.0038959169760346413,False,False,43,4.307206693595993,True,1.0,4.307206693595993,optimal,optimal,False,1,0.0062469159020110965
+G_012,general_1,12,1,20271202,44,0.003911625011824071,False,False,44,4.305554199785127,True,1.0,4.305554199785127,optimal,optimal,False,1,0.006253290921449661
