@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M19).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M20).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -100,12 +100,22 @@ pilot test evaluation, test splits have not been opened.
     (0.0507). So on E alone, the gain comes from the optimiser; diffusion's
     remaining advantage is offering several distinct feasible strategies per
     prior.
+- **Best of 16 (M20).** Each prior gets 16 candidates, either 16 diffusion
+  samples or the teacher solutions of its 16 nearest training priors. All are
+  refined, and the lowest-E candidate is kept.
+  - Nearest neighbours win: 0.0470 vs 0.0509, with a paired 95% interval
+    that excludes 0. Under the rule fixed before the run, lookup plus
+    optimisation is enough in this setting.
+  - The diffusion samples for one prior are too similar for more of them to
+    help. The 16 neighbours also cover both visit orders on every symmetric
+    prior.
+  - Caveat: the selected neighbour trajectories are 3.4% longer than the
+    teacher's, so part of their edge may come from using more time.
 
 ### Next steps
 
-- Test whether that diversity is worth anything: refine 16 diffusion samples
-  or 16 nearest-neighbour teacher solutions per prior, keep the best of each,
-  and compare (M20).
+- Compare the best-of-16 candidates at equal duration, since the selected
+  nearest-neighbour trajectories take longer than the teacher's.
 - Run the single, pre-registered evaluation on the held-out test splits.
 - Bring learned generators back to the first thread: test how they behave when
   the conditioning prior φ is itself wrong (M4 error families), and move from
@@ -134,6 +144,7 @@ pilot test evaluation, test splits have not been opened.
 | 17 | [`milestone_17_data_scaling`](milestone_17_data_scaling/README.md) | Data scaling: 60 to 480 training priors × 3 seeds against nearest-neighbour lookup and each model's own training priors |
 | 18 | [`milestone_18_capacity`](milestone_18_capacity/README.md) | Capacity check at 480 priors: width {256, 1024} × updates {8000, 32000} × 3 seeds, with a decision rule fixed in advance |
 | 19 | [`milestone_19_ergodic_guidance`](milestone_19_ergodic_guidance/README.md) | Using the gradient of E, either inside diffusion sampling or as projected gradient descent afterwards, compared with nearest neighbour; step sizes tuned on 40 new priors |
+| 20 | [`milestone_20_best_of_n`](milestone_20_best_of_n/README.md) | Best of N refined candidates per prior: 16 diffusion samples vs the 16 nearest neighbours' teacher solutions |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
