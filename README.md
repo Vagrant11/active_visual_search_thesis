@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M17).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M18).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -82,11 +82,20 @@ pilot test evaluation, test splits have not been opened.
   - The model fits its own training priors less well as data grows
     (0.051 → 0.053), so the limit shifts from generalisation towards the model
     itself.
+- **Capacity check (M18).** At 480 priors, training 4× longer changes nothing.
+  Only widening the network to 1024 (11.6× the parameters) *and* training 4×
+  longer improves the fit to the training priors (0.0526 → 0.0518). Validation
+  error moves by about 0.001 (0.0571 → 0.0562), still behind
+  nearest-neighbour lookup (0.0521). By the rule fixed before the run, this
+  counts as partial improvement: scaling this MLP and its MSE objective is
+  unlikely to close the gap on its own.
 
 ### Next steps
 
-- Test whether the plateau at 480 priors comes from model capacity or
-  training length (wider network and more updates; M18).
+- Use the ergodic metric directly, which the training objective does not
+  measure. One option guides each diffusion sampling step with the gradient
+  of E; the other refines finished samples with projected gradient descent.
+  Both are compared with nearest neighbour (M19).
 - Run the single, pre-registered evaluation on the held-out test splits.
 - Bring learned generators back to the first thread: test how they behave when
   the conditioning prior φ is itself wrong (M4 error families), and move from
@@ -113,6 +122,7 @@ pilot test evaluation, test splits have not been opened.
 | 15 | [`milestone_15_u_diffusion`](milestone_15_u_diffusion/README.md) | Diffusion over controls (u, tf) plus convex projection onto the planner's constraints, compared in a 2×2 design with M14 position outputs; follow-up analyses of where the error comes from |
 | 16 | [`milestone_16_scaling_data`](milestone_16_scaling_data/README.md) | 240 new training priors and 960 ETO teacher solves, after checking bitwise reproduction of M14 |
 | 17 | [`milestone_17_data_scaling`](milestone_17_data_scaling/README.md) | Data scaling: 60 to 480 training priors × 3 seeds against nearest-neighbour lookup and each model's own training priors |
+| 18 | [`milestone_18_capacity`](milestone_18_capacity/README.md) | Capacity check at 480 priors: width {256, 1024} × updates {8000, 32000} × 3 seeds, with a decision rule fixed in advance |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
