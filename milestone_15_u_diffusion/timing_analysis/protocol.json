@@ -1,0 +1,19 @@
+{
+  "question": "Is the E error of u-diffusion + projection due to path shape or to time allocation along the path?",
+  "fact": "E depends only on the 50 node positions (get_ck uses dt/tf = 1/N); timing = normalized arc length of each node",
+  "pairing_primary": "same phi, same visit order (r = sigma); nearest teacher by path shape (200 equal normalized-arc-length points, mean distance); ties -> lowest init_id",
+  "pairing_robustness": "nearest same-order teacher by M13 normalized-time L2 distance (2001 points)",
+  "unpaired": "samples without a same-order teacher: excluded from the decomposition, counted and reported separately",
+  "decomposition": "two-factor Shapley: shape = 1/2[(E_shape - E_teacher) + (E_student - E_timing)], timing = 1/2[(E_timing - E_teacher) + (E_student - E_shape)]",
+  "aggregation": "per-phi means over paired samples, then mean over phi; shares = group mean contribution / group mean (E_student - E_teacher)",
+  "worst": "the 5 val phi with the highest u_proj E (same as distance_analysis)",
+  "inputs": {
+    "results/projection.npz": "d053055336c48767f8550a942d1bdd744ddbe232ba2da1a8c4d89a9e53c6e2be",
+    "results/val_results.json": "01cf8216c059640b19a367f9d56a6811d749d61d430d109158b08eb8abc54d6a",
+    "results/train_val_u.npz": "108b0eefcc40aa2cad33fb79c4f58969782c69df9a8ed44ebfcd85ed4a2ae5dd",
+    "distance_analysis/results.json": "371d3c00a86a25f4925b49c4bb4f5cb876544ca763528c4b0731b5d2bda51b84"
+  },
+  "model_loaded": false,
+  "eto_solved": false,
+  "test_used": false
+}

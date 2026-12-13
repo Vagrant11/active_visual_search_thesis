@@ -29,6 +29,8 @@ min ‖u − û‖²  s.t.  |u_k| ≤ 1，v_49 = 0，p_49 = (0.9, 0.9)，0 ≤ p
 | `train_diagnosis_smoke/` | 诊断的运行检查（2 个 φ × 2 条），不作为结果 |
 | `distance_analysis.py` | 零计算分析：val φ 到最近 train φ 的距离与 E 的 Spearman 相关；E 最差 5 个 φ 的几何特征与图 |
 | `distance_analysis/` | 距离分析结果：`tables.md`、`correlations.csv`、`per_phi.csv`、`results.json`、`figures/`、`protocol.json` |
+| `timing_analysis.py` | 零计算机制分析：按弧长拆成路径和时间分配，与同访问顺序的老师互换，Shapley 分解形状和时间的贡献 |
+| `timing_analysis/` | 机制分析结果：`tables.md`、`per_sample.csv`、`per_phi.csv`、`summary.json`、`figures/`、`protocol.json` |
 
 ## 命令
 
@@ -47,6 +49,9 @@ min ‖u − û‖²  s.t.  |u_k| ≤ 1，v_49 = 0，p_49 = (0.9, 0.9)，0 ≤ p
 
 # 零计算距离分析（只读已存结果，erg 环境，几秒）
 /opt/miniconda3/envs/erg/bin/python -B milestone_15_u_diffusion/distance_analysis.py
+
+# 零计算机制分析：形状 vs 时间分配（只读已存结果，erg 环境，约 1 分钟）
+/opt/miniconda3/envs/erg/bin/python -B milestone_15_u_diffusion/timing_analysis.py
 ```
 
 `--phase all` 在 ai 环境中运行 prepare/train/project，在 erg 环境中运行 evaluate/report。解释器路径可以用 `M15_AI_PYTHON`、`M15_ERG_PYTHON` 覆盖。ai 环境需要 cvxpy 1.7.5（见仓库根目录的 `environment-ai.yml`）。
