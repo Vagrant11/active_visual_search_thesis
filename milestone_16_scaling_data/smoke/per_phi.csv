@@ -1,0 +1,3 @@
+phi_id,group,split,attempts,valid,modes,mode_count,n_1→2,n_2→1,n_只到 1,n_只到 2,n_都没到,valid_init_ids,tf_min,tf_max
+G_300,general,train,4,4,1→2|2→1,2,1,3,0,0,0,0|1|4|5,4.395244954282018,4.890156697748677
+G_301,general,train,4,4,1→2,1,4,0,0,0,0,0|1|4|5,3.403739036083352,3.403823866923482

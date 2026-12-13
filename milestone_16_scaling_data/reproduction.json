@@ -1,0 +1,31 @@
+{
+  "inputs_equal": true,
+  "attempts": [
+    {
+      "init_id": 0,
+      "status": "valid",
+      "same_status_iterations_mode": true,
+      "bitwise_identical": true,
+      "max_abs_difference": 0.0,
+      "tf": 3.6228413574026295,
+      "m14_tf": 3.6228413574026295,
+      "E": 0.050000000002524865,
+      "m14_E": 0.050000000002524865,
+      "solve_seconds": 5.242357292
+    },
+    {
+      "init_id": 1,
+      "status": "valid",
+      "same_status_iterations_mode": true,
+      "bitwise_identical": true,
+      "max_abs_difference": 0.0,
+      "tf": 3.6228413574177893,
+      "m14_tf": 3.6228413574177893,
+      "E": 0.05000000000208832,
+      "m14_E": 0.05000000000208832,
+      "solve_seconds": 5.124485042
+    }
+  ],
+  "passed": true,
+  "criterion": "same status, iterations and mode; max |difference| <= 1e-12 in states, controls, tf and E"
+}

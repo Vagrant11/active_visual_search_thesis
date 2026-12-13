@@ -1,0 +1,37 @@
+{
+  "design_300_equals_m14_manifest": true,
+  "general_prefix_equals_m14": true,
+  "m13_guesses": {
+    "path": "milestone_13_teacher_modes/inputs/initial_guesses.npz",
+    "sha256": "e4cc9ee88dca8c777f280798f098fb6744b78972014f315cef188a2cb88508a3",
+    "control_points_equal": true,
+    "initial_positions_equal": true,
+    "initial_velocities_zero": true,
+    "initial_controls_zero": true,
+    "initial_tf": 10.0,
+    "selected": [
+      0,
+      1,
+      4,
+      5
+    ],
+    "selected_interior_halves": [
+      "upper_left",
+      "upper_left",
+      "lower_right",
+      "lower_right"
+    ]
+  },
+  "initial_guesses_equal_m14": true,
+  "g000_inputs_equal_m14": true,
+  "new_phi": 240,
+  "new_ids": [
+    "G_300",
+    "G_539"
+  ],
+  "new_centers_in_range": true,
+  "new_min_peak_distance": 0.520698387652463,
+  "new_duplicates_of_existing": 0,
+  "solver_called": false,
+  "passed": true
+}

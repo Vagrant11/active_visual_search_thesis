@@ -1,0 +1,63 @@
+{
+  "source": "continuation of the M14 general centre stream",
+  "phi_ids": "G_300-G_539",
+  "n_new": 240,
+  "split": "all train (M14 train/val/test and symmetric phi unchanged)",
+  "seeds": {
+    "general": 2026102941,
+    "symmetric": 2026102942,
+    "split": 2026102943
+  },
+  "center_range": [
+    0.2,
+    0.8
+  ],
+  "min_peak_distance": 0.52,
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "sigma": 0.13,
+  "background": 0.03,
+  "grid_size": 40,
+  "planner": "unchanged milestone_3.planner.plan",
+  "N": 50,
+  "gamma": 0.05,
+  "tf_init": 10.0,
+  "maxiter": 600,
+  "ftol": 1e-09,
+  "initialization": "M13 cubic Bezier ids [0, 1, 4, 5], shared; v/u init zero",
+  "modes": "M13 classify (M14 copy), r = sigma = 0.13",
+  "threads": "XLA/BLAS single thread per worker",
+  "attempts_per_pair": 1,
+  "retries": 0,
+  "copied_from": {
+    "path": "milestone_14_imitation/generate_bimodal.py",
+    "sha256": "e62e9649a05f142a947b6d0e66f7d7a7c193e966a2adcd6b835b5dc00c19ac9a",
+    "functions": [
+      "design",
+      "bezier_guesses",
+      "check_m13_guesses",
+      "freeze",
+      "attempt_dir",
+      "empty_row",
+      "worker",
+      "collect",
+      "verify",
+      "report"
+    ],
+    "constants": [
+      "M13_GUESSES",
+      "SEEDS",
+      "CENTER_RANGE",
+      "MIN_DISTANCE",
+      "WEIGHTS",
+      "N_SYMMETRIC",
+      "INIT_IDS",
+      "TF_INIT",
+      "MAXITER",
+      "SPLIT_FRACTIONS",
+      "MODES"
+    ]
+  }
+}

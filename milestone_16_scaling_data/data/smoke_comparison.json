@@ -1,0 +1,63 @@
+{
+  "rows": [
+    {
+      "phi_id": "G_300",
+      "init_id": 0,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    },
+    {
+      "phi_id": "G_300",
+      "init_id": 1,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    },
+    {
+      "phi_id": "G_300",
+      "init_id": 4,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    },
+    {
+      "phi_id": "G_300",
+      "init_id": 5,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    },
+    {
+      "phi_id": "G_301",
+      "init_id": 0,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    },
+    {
+      "phi_id": "G_301",
+      "init_id": 1,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    },
+    {
+      "phi_id": "G_301",
+      "init_id": 4,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    },
+    {
+      "phi_id": "G_301",
+      "init_id": 5,
+      "inputs_equal": true,
+      "arrays_equal": true,
+      "same": true
+    }
+  ],
+  "all_identical": true,
+  "smoke_workers": 7,
+  "full_workers": 7
+}
