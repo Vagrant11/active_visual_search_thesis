@@ -1,0 +1,26 @@
+{
+  "data": {
+    "path": "milestone_17_data_scaling/results/data.npz",
+    "sha256": "abf3e7d0795662d201c701e32c36fca47d316c377cabe4a4b820d87b88dadb9a"
+  },
+  "m19_samples": {
+    "path": "milestone_19_ergodic_guidance/results/val_samples.npz",
+    "sha256": "715a94965ceb98692a4fa37ec54e8b89ab7d07fae86530018e99ab7c84ba330f"
+  },
+  "m19_results": {
+    "path": "milestone_19_ergodic_guidance/results/val_results.json",
+    "sha256": "2bd36a8bf4ecb3d12aa9e8d60fe76ffdd581462ec8aabcebccb3c60ef1cb3342"
+  },
+  "m19_tuning": {
+    "path": "milestone_19_ergodic_guidance/results/tuning.json",
+    "sha256": "4e8190bf5354c51807e25014a2d1c35153dc45d4860447d92a1b0e312cfeffe3"
+  },
+  "m19_basis": {
+    "path": "milestone_19_ergodic_guidance/results/basis.npz",
+    "sha256": "cccee515a5d7fac562b447785aa07c3f0c8874bfc8f2aebf3ecef3832cb793af"
+  },
+  "m19_protocol": {
+    "path": "milestone_19_ergodic_guidance/results/protocol.json",
+    "sha256": "40272b3251ac4bcccdd42717c971d6c6e9087a7c4d0ffa61c89f76f43772a8f7"
+  }
+}

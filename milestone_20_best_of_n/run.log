@@ -1,0 +1,47 @@
+PHASE run
+run: G_010 16 neighbours, best torch E 0.04598
+run: G_030 16 neighbours, best torch E 0.04883
+run: G_060 16 neighbours, best torch E 0.05046
+run: G_077 16 neighbours, best torch E 0.04033
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+run: G_083 16 neighbours, best torch E 0.04790
+run: G_087 16 neighbours, best torch E 0.04684
+run: G_089 16 neighbours, best torch E 0.04859
+run: G_090 16 neighbours, best torch E 0.04384
+run: G_091 16 neighbours, best torch E 0.04242
+run: G_094 16 neighbours, best torch E 0.04610
+run: G_112 16 neighbours, best torch E 0.04355
+run: G_114 16 neighbours, best torch E 0.04322
+run: G_146 16 neighbours, best torch E 0.04689
+run: G_160 16 neighbours, best torch E 0.05067
+run: G_164 16 neighbours, best torch E 0.04897
+run: G_165 16 neighbours, best torch E 0.04679
+run: G_172 16 neighbours, best torch E 0.04514
+run: G_174 16 neighbours, best torch E 0.05204
+run: G_176 16 neighbours, best torch E 0.04656
+run: G_180 16 neighbours, best torch E 0.04716
+run: G_191 16 neighbours, best torch E 0.04540
+run: G_196 16 neighbours, best torch E 0.04835
+run: G_199 16 neighbours, best torch E 0.04240
+run: G_206 16 neighbours, best torch E 0.04522
+run: G_219 16 neighbours, best torch E 0.03749
+run: G_220 16 neighbours, best torch E 0.04015
+run: G_235 16 neighbours, best torch E 0.04892
+run: G_241 16 neighbours, best torch E 0.04971
+run: G_242 16 neighbours, best torch E 0.04898
+run: G_299 16 neighbours, best torch E 0.04842
+run: S_00 16 neighbours, best torch E 0.04914
+run: S_01 16 neighbours, best torch E 0.05334
+run: S_02 16 neighbours, best torch E 0.04827
+run: S_03 16 neighbours, best torch E 0.05209
+run: S_04 16 neighbours, best torch E 0.04877
+run: S_05 16 neighbours, best torch E 0.05106
+run: S_06 16 neighbours, best torch E 0.04828
+run: S_07 16 neighbours, best torch E 0.04643
+run: S_08 16 neighbours, best torch E 0.04983
+run: S_09 16 neighbours, best torch E 0.04696
+PHASE evaluate
+evaluate: 640 kNN candidates, 0 errors
+PHASE report
+report: decision {'label': 'lookup_enough', 'text': '该设定下查表 + 优化已足够'}; integrity unchanged=True.

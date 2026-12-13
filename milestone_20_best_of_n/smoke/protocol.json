@@ -1,0 +1,32 @@
+{
+  "question": "With 16 candidates per val phi, is diffusion diversity worth more than the 16 nearest teacher solutions?",
+  "candidates": {
+    "Db": "M19 Db samples (16 per phi; eta_b = 2.02422, K = 50, lowest-E iterate)",
+    "kNN": "16 nearest distinct train phi by the M17 Lambda-weighted rule; shortest-tf teacher solution per phi; M19 (b) refinement with eta_b = 11.0871, K = 5, lowest-E iterate; final M15 projection"
+  },
+  "best_of_n": {
+    "N": [
+      1,
+      2,
+      4
+    ],
+    "diffusion": "sample_id 0..N-1",
+    "kNN": "nearest N neighbours",
+    "selection": "lowest planner E"
+  },
+  "primary": "Db-best - kNN-best at N = 16, paired over val phi, bootstrap 10000, seed 20261220, 95% percentile interval",
+  "decision": {
+    "diversity_valuable": "interval excludes 0 and Db-best lower",
+    "no_difference": "interval contains 0",
+    "lookup_enough": "interval excludes 0 and kNN-best lower"
+  },
+  "reproduction": "kNN neighbour 1 = M19 N0 start row; its refined planner E equals M19 Nb per phi (<= 1e-12)",
+  "limitations": [
+    "K = 50 is the upper end of the M19 tuning grid",
+    "best-of-N selects on E, the evaluation metric itself (computable from phi alone)"
+  ],
+  "smoke": true,
+  "test_used": false,
+  "eto_solved": false,
+  "retrained": false
+}

@@ -1,0 +1,7 @@
+method,phi_id,group,distinct_orders,other_modes,both_orders
+Db,G_010,general_1,1,0,False
+Db,G_060,general_2,1,0,False
+Db,S_00,symmetric,2,0,True
+kNN,G_010,general_1,1,0,False
+kNN,G_060,general_2,1,0,False
+kNN,S_00,symmetric,1,0,False
