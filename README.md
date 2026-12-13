@@ -70,8 +70,10 @@ pilot test evaluation, test splits have not been opened.
 ### Next steps
 
 - Close the coverage gap between executable diffusion samples and
-  nearest-neighbour lookup. The first step is to check whether the gap comes
-  from generalisation to unseen priors or from the model itself.
+  nearest-neighbour lookup. The gap comes mainly from generalisation to unseen
+  priors: on training priors the same model reaches a mean ergodic metric of
+  0.052, and about three quarters of its excess over 0.05 on validation priors
+  appears only on priors it has not seen (M15 diagnosis).
 - Run the single, pre-registered evaluation on the held-out test splits.
 - Bring learned generators back to the first thread: test how they behave when
   the conditioning prior φ is itself wrong (M4 error families), and move from
