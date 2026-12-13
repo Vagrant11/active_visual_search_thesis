@@ -1,0 +1,28 @@
+PHASE phik
+phik: 40 tuning phi (G_540–G_579); teacher reference E for 2080 rows.
+PHASE align
+align: samples 2.4e-16, teachers 2.2e-16, gradient rel 1.1e-07; passed=True
+PHASE tune
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+tune (a): eta 0.0675 -> E 0.06478
+tune (a): eta 0.21 -> E 0.06464
+tune (a): eta 0.651 -> E 0.06450
+tune (a): eta 2.02 -> E 0.06624
+tune (a): eta 6.29 -> E 0.08410
+tune (a): eta 19.5 -> E 0.19097
+tune (a): eta 60.7 -> E 0.23682
+tune (b): eta 0.0675 -> diffusion K5 0.06420, K20 0.06257, K50 0.06053 | nearest K5 0.05393, K20 0.05372, K50 0.05336
+tune (b): eta 0.37 -> diffusion K5 0.06190, K20 0.05836, K50 0.05590 | nearest K5 0.05362, K20 0.05286, K50 0.05219
+tune (b): eta 2.02 -> diffusion K5 0.05738, K20 0.05458, K50 0.05307 | nearest K5 0.05260, K20 0.05173, K50 0.05135
+tune (b): eta 11.1 -> diffusion K5 0.05725, K20 0.05505, K50 0.05393 | nearest K5 0.05169, K20 0.05125, K50 0.05099
+tune (b): eta 60.7 -> diffusion K5 0.06247, K20 0.06166, K50 0.06129 | nearest K5 0.05341, K20 0.05329, K50 0.05322
+tune: chosen {'gradient_scale': 0.04940171107385999, 'eta0': 2.0242213847712893, 'eta_a': 0.6514547530294625, 'eta_b_diffusion': 2.0242213847712893, 'K_diffusion': 50, 'eta_b_nearest': 11.087117138235795, 'K_nearest': 50, 'tuning_E': {'D0': 0.06486373490832703, 'Da': 0.06450032043012544, 'Db': 0.053072570053791804, 'N0': 0.05400874111381525, 'Nb': 0.050993916332550814}}
+PHASE val
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+val: 3920 trajectories; cells D0 1280, Da 1280, Db 1280, N0 40, Nb 40
+PHASE evaluate
+evaluate: 3920 rows, 0 errors
+PHASE report
+report: decisions {'catches_nn': {'Da': False, 'Db': False}, 'optimiser_only': True, 'helps_diffusion': {'Da': False, 'Db': True}, 'hurts_modes': {'Da': False, 'Db': False}}; integrity unchanged=True.

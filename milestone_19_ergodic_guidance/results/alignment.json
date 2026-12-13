@@ -1,0 +1,10 @@
+{
+  "samples": 1280,
+  "sample_max_abs_diff": 2.42861286636753e-16,
+  "teachers": 2080,
+  "teacher_max_abs_diff": 2.220446049250313e-16,
+  "gradient_checks": 48,
+  "gradient_max_relative_error": 1.090746642336684e-07,
+  "tolerance": 1e-10,
+  "passed": true
+}

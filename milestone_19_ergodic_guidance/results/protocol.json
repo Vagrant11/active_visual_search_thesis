@@ -1,0 +1,41 @@
+{
+  "question": "Does using the gradient of E (in sampling or after it) improve u-diffusion, and does it beat nearest neighbour?",
+  "model": "M17 n480_r0_u8000 (width 256, 8000 updates), weights read-only; nearest neighbour over 480 train phi (M17 rule)",
+  "e_torch": "u -> Euler -> 50 node positions -> c_k -> E in torch float64; must match planner E to <= 1e-10 before use",
+  "guidance_a": "every reverse step: clip x0 estimate, u <- u - eta_a * grad_u E(u, tf) with tf from the estimate, clip again, DDPM update",
+  "pgd_b": "from the projected u: u <- Proj(u - eta_b * grad_u E) for K steps at fixed tf; return the lowest-E iterate including the start",
+  "cells": {
+    "D0": "diffusion",
+    "Da": "diffusion + (a)",
+    "Db": "diffusion + (b)",
+    "N0": "nearest neighbour",
+    "Nb": "nearest neighbour + (b)"
+  },
+  "final": "every cell ends with the M15 full-constraint projection",
+  "tuning": {
+    "phi": "G_540-G_579 (continuation of the M14 general stream; phi_k only, no ETO)",
+    "phi_index": "320 + (id - 300)",
+    "scale": "g = median max|grad_u E| of projected D0 tuning samples; eta0 = 0.1 / g",
+    "eta_a": "eta0 * 30.0^linspace(-1, 1, 7)",
+    "eta_b": "eta0 * 30.0^linspace(-1, 1, 5)",
+    "K": [
+      5,
+      20,
+      50
+    ],
+    "selection": "lowest tuning mean E (per-phi mean, then over phi); Db and Nb chosen separately; ties -> smaller K, then smaller eta"
+  },
+  "val": "40 val phi x 16 (diffusion) / x 1 (nearest neighbour), evaluated once with the chosen parameters; own training phi: M17 r0 list, 40 x 16",
+  "statistics": "paired bootstrap over val phi of per-phi mean E differences, 10000 resamples, seed 20261219, 95% percentile interval",
+  "decisions": {
+    "catches_nn": "Da or Db: val E mean < N0 and the interval of (cell - N0) is entirely below 0 -> diffusion with the E gradient catches nearest neighbour",
+    "optimiser_only": "Nb <= Db: the interval of (Db - Nb) contains 0, or Nb has the lower mean -> the gain comes from the optimiser; diffusion as a start gives no advantage",
+    "helps_diffusion": "Da or Db: val E mean < D0 and the interval of (cell - D0) is entirely below 0 -> the E gradient helps diffusion",
+    "hurts_modes": "symmetric phi with both visit orders: Da or Db has at least 2 fewer than D0 -> guidance hurts multimodality"
+  },
+  "reproduction": "D0 must reproduce M17 n480_r0 samples bitwise and their planner E per sample",
+  "smoke": false,
+  "test_used": false,
+  "eto_solved": false,
+  "retrained": false
+}
