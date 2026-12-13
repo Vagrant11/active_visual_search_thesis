@@ -1,0 +1,38 @@
+{
+  "data": {
+    "path": "milestone_17_data_scaling/results/data.npz",
+    "sha256": "abf3e7d0795662d201c701e32c36fca47d316c377cabe4a4b820d87b88dadb9a"
+  },
+  "m17_models": {
+    "path": "milestone_17_data_scaling/results/models.json",
+    "sha256": "ee7e8db2c9da130331c53e9c72905e26d09fe88baba65249d914e778d217930c"
+  },
+  "m15_worst": {
+    "path": "milestone_15_u_diffusion/distance_analysis/results.json",
+    "sha256": "371d3c00a86a25f4925b49c4bb4f5cb876544ca763528c4b0731b5d2bda51b84"
+  },
+  "m17_n480_r0_weights": {
+    "path": "milestone_17_data_scaling/results/n480_r0_u8000/u_diffusion.pt",
+    "sha256": "8b66aab3d708feca5080fbd9defc75a6870be25b6a4135a2cf41740531f66f87"
+  },
+  "m17_n480_r1_weights": {
+    "path": "milestone_17_data_scaling/results/n480_r1_u8000/u_diffusion.pt",
+    "sha256": "daf1241a9c37f0df7c1bc2967d161e08adc7c65a23f59d047aea65b130c8e0c5"
+  },
+  "m17_n480_r2_weights": {
+    "path": "milestone_17_data_scaling/results/n480_r2_u8000/u_diffusion.pt",
+    "sha256": "e4cc45fd3271e35442fa0a4269d983eb32570da2af6a5a02cc5868b52cedf07f"
+  },
+  "m17_n480_r0_samples": {
+    "path": "milestone_17_data_scaling/results/n480_r0_u8000/samples.npz",
+    "sha256": "3414106d9caac83f984c4e8a2c4bc52a69108f83fbb719f2c65d249fe3150928"
+  },
+  "m17_n480_r1_samples": {
+    "path": "milestone_17_data_scaling/results/n480_r1_u8000/samples.npz",
+    "sha256": "9fdefdfd46bd67d1902d9a5a280955d3ec190c64c9549d6569db3d563abf5c43"
+  },
+  "m17_n480_r2_samples": {
+    "path": "milestone_17_data_scaling/results/n480_r2_u8000/samples.npz",
+    "sha256": "49759afef003751b1811b9fe34fa1521e062042fe9f9acc68b0c95b837e9a716"
+  }
+}

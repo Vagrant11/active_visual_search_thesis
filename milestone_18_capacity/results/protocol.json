@@ -1,0 +1,28 @@
+{
+  "question": "Is the val-E plateau at 480 priors due to capacity/training length or a limit of the method in this setting?",
+  "design": "width {256, 1024} (3 hidden layers) x updates {8000, 32000} x r = 0, 1, 2; 480 train priors (M17 data.npz)",
+  "recipe": "M15/M17 unchanged otherwise (lr 1e-3, batch 64, 100-step DDPM, predict x0, clip); no tuning for the wide network",
+  "seeds": "as M17: init SEED+1000r, batch DIFFUSION_RNG+1000r; sample seeds as M15; own-train phi per r as M17 (paired across cells)",
+  "reproduction": "256 x 8000 models must equal M17 n480_r{r}_u8000 bitwise (weights and val samples)",
+  "decision": {
+    "baseline": [
+      256,
+      8000
+    ],
+    "target": [
+      1024,
+      32000
+    ],
+    "train_threshold": 0.0515,
+    "val_down": "target val E mean < baseline mean AND target max < baseline min",
+    "train_not_down": "target own-train E mean >= baseline own-train E min",
+    "A": "train mean <= 0.0515 and val down -> capacity / training insufficient",
+    "C": "train mean <= 0.0515 and val not down -> fits better but val does not improve (generalisation again)",
+    "B": "train not down -> limit of the method in this setting",
+    "D": "otherwise (train down but > 0.0515) -> partial improvement, reported as is"
+  },
+  "statistics": "E: per-phi mean over 16 samples, then mean over phi; per cell 3 seeds, mean and [min, max]",
+  "smoke": false,
+  "test_used": false,
+  "eto_solved": false
+}

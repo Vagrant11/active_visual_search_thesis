@@ -1,0 +1,32 @@
+PHASE prepare
+prepare: 12 models.
+PHASE run
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+run: w256_u8000_r0 params=207203 train 6.8s sample 5.1s total 20.9s | M17 reproduced
+run: w256_u8000_r1 params=207203 train 6.9s sample 4.9s total 20.5s | M17 reproduced
+run: w256_u8000_r2 params=207203 train 7.1s sample 4.7s total 20.5s | M17 reproduced
+run: w256_u32000_r0 params=207203 train 27.8s sample 4.7s total 41.1s
+run: w256_u32000_r1 params=207203 train 29.0s sample 4.9s total 42.8s
+run: w256_u32000_r2 params=207203 train 30.2s sample 5.3s total 44.3s
+run: w1024_u8000_r0 params=2401379 train 42.0s sample 8.7s total 59.6s
+run: w1024_u8000_r1 params=2401379 train 41.3s sample 8.1s total 58.4s
+run: w1024_u8000_r2 params=2401379 train 39.6s sample 8.3s total 56.6s
+run: w1024_u32000_r0 params=2401379 train 175.2s sample 8.0s total 192.3s
+run: w1024_u32000_r1 params=2401379 train 161.2s sample 8.0s total 178.1s
+run: w1024_u32000_r2 params=2401379 train 155.3s sample 7.8s total 171.7s
+PHASE evaluate
+evaluate: w256_u8000_r0 2600 rows, 0 errors
+evaluate: w256_u8000_r1 2600 rows, 0 errors
+evaluate: w256_u8000_r2 2600 rows, 0 errors
+evaluate: w256_u32000_r0 2600 rows, 0 errors
+evaluate: w256_u32000_r1 2600 rows, 0 errors
+evaluate: w256_u32000_r2 2600 rows, 0 errors
+evaluate: w1024_u8000_r0 2600 rows, 0 errors
+evaluate: w1024_u8000_r1 2600 rows, 0 errors
+evaluate: w1024_u8000_r2 2600 rows, 0 errors
+evaluate: w1024_u32000_r0 2600 rows, 0 errors
+evaluate: w1024_u32000_r1 2600 rows, 0 errors
+evaluate: w1024_u32000_r2 2600 rows, 0 errors
+PHASE report
+report: 12 models; decision D; integrity unchanged=True.

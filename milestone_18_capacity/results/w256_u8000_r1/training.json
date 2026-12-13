@@ -1,0 +1,15 @@
+{
+  "name": "w256_u8000_r1",
+  "width": 256,
+  "updates": 8000,
+  "parameters": 207203,
+  "rows": 1920,
+  "seconds_training": 6.916636958019808,
+  "seconds_sampling": 4.851920749992132,
+  "seconds_total": 20.513119708979502,
+  "projections_failed": 0,
+  "tf_increased": 0,
+  "threads": 4,
+  "weights_bitwise_equal_m17": true,
+  "samples_bitwise_equal_m17": true
+}
