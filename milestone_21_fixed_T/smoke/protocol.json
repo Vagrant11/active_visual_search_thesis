@@ -1,0 +1,47 @@
+{
+  "question": "Fixed-duration comparison of diffusion, prior-kNN and trajectory retrieval (closes M15-M20)",
+  "rescale": "positions kept: u' = u (tf/T)^2; then M15 full-constraint projection at T; then M19 (b) PGD (lowest-E iterate)",
+  "candidates": {
+    "diffusion": "M17 n480_r{0,1,2}_u8000 stored raw val samples (u_raw, tf_raw), sample_id 0..15, seeds separately",
+    "kNN": "16 nearest distinct train phi by the M17 Lambda-weighted rule, shortest-tf teacher solution each (as M20)",
+    "TrajRet": "16 lowest-E train teacher trajectories for the target phi (E from planner get_ck on integrated nodes; by trajectory)"
+  },
+  "eta": {
+    "diffusion": 2.0242213847712893,
+    "kNN": 11.087117138235795,
+    "TrajRet": 11.087117138235795
+  },
+  "conditions": {
+    "main": "T = shortest valid teacher tf of the phi; per-source eta; K = 5 (primary) and 10 (secondary)",
+    "sens": "T = train max tf (6.9711 s); per-source eta; K = 5; reference only",
+    "eta2": "T = shortest teacher tf; eta = 2.024 for all sources; K = 5; secondary",
+    "eta11": "T = shortest teacher tf; eta = 11.09 for all sources; K = 5; secondary",
+    "reuse": "eta2 diffusion and eta11 kNN/TrajRet are identical to main K = 5 (PGD best-so-far prefix) and are taken from main"
+  },
+  "best_of_n": {
+    "N": [
+      1,
+      2,
+      4
+    ],
+    "diffusion": "sample_id 0..N-1",
+    "kNN": "nearest N",
+    "TrajRet": "lowest retrieval E first"
+  },
+  "decision": {
+    "best_retrieval": "kNN-best or TrajRet-best, whichever has the lower main K=5 mean E",
+    "diffusion_best": "per phi, mean over the three seeds of the best-of-16 E",
+    "interval": "paired bootstrap over val phi, 10000 resamples, seed 20261221, 95% percentile",
+    "contains_0": "no difference after fixing duration",
+    "retrieval_lower": "M20 conclusion holds at fair duration: retrieval + optimisation is enough",
+    "diffusion_lower": "M20 disadvantage came from duration confounding",
+    "seeds": "per-seed verdict differs from the seed-mean verdict -> seed sensitive"
+  },
+  "secondary": "K = 100 (main T); T = train max tf; unified eta rankings -- none used for the verdict",
+  "reproduction": "T = own tf (factor 1.0): kNN neighbour 1 must equal M19 Nb (planner E <= 1e-12); run also stops if refined u differs by > 1e-9",
+  "incident": "first formal run stopped at the gate (u differed from M19 Nb by 1.08e-8): the first solve on a freshly built cvxpy problem takes a different numerical path; each worker now makes one fixed dummy solve at start-up, after which results are independent of solve order and match M19 Nb bitwise. Method, eta, K and gates unchanged.",
+  "smoke": true,
+  "test_used": false,
+  "eto_solved": false,
+  "retrained": false
+}

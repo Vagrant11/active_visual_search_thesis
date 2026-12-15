@@ -1,0 +1,19 @@
+PHASE prep
+prep: 40 val phi; T_sens = 6.9711 s; candidates per source 16.
+PHASE run
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_21_fixed_T/fixedT.py", line 520, in <module>
+    dict(prep=prep, run=run, evaluate=evaluate, report=report)[args.phase](cfg)
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_21_fixed_T/fixedT.py", line 215, in run
+    assert diff <= 1e-9, f'gate: refined u differs from M19 Nb by {diff}'
+AssertionError: gate: refined u differs from M19 Nb by 1.0798146876656034e-08
+Traceback (most recent call last):
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_21_fixed_T/fixedT.py", line 517, in <module>
+    run_all(args.smoke)
+  File "/Users/leofang/Desktop/active_visual_search_thesis/milestone_21_fixed_T/fixedT.py", line 508, in run_all
+    subprocess.run([python, '-B', str(HERE / 'fixedT.py'), '--phase', phase] + flag, cwd=str(ROOT), check=True)
+  File "/opt/miniconda3/envs/erg/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/opt/miniconda3/envs/ai/bin/python', '-B', '/Users/leofang/Desktop/active_visual_search_thesis/milestone_21_fixed_T/fixedT.py', '--phase', 'run']' returned non-zero exit status 1.

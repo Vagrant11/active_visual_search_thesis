@@ -1,0 +1,28 @@
+{
+  "gate_max_abs_u_difference_vs_m19_nb": 0.0,
+  "gate": {
+    "tasks": 40,
+    "seconds": 4.196195124997757
+  },
+  "main": {
+    "tasks": 3200,
+    "seconds": 480.73887337499764
+  },
+  "sens": {
+    "tasks": 3200,
+    "seconds": 192.49313275003806
+  },
+  "eta2": {
+    "tasks": 1280,
+    "seconds": 99.35732604202349
+  },
+  "eta11": {
+    "tasks": 1920,
+    "seconds": 138.5661924580345
+  },
+  "workers": 6,
+  "eta": {
+    "diffusion": 2.0242213847712893,
+    "nearest": 11.087117138235795
+  }
+}

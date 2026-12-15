@@ -1,0 +1,28 @@
+PHASE prep
+prep: 40 val phi; T_sens = 6.9711 s; candidates per source 16.
+PHASE run
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+run: gate 40 candidates in 4 s
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+run: main 3200 candidates in 481 s
+run: sens 3200 candidates in 192 s
+run: eta2 1280 candidates in 99 s
+run: eta11 1920 candidates in 139 s
+PHASE evaluate
+evaluate: gate 40 rows; infeasible 0
+evaluate: main 6400 rows; infeasible 0
+evaluate: sens 3200 rows; infeasible 0
+evaluate: eta2 1280 rows; infeasible 0
+evaluate: eta11 1920 rows; infeasible 0
+PHASE report
+report: verdict retrieval_lower (best retrieval kNN); seed sensitive False; integrity unchanged=True.
