@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M21).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M22).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -125,6 +125,17 @@ pilot test evaluation, test splits have not been opened.
     that are far from the training set.
   - With the longest training duration instead (6.97 s), the order reverses
     and diffusion is best. That run was a reference only.
+- **Complexity-graded priors (M22).** A new prior family is a Gaussian
+  mixture with K = 1–4 peaks of random width and weight. Each K has its own
+  train/val/test split; its test split is reserved.
+  - The teacher dataset has 2240 priors and 8960 ETO solves, all valid. The
+    solver was first checked to reproduce M14 bitwise.
+  - As K grows, priors sit farther from their nearest training prior relative
+    to the overall spread. The share of priors whose 4 initial guesses give
+    more than one visit order rises: 0%, 29%, 50%, 66% for K = 1–4.
+  - Peaks often overlap. With a fixed rule (overlapping peaks merged), only
+    12% of K = 4 priors have 4 resolvable peaks. Later analyses therefore also
+    group results by resolvable peaks.
 
 ### Next steps
 
@@ -165,6 +176,7 @@ will then be evaluated once.
 | 19 | [`milestone_19_ergodic_guidance`](milestone_19_ergodic_guidance/README.md) | Using the gradient of E, either inside diffusion sampling or as projected gradient descent afterwards, compared with nearest neighbour; step sizes tuned on 40 new priors |
 | 20 | [`milestone_20_best_of_n`](milestone_20_best_of_n/README.md) | Best of N refined candidates per prior: 16 diffusion samples vs the 16 nearest neighbours' teacher solutions |
 | 21 | [`milestone_21_fixed_T`](milestone_21_fixed_T/README.md) | Fixed-duration comparison of diffusion (3 seeds), prior-space nearest neighbours and trajectory retrieval, closing M15–M20 |
+| 22 | [`milestone_22_complex_phi`](milestone_22_complex_phi/README.md) | Complexity-graded prior family (K = 1–4 peaks) with its own train/val/test split: zero-compute sparsity check, pilot, and 8960 ETO teacher solves |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
