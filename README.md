@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M20).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M21).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -111,15 +111,34 @@ pilot test evaluation, test splits have not been opened.
     prior.
   - Caveat: the selected neighbour trajectories are 3.4% longer than the
     teacher's, so part of their edge may come from using more time.
+- **Fixed-duration comparison (M21).** Every candidate is rescaled to the same
+  duration T, then projected and refined. T is each prior's shortest teacher
+  time, the duration at which ETO reaches E = 0.05. Three sources are
+  compared: three diffusion seeds, prior-space nearest neighbours, and
+  trajectory retrieval by E.
+  - Retrieval still wins under the rule fixed before the run, consistently
+    across seeds. But the gap shrinks from 0.0039 in M20 to 0.0005, about 1%
+    of E, so most of M20's gap came from duration.
+  - At this duration no method clearly beats the teacher: E ≤ 0.05 for 0–2.5%
+    of priors.
+  - Diffusion wins on 7/40 priors, mostly ones with widely separated peaks
+    that are far from the training set.
+  - With the longest training duration instead (6.97 s), the order reverses
+    and diffusion is best. That run was a reference only.
 
 ### Next steps
 
-- Compare the best-of-16 candidates at equal duration, since the selected
-  nearest-neighbour trajectories take longer than the teacher's.
-- Run the single, pre-registered evaluation on the held-out test splits.
-- Bring learned generators back to the first thread: test how they behave when
-  the conditioning prior φ is itself wrong (M4 error families), and move from
-  synthetic priors to priors produced by a visual model.
+The next direction is to be decided with the supervisor. Candidates:
+
+- More complex priors, to test whether learning is more useful where
+  retrieval fails, as M21's diffusion wins suggest.
+- Training directly with the ergodic metric as the objective, instead of the
+  MSE on controls.
+- Behaviour when the prior itself is wrong (the first thread's error
+  families).
+
+The held-out test splits stay untouched until the final method is fixed, and
+will then be evaluated once.
 
 ## Milestones
 
@@ -145,6 +164,7 @@ pilot test evaluation, test splits have not been opened.
 | 18 | [`milestone_18_capacity`](milestone_18_capacity/README.md) | Capacity check at 480 priors: width {256, 1024} × updates {8000, 32000} × 3 seeds, with a decision rule fixed in advance |
 | 19 | [`milestone_19_ergodic_guidance`](milestone_19_ergodic_guidance/README.md) | Using the gradient of E, either inside diffusion sampling or as projected gradient descent afterwards, compared with nearest neighbour; step sizes tuned on 40 new priors |
 | 20 | [`milestone_20_best_of_n`](milestone_20_best_of_n/README.md) | Best of N refined candidates per prior: 16 diffusion samples vs the 16 nearest neighbours' teacher solutions |
+| 21 | [`milestone_21_fixed_T`](milestone_21_fixed_T/README.md) | Fixed-duration comparison of diffusion (3 seeds), prior-space nearest neighbours and trajectory retrieval, closing M15–M20 |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
