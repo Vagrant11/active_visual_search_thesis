@@ -484,13 +484,72 @@ def report():
     print(f"report: estimate {estimate_wall / 3600:.2f} h for {sum(remaining.values())} remaining attempts", flush=True)
 
 
+def full_report():
+    # 全量汇总：只用 train 与 val（test 留到最终方法确定后才用，这里只报有效数）。
+    data = load_npz(OUT / 'dataset.npz')
+    complete = read_json(OUT / f'COMPLETE_{fam.N_TOTAL * len(fam.KS) * len(INIT_IDS)}.json')
+    per_k = []
+    for K in fam.KS:
+        test = (data['K'] == K) & (data['split'] == 'test')
+        m = (data['K'] == K) & (data['split'] != 'test')
+        valid = m & data['valid']
+        counts = {key: [] for key in ('mode_r0_5', 'mode', 'mode_r1_5')}
+        distances = []
+        for p in sorted(set(data['phi_id'][m])):
+            rows = np.flatnonzero((data['phi_id'] == p) & data['valid'])
+            for key in counts:
+                counts[key].append(len({str(data[key][i]) for i in rows}))
+            for a in range(len(rows)):
+                for b in range(a + 1, len(rows)):
+                    i, j = rows[a], rows[b]
+                    distances.append(fam.trajectory_l2(data['positions'][i], data['tf'][i], data['positions'][j], data['tf'][j]))
+        sec, tf = data['solve_seconds'][m], data['tf'][valid]
+        per_k.append(dict(K=K, phi=len(counts['mode']), attempts=int(m.sum()), valid=int(valid.sum()),
+                          test_attempts=int(test.sum()), test_valid=int((test & data['valid']).sum()),
+                          solve_mean=float(np.nanmean(sec)), solve_p90=float(np.nanpercentile(sec, 90)), solve_max=float(np.nanmax(sec)),
+                          iterations_mean=float(np.mean(data['iterations'][valid])), tf_mean=float(tf.mean()), tf_min=float(tf.min()), tf_max=float(tf.max()),
+                          E_max_abs_gap=float(np.max(np.abs(data['E'][valid] - GAMMA))), E_below=int(np.sum(data['E'][valid] < GAMMA - 1e-6)),
+                          **{f'distinct_{k}': np.bincount(v, minlength=5)[1:].tolist() for k, v in counts.items()},
+                          multimodal_share_r1=float(np.mean(np.array(counts['mode']) >= 2)),
+                          solutions_with_unvisited=int(np.sum(data['unvisited'][valid] > 0)), solutions_with_ties=int(np.sum(data['ties'][valid] > 0)),
+                          l2_median=float(np.median(distances)), l2_p90=float(np.percentile(distances, 90))))
+    # 可分辨峰数（family.resolvable_peaks，事先固定的规则）：每个 φ 一行，供以后分组；分布只统计 train 与 val。
+    scenes = read_json(OUT / 'manifest.json')
+    resolvable = [dict(phi_id=s['phi_id'], K=s['K'], split=s['split'], resolvable_peaks=fam.resolvable_peaks(s)) for s in scenes]
+    write_csv(OUT / 'resolvable_peaks.csv', resolvable)
+    for r in per_k:
+        r['resolvable_distribution'] = [sum(1 for x in resolvable if x['K'] == r['K'] and x['split'] != 'test' and x['resolvable_peaks'] == n)
+                                        for n in range(1, 5)]
+    summary = dict(per_k=per_k, elapsed_seconds=complete['elapsed_seconds'], workers=complete['workers'], note='train + val only; test rows: validity count only',
+                   resolvable_rule='peaks a, b overlap if centre distance < sigma_a + sigma_b; resolvable peaks = connected components of the overlap graph')
+    write_json(OUT / 'full_summary.json', summary)
+    lines = ['# M22 正式运行汇总（自动生成；只用 train 与 val，test 只报有效数）', '',
+             f"共 {int(len(data['K']))} 次求解（含复用的 320 次试点），正式运行用时 {complete['elapsed_seconds'] / 3600:.2f} 小时（{complete['workers']} 个 worker）。", '',
+             '|K|φ（train+val）|尝试|有效|test 有效/尝试|单次求解 s 均值 / p90 / 最大|迭代均值|tf 均值 [范围]|max\\|E−0.05\\||E<0.05−1e-6|',
+             '|---:|---:|---:|---:|---:|---|---:|---|---:|---:|']
+    for r in per_k:
+        lines.append(f"|{r['K']}|{r['phi']}|{r['attempts']}|{r['valid']}|{r['test_valid']}/{r['test_attempts']}|{r['solve_mean']:.1f} / {r['solve_p90']:.1f} / {r['solve_max']:.1f}|"
+                     f"{r['iterations_mean']:.0f}|{r['tf_mean']:.2f} [{r['tf_min']:.2f}, {r['tf_max']:.2f}]|{r['E_max_abs_gap']:.1e}|{r['E_below']}|")
+    lines += ['', '每个 φ 的不同访问顺序数（4 个初猜；1/2/3/4 种的 φ 数）：', '',
+              '|K|r = 0.5σ|r = σ（主）|r = 1.5σ|≥ 2 种（r = σ）|有未访问峰的解|有并列的解|同 φ 轨迹 L2 中位数 / p90|', '|---:|---|---|---|---:|---:|---:|---|']
+    for r in per_k:
+        lines.append(f"|{r['K']}|{'/'.join(map(str, r['distinct_mode_r0_5']))}|{'/'.join(map(str, r['distinct_mode']))}|{'/'.join(map(str, r['distinct_mode_r1_5']))}|"
+                     f"{100 * r['multimodal_share_r1']:.0f}%|{r['solutions_with_unvisited']}|{r['solutions_with_ties']}|{r['l2_median']:.3f} / {r['l2_p90']:.3f}|")
+    lines += ['', '可分辨峰数（中心距 < σ_a + σ_b 视为重叠，取重叠图的连通分量数；train + val；列为 1/2/3/4 个可分辨峰的 φ 数）：', '',
+              '|K|1|2|3|4|', '|---:|---:|---:|---:|---:|']
+    for r in per_k:
+        lines.append(f"|{r['K']}|" + '|'.join(map(str, r['resolvable_distribution'])) + '|')
+    (OUT / 'full_tables.md').write_text('\n'.join(lines) + '\n')
+    print('full report written', flush=True)
+
+
 def pilot_ids():
     return [s['phi_id'] for K in fam.KS for s in fam.design(K, PILOT_PER_K)]
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('--phase', choices=('precheck', 'reproduce', 'smoke', 'pilot', 'full', 'report'))
+    parser.add_argument('--phase', choices=('precheck', 'reproduce', 'smoke', 'pilot', 'full', 'report', 'full_report'))
     parser.add_argument('--workers', type=int, default=WORKERS)
     parser.add_argument('--confirm', action='store_true', help='required for --phase smoke/pilot')
     parser.add_argument('--out', type=Path, default=None)
@@ -518,5 +577,7 @@ if __name__ == '__main__':
             run(args.workers, [s['phi_id'] for s in all_scenes()])
     elif args.phase == 'report':
         report()
+    elif args.phase == 'full_report':
+        full_report()
     else:
         parser.print_help()

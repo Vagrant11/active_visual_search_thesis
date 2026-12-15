@@ -76,6 +76,24 @@ def scene_inputs(scene, planner, basis, points):
                 basis_k=np.asarray(basis.k_list), basis_hk=np.asarray(basis.hk_list))
 
 
+def resolvable_peaks(scene):
+    """可分辨峰数（事先固定，之后所有分析共用）：中心距 < σ_a + σ_b 的两个峰视为重叠，按重叠关系求连通分量，分量个数即可分辨峰数。"""
+    centers, sigmas = np.array(scene['centers']), np.array(scene['sigmas'])
+    parent = list(range(len(centers)))
+
+    def find(a):
+        while parent[a] != a:
+            parent[a] = parent[parent[a]]
+            a = parent[a]
+        return a
+
+    for a in range(len(centers)):
+        for b in range(a + 1, len(centers)):
+            if np.linalg.norm(centers[a] - centers[b]) < sigmas[a] + sigmas[b]:
+                parent[find(a)] = find(b)
+    return len({find(a) for a in range(len(centers))})
+
+
 def visit_order(xy, tf, centers, sigmas, multiplier):
     xy, tf = np.asarray(xy, dtype=float), float(tf)
     times = np.unique(np.r_[np.arange(0, tf, m13.FINE_DT), np.arange(len(xy)) * tf / len(xy), tf])

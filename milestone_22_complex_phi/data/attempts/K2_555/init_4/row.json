@@ -1,0 +1,33 @@
+{
+  "phi_id": "K2_555",
+  "K": 2,
+  "group": "K2",
+  "split": "test",
+  "init_id": 4,
+  "status": "valid",
+  "success": true,
+  "solver_success": true,
+  "feasible": true,
+  "solver_message": "Optimization terminated successfully",
+  "iterations": 125,
+  "tf": 4.368081835300297,
+  "E": 0.05000000000833582,
+  "mode": "1→2",
+  "mode_r0_5": "1→2",
+  "mode_r1": "1→2",
+  "mode_r1_5": "1→2",
+  "unvisited": 0,
+  "ties": 0,
+  "max_equality_residual": 4.3770542745846797e-14,
+  "max_inequality_violation": 8.335818146854024e-12,
+  "solve_seconds": 7.679255791999999,
+  "optimization_seconds": 6.151346332999999,
+  "worker_seconds": 8.312515833,
+  "failure_reason": "",
+  "taus": [
+    0.5508528383873865,
+    2.0496837656216873
+  ],
+  "attempt_wall_seconds": 8.611989957999867,
+  "process_returncode": 0
+}

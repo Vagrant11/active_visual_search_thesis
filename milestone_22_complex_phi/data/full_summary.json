@@ -1,0 +1,192 @@
+{
+  "per_k": [
+    {
+      "K": 1,
+      "phi": 520,
+      "attempts": 2080,
+      "valid": 2080,
+      "test_attempts": 160,
+      "test_valid": 160,
+      "solve_mean": 12.456877278687982,
+      "solve_p90": 16.588196937800003,
+      "solve_max": 25.816854125,
+      "iterations_mean": 232.15673076923076,
+      "tf_mean": 4.645723820435043,
+      "tf_min": 3.658703917168092,
+      "tf_max": 5.699538687131907,
+      "E_max_abs_gap": 9.699398575979679e-10,
+      "E_below": 0,
+      "distinct_mode_r0_5": [
+        498,
+        22,
+        0,
+        0
+      ],
+      "distinct_mode": [
+        520,
+        0,
+        0,
+        0
+      ],
+      "distinct_mode_r1_5": [
+        520,
+        0,
+        0,
+        0
+      ],
+      "multimodal_share_r1": 0.0,
+      "solutions_with_unvisited": 0,
+      "solutions_with_ties": 0,
+      "l2_median": 0.09636415525423103,
+      "l2_p90": 0.19630644987273863,
+      "resolvable_distribution": [
+        520,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "K": 2,
+      "phi": 520,
+      "attempts": 2080,
+      "valid": 2080,
+      "test_attempts": 160,
+      "test_valid": 160,
+      "solve_mean": 10.860447689961058,
+      "solve_p90": 14.960055658900002,
+      "solve_max": 27.687434792,
+      "iterations_mean": 190.8360576923077,
+      "tf_mean": 4.521430664048752,
+      "tf_min": 2.2053407647447463,
+      "tf_max": 6.753699778388047,
+      "E_max_abs_gap": 9.898364211613497e-10,
+      "E_below": 0,
+      "distinct_mode_r0_5": [
+        287,
+        217,
+        16,
+        0
+      ],
+      "distinct_mode": [
+        369,
+        150,
+        1,
+        0
+      ],
+      "distinct_mode_r1_5": [
+        420,
+        100,
+        0,
+        0
+      ],
+      "multimodal_share_r1": 0.2903846153846154,
+      "solutions_with_unvisited": 193,
+      "solutions_with_ties": 0,
+      "l2_median": 0.07682738316709872,
+      "l2_p90": 0.231402921667151,
+      "resolvable_distribution": [
+        173,
+        347,
+        0,
+        0
+      ]
+    },
+    {
+      "K": 3,
+      "phi": 520,
+      "attempts": 2080,
+      "valid": 2080,
+      "test_attempts": 160,
+      "test_valid": 160,
+      "solve_mean": 9.676785172897596,
+      "solve_p90": 13.132954683700001,
+      "solve_max": 27.776096333,
+      "iterations_mean": 164.4548076923077,
+      "tf_mean": 4.452280026761573,
+      "tf_min": 2.94717718417908,
+      "tf_max": 6.138812873620162,
+      "E_max_abs_gap": 9.935384251424928e-10,
+      "E_below": 0,
+      "distinct_mode_r0_5": [
+        196,
+        258,
+        61,
+        5
+      ],
+      "distinct_mode": [
+        261,
+        231,
+        27,
+        1
+      ],
+      "distinct_mode_r1_5": [
+        311,
+        195,
+        13,
+        1
+      ],
+      "multimodal_share_r1": 0.4980769230769231,
+      "solutions_with_unvisited": 455,
+      "solutions_with_ties": 0,
+      "l2_median": 0.02320515206949267,
+      "l2_p90": 0.3092665002375178,
+      "resolvable_distribution": [
+        93,
+        244,
+        183,
+        0
+      ]
+    },
+    {
+      "K": 4,
+      "phi": 520,
+      "attempts": 2080,
+      "valid": 2080,
+      "test_attempts": 160,
+      "test_valid": 160,
+      "solve_mean": 9.182711558173077,
+      "solve_p90": 12.3387366419,
+      "solve_max": 26.377849292,
+      "iterations_mean": 153.3298076923077,
+      "tf_mean": 4.4672322417303665,
+      "tf_min": 3.2475543301563494,
+      "tf_max": 6.20454789566754,
+      "E_max_abs_gap": 8.08526648410357e-10,
+      "E_below": 0,
+      "distinct_mode_r0_5": [
+        154,
+        251,
+        105,
+        10
+      ],
+      "distinct_mode": [
+        176,
+        281,
+        60,
+        3
+      ],
+      "distinct_mode_r1_5": [
+        212,
+        260,
+        46,
+        2
+      ],
+      "multimodal_share_r1": 0.6615384615384615,
+      "solutions_with_unvisited": 710,
+      "solutions_with_ties": 0,
+      "l2_median": 0.03124772252094818,
+      "l2_p90": 0.3399902242885061,
+      "resolvable_distribution": [
+        75,
+        189,
+        195,
+        61
+      ]
+    }
+  ],
+  "elapsed_seconds": 14248.95923775,
+  "workers": 7,
+  "note": "train + val only; test rows: validity count only",
+  "resolvable_rule": "peaks a, b overlap if centre distance < sigma_a + sigma_b; resolvable peaks = connected components of the overlap graph"
+}

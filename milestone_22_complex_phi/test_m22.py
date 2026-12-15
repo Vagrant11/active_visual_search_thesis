@@ -56,6 +56,17 @@ class Family(unittest.TestCase):
         self.assertTrue(np.array_equal(fam.density(scene), fam.m13.density(scene)))
 
 
+class Resolvable(unittest.TestCase):
+    def test_connected_components_of_overlaps(self):
+        scene = lambda centers, sigmas: dict(centers=centers, sigmas=sigmas)
+        self.assertEqual(fam.resolvable_peaks(scene([[0.5, 0.5]], [0.1])), 1)
+        self.assertEqual(fam.resolvable_peaks(scene([[0.2, 0.2], [0.8, 0.8]], [0.1, 0.1])), 2)
+        self.assertEqual(fam.resolvable_peaks(scene([[0.2, 0.2], [0.3, 0.2]], [0.07, 0.07])), 1)
+        # 链式重叠：1–2、2–3 重叠而 1–3 不重叠，仍合并为一个分量；第 4 个峰独立。
+        chain = scene([[0.2, 0.5], [0.35, 0.5], [0.5, 0.5], [0.8, 0.8]], [0.08, 0.08, 0.08, 0.08])
+        self.assertEqual(fam.resolvable_peaks(chain), 2)
+
+
 def straight(nodes=50):
     s = np.linspace(0, 1, nodes)
     return np.column_stack((0.1 + 0.8 * s, 0.1 + 0.8 * s))

@@ -2,7 +2,7 @@
 
 M21 中，diffusion 赢的少数 φ 都是检索找不到相似训练数据的那些。M22 要建一个复杂度可调的 φ 族，用来检验"在检索失效的地方，学习更有用"。复杂度用峰数 K 表示。
 
-结论见 [REPORT.md](REPORT.md)。目前只做了阶段 0（零计算预检）和阶段 1（试点）；正式运行要等确认后再开始。
+结论见 [REPORT.md](REPORT.md)。已完成阶段 0（零计算预检）、阶段 1（试点）和正式运行（4 × 560 个 φ × 4 个初猜，共 8960 次求解，全部有效）。
 
 新数据集自带 train / val / test；M14 的 test 不读，本数据集的 test 留到最终方法确定后才用。
 
@@ -33,7 +33,7 @@ M21 中，diffusion 赢的少数 φ 都是检索找不到相似训练数据的�
 | `precheck/` | 阶段 0：`precheck.json`、`tables.md`、`integrity.json` |
 | `reproduction.json`、`reproduction/` | 复现门槛 |
 | `smoke/` | K4_000 × 4 次求解（不作为结果） |
-| `data/` | 试点：全部 2240 个 φ 的冻结输入、320 次求解、`dataset.npz`、`runs.csv`、`pilot_tables.md`、`pilot_summary.json`、`verification.json`、`integrity.json` |
+| `data/` | 全部 2240 个 φ 的冻结输入与 8960 次求解（`attempts/`）、`dataset.npz`、`runs.csv`、`verification.json`、`integrity.json`；试点汇总 `pilot_tables.md`、`pilot_summary.json`；全量汇总 `full_tables.md`、`full_summary.json`（只用 train 与 val） |
 
 ```sh
 /opt/miniconda3/envs/erg/bin/python -B milestone_22_complex_phi/test_m22.py
@@ -41,4 +41,7 @@ M21 中，diffusion 赢的少数 φ 都是检索找不到相似训练数据的�
 /opt/miniconda3/envs/erg/bin/python -B milestone_22_complex_phi/generate.py --phase reproduce
 /opt/miniconda3/envs/erg/bin/python -B milestone_22_complex_phi/generate.py --phase smoke --confirm --workers 4
 nohup caffeinate -i /opt/miniconda3/envs/erg/bin/python -B milestone_22_complex_phi/generate.py --phase pilot --confirm --workers 7 > milestone_22_complex_phi/pilot.log 2>&1 &
+# 正式运行（已执行一次，约 4 小时；续用 data/，已完成的尝试跳过，中断的记为失败、不重试）
+nohup caffeinate -i /opt/miniconda3/envs/erg/bin/python -B milestone_22_complex_phi/generate.py --phase full --confirm --workers 7 > milestone_22_complex_phi/full.log 2>&1 &
+/opt/miniconda3/envs/erg/bin/python -B milestone_22_complex_phi/generate.py --phase full_report   # 全量汇总（train + val）
 ```

@@ -1,0 +1,15 @@
+{
+  "valid": true,
+  "feasible": true,
+  "solver_success": true,
+  "solver_message": "Optimization terminated successfully",
+  "iterations": 151,
+  "finite": true,
+  "max_equality_residual": 7.771561172376096e-16,
+  "max_inequality_violation": 1.844982500109893e-13,
+  "collision_free": true,
+  "ergodicity": 0.0500000000001845,
+  "optimization_seconds": 7.451213125000001,
+  "planning_seconds_including_compile": 8.929537959000001,
+  "backend": "scipy-SLSQP / upstream formulation"
+}
