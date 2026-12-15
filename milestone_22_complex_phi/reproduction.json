@@ -1,0 +1,22 @@
+{
+  "density_equals_m13_for_m14_scene": true,
+  "attempts": [
+    {
+      "init_id": 0,
+      "bitwise_identical": true,
+      "same": true,
+      "mode": "2→1",
+      "m14_mode": "2→1",
+      "solve_seconds": 5.046065209
+    },
+    {
+      "init_id": 1,
+      "bitwise_identical": true,
+      "same": true,
+      "mode": "2→1",
+      "m14_mode": "2→1",
+      "solve_seconds": 4.96677825
+    }
+  ],
+  "passed": true
+}

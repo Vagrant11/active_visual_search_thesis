@@ -1,0 +1,172 @@
+{
+  "per_k": [
+    {
+      "K": 1,
+      "phi": 20,
+      "attempts": 80,
+      "valid": 80,
+      "success_rate": 1.0,
+      "solve_mean": 12.3531714875375,
+      "solve_median": 12.295204291500001,
+      "solve_p90": 15.408120308700012,
+      "solve_max": 20.319168666,
+      "iterations_mean": 233.4875,
+      "tf_mean": 4.571337770911605,
+      "tf_min": 3.780311535920636,
+      "tf_max": 5.183037137518387,
+      "E_max_abs_gap": 4.974680251068619e-10,
+      "E_below": 0,
+      "distinct_r1": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "distinct_r0_5": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "distinct_r1_5": [
+        20,
+        0,
+        0,
+        0
+      ],
+      "solutions_with_unvisited": 0,
+      "solutions_with_ties": 0,
+      "l2_median": 0.09628590317542779,
+      "l2_p90": 0.20433877599917946
+    },
+    {
+      "K": 2,
+      "phi": 20,
+      "attempts": 80,
+      "valid": 80,
+      "success_rate": 1.0,
+      "solve_mean": 10.0885029172375,
+      "solve_median": 9.639738854,
+      "solve_p90": 13.405783821200002,
+      "solve_max": 18.282894416,
+      "iterations_mean": 182.5,
+      "tf_mean": 4.476184400451683,
+      "tf_min": 3.008472911154846,
+      "tf_max": 5.098797782173445,
+      "E_max_abs_gap": 3.210639670792048e-10,
+      "E_below": 0,
+      "distinct_r1": [
+        14,
+        6,
+        0,
+        0
+      ],
+      "distinct_r0_5": [
+        13,
+        5,
+        2,
+        0
+      ],
+      "distinct_r1_5": [
+        15,
+        5,
+        0,
+        0
+      ],
+      "solutions_with_unvisited": 0,
+      "solutions_with_ties": 0,
+      "l2_median": 0.04173630564897422,
+      "l2_p90": 0.25448201668813586
+    },
+    {
+      "K": 3,
+      "phi": 20,
+      "attempts": 80,
+      "valid": 80,
+      "success_rate": 1.0,
+      "solve_mean": 9.805676664575,
+      "solve_median": 8.866526854,
+      "solve_p90": 13.9706651086,
+      "solve_max": 24.557572042,
+      "iterations_mean": 176.8625,
+      "tf_mean": 4.430193848523927,
+      "tf_min": 3.2240824532673735,
+      "tf_max": 5.218925384385902,
+      "E_max_abs_gap": 6.001697749891122e-11,
+      "E_below": 0,
+      "distinct_r1": [
+        12,
+        7,
+        1,
+        0
+      ],
+      "distinct_r0_5": [
+        8,
+        10,
+        2,
+        0
+      ],
+      "distinct_r1_5": [
+        11,
+        9,
+        0,
+        0
+      ],
+      "solutions_with_unvisited": 25,
+      "solutions_with_ties": 0,
+      "l2_median": 0.00046927339565556563,
+      "l2_p90": 0.3113701709478761
+    },
+    {
+      "K": 4,
+      "phi": 20,
+      "attempts": 80,
+      "valid": 80,
+      "success_rate": 1.0,
+      "solve_mean": 8.833289093800001,
+      "solve_median": 8.237955853999999,
+      "solve_p90": 11.340757900300002,
+      "solve_max": 19.783313167,
+      "iterations_mean": 151.9,
+      "tf_mean": 4.451068107453626,
+      "tf_min": 3.3251599646616437,
+      "tf_max": 5.25498293394883,
+      "E_max_abs_gap": 4.608649364912232e-10,
+      "E_below": 0,
+      "distinct_r1": [
+        8,
+        8,
+        4,
+        0
+      ],
+      "distinct_r0_5": [
+        6,
+        8,
+        6,
+        0
+      ],
+      "distinct_r1_5": [
+        9,
+        9,
+        2,
+        0
+      ],
+      "solutions_with_unvisited": 21,
+      "solutions_with_ties": 0,
+      "l2_median": 0.067463493295699,
+      "l2_p90": 0.3394601488359723
+    }
+  ],
+  "elapsed_seconds": 519.970927292,
+  "attempt_seconds_total": 3575.1804102590004,
+  "parallel_efficiency": 0.9822473369200743,
+  "remaining_attempts": {
+    "1": 2160,
+    "2": 2160,
+    "3": 2160,
+    "4": 2160
+  },
+  "estimate_solve_seconds": 88734.18275240401,
+  "estimate_wall_hours": 3.8997819546900008,
+  "workers": 7
+}
