@@ -1,0 +1,57 @@
+{
+  "question": "Learning vs retrieval vs pure optimisation as prior complexity grows (M22, K = 1..4)",
+  "data": "M22 dataset.npz train and val rows only; test rows dropped at prep",
+  "methods": {
+    "teacher": "shortest-tf teacher solution (reference)",
+    "default": "ETO Bezier ids 0,1,4,5 + 12 new Bezier (M13 rule, seed 2026121701, 6 above / 6 below the diagonal), tf = T, M14 differencing to u",
+    "kNN": "16 nearest train phi of the same K (Lambda-weighted), shortest-tf teacher each",
+    "TrajRet": "16 lowest-E train teacher trajectories of the same K",
+    "regression": "MLP 3x283 (parameter-matched), phi_k -> u+tf, MSE, Adam 1e-3, batch 64, 8000 updates, final weights; seeds r = 0,1,2; 1 per phi",
+    "diffusion": "M15/M17 recipe (3x256, 8000 updates, 100-step DDPM, u+tf); seeds r = 0,1,2; 16 per phi"
+  },
+  "postprocess": "u' = u (tf/T)^2 with nodes kept; M15 full-constraint projection at T; M19 (b) PGD K = 50, lowest-E iterate; T = shortest teacher tf",
+  "eta": {
+    "main": {
+      "learned": 2.0242213847712893,
+      "teacher_and_default": 11.087117138235795
+    },
+    "secondary": [
+      "all 2.02422",
+      "all 11.0871"
+    ]
+  },
+  "metrics": {
+    "best_of_n": [
+      1,
+      4,
+      16
+    ],
+    "order": {
+      "default": "ETO Beziers first, then new",
+      "kNN": "distance",
+      "TrajRet": "retrieval E",
+      "diffusion": "sample_id"
+    },
+    "pre_pgd": "E after projection, before PGD (torch E aligned with planner)",
+    "missed_peaks": "unvisited peaks at r = sigma_j",
+    "diversity": "distinct visit orders among the 16 candidates",
+    "grouping": [
+      "K",
+      "resolvable peaks (M22 rule), val phi pooled across K"
+    ]
+  },
+  "decisions": {
+    "statistics": "paired bootstrap over val phi (10000 resamples, seed 20261222, 95% percentile); unpaired between K",
+    "diffusion": "per phi, mean over the 3 seeds; best-of-16 unless stated",
+    "best_retrieval": "per K, kNN or TrajRet with the lower best-of-16 mean",
+    "crossing": "per K: interval of (diffusion best-of-16 - best retrieval) entirely < 0 -> learning beats retrieval at that K; report the set of K",
+    "trend": "unpaired: mean(d_4) - mean(d_1) with d_K = diffusion - best retrieval; interval entirely < 0 -> relative advantage of learning grows with complexity",
+    "pure_optimisation": "per K: best method = lowest mean among diffusion (best-of-16), regression (N = 1), kNN and TrajRet (best-of-16); interval of (default best-of-16 - best method) contains 0 -> pure optimisation suffices at that K",
+    "multimodality": "m_K = regression (N = 1) - diffusion mean over its 16 samples (after PGD), both seed-averaged; unpaired mean(m_4) - mean(m_1) interval > 0 AND m_4 interval > 0 -> value of multimodal learning grows with complexity; secondary (not used): regression - diffusion best-of-16, and the same comparison before PGD",
+    "seeds": "each rule re-evaluated per seed r (diffusion and regression seed r); any verdict differing from the seed-mean verdict -> seed sensitive"
+  },
+  "reproduction": "on M17 data: diffusion n480_r0 weights and samples bitwise equal M17; refined diffusion r0 and kNN candidates equal M21 main K = 50 (u difference <= 1e-9) and per-phi best planner E equal M21 (<= 1e-12)",
+  "smoke": false,
+  "test_used": false,
+  "eto_solved": false
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "phi_id": "K1_480",
+    "K": 1,
+    "E": 0.05000000001101066,
+    "unvisited": 0,
+    "mode": "1",
+    "resolvable": 1
+  },
+  {
+    "phi_id": "K1_481",
+    "K": 1,
+    "E": 0.05000000000001001,
+    "unvisited": 0,
+    "mode": "1",
+    "resolvable": 1
+  },
+  {
+    "phi_id": "K2_480",
+    "K": 2,
+    "E": 0.0500000000103226,
+    "unvisited": 0,
+    "mode": "2→1",
+    "resolvable": 2
+  },
+  {
+    "phi_id": "K2_481",
+    "K": 2,
+    "E": 0.05000000000067841,
+    "unvisited": 0,
+    "mode": "2→1",
+    "resolvable": 1
+  },
+  {
+    "phi_id": "K3_480",
+    "K": 3,
+    "E": 0.05000000000037011,
+    "unvisited": 0,
+    "mode": "2→3→1",
+    "resolvable": 3
+  },
+  {
+    "phi_id": "K3_481",
+    "K": 3,
+    "E": 0.05000000000400013,
+    "unvisited": 0,
+    "mode": "1→2→3",
+    "resolvable": 3
+  },
+  {
+    "phi_id": "K4_480",
+    "K": 4,
+    "E": 0.05000000001066703,
+    "unvisited": 0,
+    "mode": "1→2→4→3",
+    "resolvable": 3
+  },
+  {
+    "phi_id": "K4_481",
+    "K": 4,
+    "E": 0.0500000000001783,
+    "unvisited": 1,
+    "mode": "4→1→2 | 未访问 3",
+    "resolvable": 3
+  }
+]

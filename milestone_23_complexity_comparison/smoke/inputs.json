@@ -1,0 +1,46 @@
+{
+  "m22_dataset": {
+    "path": "milestone_22_complex_phi/data/dataset.npz",
+    "sha256": "4cb27eeb0dee68dd05fe054fbff638c87b1e92615bc52e339a256b5313581145"
+  },
+  "m22_manifest": {
+    "path": "milestone_22_complex_phi/data/manifest.json",
+    "sha256": "c7176920c4682dbdd9cc0f51b696c6116e70b1feb2de3b55cf9ec3bba3ab89ba"
+  },
+  "m19_tuning": {
+    "path": "milestone_19_ergodic_guidance/results/tuning.json",
+    "sha256": "4e8190bf5354c51807e25014a2d1c35153dc45d4860447d92a1b0e312cfeffe3"
+  },
+  "m19_basis": {
+    "path": "milestone_19_ergodic_guidance/results/basis.npz",
+    "sha256": "cccee515a5d7fac562b447785aa07c3f0c8874bfc8f2aebf3ecef3832cb793af"
+  },
+  "data": {
+    "path": "milestone_17_data_scaling/results/data.npz",
+    "sha256": "abf3e7d0795662d201c701e32c36fca47d316c377cabe4a4b820d87b88dadb9a"
+  },
+  "models": {
+    "path": "milestone_17_data_scaling/results/models.json",
+    "sha256": "ee7e8db2c9da130331c53e9c72905e26d09fe88baba65249d914e778d217930c"
+  },
+  "weights": {
+    "path": "milestone_17_data_scaling/results/n480_r0_u8000/u_diffusion.pt",
+    "sha256": "8b66aab3d708feca5080fbd9defc75a6870be25b6a4135a2cf41740531f66f87"
+  },
+  "samples": {
+    "path": "milestone_17_data_scaling/results/n480_r0_u8000/samples.npz",
+    "sha256": "3414106d9caac83f984c4e8a2c4bc52a69108f83fbb719f2c65d249fe3150928"
+  },
+  "m21_candidates": {
+    "path": "milestone_21_fixed_T/results/candidates.json",
+    "sha256": "3916f6ba90588b72e08186759d1ad2128dc6b3e9c3ed419aa6e061490567e085"
+  },
+  "m21_main": {
+    "path": "milestone_21_fixed_T/results/main.npz",
+    "sha256": "49cc93c678765e4d0532838ca4f587b90e6b2fa4c87794d1ae6676bb8d3a4863"
+  },
+  "m21_main_results": {
+    "path": "milestone_21_fixed_T/results/main_results.json",
+    "sha256": "ef16865c3679bed6ba7372f7af861182e65394a09a54f2eddf63be659ff3e5fa"
+  }
+}

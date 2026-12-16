@@ -1,0 +1,24 @@
+{
+  "gate_max_abs_u_difference_vs_m21": 0.0,
+  "gate": {
+    "tasks": 1280,
+    "seconds": 101.9866418329766
+  },
+  "main": {
+    "tasks": 15840,
+    "seconds": 1222.6582859170157
+  },
+  "eta2": {
+    "tasks": 7680,
+    "seconds": 604.7320934169693
+  },
+  "eta11": {
+    "tasks": 8160,
+    "seconds": 617.7016882919706
+  },
+  "workers": 6,
+  "eta": {
+    "learned": 2.0242213847712893,
+    "teacher": 11.087117138235795
+  }
+}

@@ -1,0 +1,40 @@
+PHASE prep
+prep: 160 val phi over K = 1..4; 8320 train/val rows; gate kNN rows match M21.
+PHASE train
+train: gate reproduced M17 n480_r0 (weights and val samples bitwise)
+train: K1 r0 done in 20 s
+train: K1 r1 done in 22 s
+train: K1 r2 done in 18 s
+train: K2 r0 done in 23 s
+train: K2 r1 done in 22 s
+train: K2 r2 done in 15 s
+train: K3 r0 done in 15 s
+train: K3 r1 done in 15 s
+train: K3 r2 done in 15 s
+train: K4 r0 done in 15 s
+train: K4 r1 done in 15 s
+train: K4 r2 done in 16 s
+PHASE post
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+/opt/miniconda3/envs/ai/lib/python3.10/site-packages/cvxpy/problems/problem.py:1539: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  warnings.warn(
+post: gate 1280 candidates in 102 s
+post: main 15840 candidates in 1223 s
+post: eta2 7680 candidates in 605 s
+post: eta11 8160 candidates in 618 s
+PHASE evaluate
+evaluate: gate passed (max |best E - M21| = 0.0e+00)
+evaluate: main 15840 rows; infeasible 0
+evaluate: eta2 7680 rows; infeasible 0
+evaluate: eta11 8160 rows; infeasible 0
+PHASE report
+report: crossing []; trend False; multimodal True; seed sensitive {'crossing': False, 'trend': False, 'pure_opt': False, 'multimodal': False}; integrity unchanged=True.

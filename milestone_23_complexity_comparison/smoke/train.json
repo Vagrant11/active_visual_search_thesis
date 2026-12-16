@@ -1,0 +1,79 @@
+{
+  "gate": {
+    "weights_bitwise_equal_m17": true,
+    "val_samples_bitwise_equal_m17": true,
+    "samples": 640
+  },
+  "K1_r0": {
+    "seconds": 12.325835000025108,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K1_r1": {
+    "seconds": 12.698718582978472,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K1_r2": {
+    "seconds": 12.614593959064223,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K2_r0": {
+    "seconds": 12.501551541965455,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K2_r1": {
+    "seconds": 12.359132749959826,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K2_r2": {
+    "seconds": 12.432765375007875,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K3_r0": {
+    "seconds": 14.165725500090048,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K3_r1": {
+    "seconds": 17.90106141695287,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K3_r2": {
+    "seconds": 18.96604262490291,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K4_r0": {
+    "seconds": 14.240317833027802,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K4_r1": {
+    "seconds": 21.09806504100561,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  },
+  "K4_r2": {
+    "seconds": 18.88569970894605,
+    "diffusion_parameters": 207203,
+    "regression_parameters": 207255,
+    "train_rows": 1920
+  }
+}
