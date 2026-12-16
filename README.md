@@ -14,7 +14,7 @@ The work has two threads:
 1. **Prior error → search performance (M1–M5).** How do structurally different
    errors in φ, matched in Jensen–Shannon divergence, change first-detection
    time under the ETO planner?
-2. **Learning how to search (M6–M22).** Can a model learn the search behaviour
+2. **Learning how to search (M6–M23).** Can a model learn the search behaviour
    itself (where to look, in what order, and for how long, given a prior φ)
    from ETO "teacher" solutions? The milestones compare nearest-neighbour
    lookup, MSE regression and conditional diffusion with each other, with ETO,
@@ -136,13 +136,32 @@ pilot test evaluation, test splits have not been opened.
   - Peaks often overlap. With a fixed rule (overlapping peaks merged), only
     12% of K = 4 priors have 4 resolvable peaks. Later analyses therefore also
     group results by resolvable peaks.
+- **Learning vs retrieval vs pure optimisation across complexity (M23).** On
+  the M22 family, each K trains and evaluates separately (40 val priors per K,
+  duration = shortest teacher tf, every candidate projected and refined by
+  PGD). Decision rules were fixed in advance; none of the verdicts is
+  seed-sensitive. The pipeline first reproduced M17 and M21 bitwise.
+  - Learning never beats retrieval. Diffusion ties prior-space nearest
+    neighbours at K = 1 and is significantly worse at K = 2–4 (by 0.003–0.005
+    in E). The gap grows with K, the opposite of "learning helps where
+    retrieval fails".
+  - Retrieval does not degrade with complexity: nearest neighbours stay at
+    E ≈ 0.052–0.054 for every K, even though val priors sit farther from the
+    training set as K grows.
+  - Diffusion's 16 samples cover fewer visit orders than 16 neighbours (1.6 vs
+    3.8 at K = 4), so best-of-16 helps retrieval more.
+  - Learning a distribution does matter more as K grows: the gap between MSE
+    regression and diffusion doubles from 0.008 (K = 1) to 0.016 (K = 4).
+  - Starting from default Bézier guesses, 50 PGD steps are far from enough
+    (E = 0.10–0.18) at every K.
+  - Grouping by resolvable peaks gives the same picture.
 
 ### Next steps
 
 The next direction is to be decided with the supervisor. Candidates:
 
 - More complex priors, to test whether learning is more useful where
-  retrieval fails, as M21's diffusion wins suggest.
+  retrieval fails. M23 tested this on K = 1–4 peaks and found the opposite.
 - Training directly with the ergodic metric as the objective, instead of the
   MSE on controls.
 - Behaviour when the prior itself is wrong (the first thread's error
@@ -177,6 +196,7 @@ will then be evaluated once.
 | 20 | [`milestone_20_best_of_n`](milestone_20_best_of_n/README.md) | Best of N refined candidates per prior: 16 diffusion samples vs the 16 nearest neighbours' teacher solutions |
 | 21 | [`milestone_21_fixed_T`](milestone_21_fixed_T/README.md) | Fixed-duration comparison of diffusion (3 seeds), prior-space nearest neighbours and trajectory retrieval, closing M15–M20 |
 | 22 | [`milestone_22_complex_phi`](milestone_22_complex_phi/README.md) | Complexity-graded prior family (K = 1–4 peaks) with its own train/val/test split: zero-compute sparsity check, pilot, and 8960 ETO teacher solves |
+| 23 | [`milestone_23_complexity_comparison`](milestone_23_complexity_comparison/README.md) | Learning (diffusion, MSE regression) vs retrieval (prior-space nearest neighbours, trajectory retrieval) vs default guesses + PGD, per K on the M22 family, with decision rules fixed in advance |
 
 Every milestone has a `REPORT.md` and machine-readable results (CSV/JSON/NPZ)
 next to its code. From M7 onwards, milestone READMEs and reports are written in
